@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Articles — Newsroom | Prisma AI</title>
+  <meta name="description" content="Published thinking, media coverage, industry conversations, and expert perspectives from Prisma AI leadership." />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/newsroom.css" />
+</head>
+<body data-page="articles">
+  <main class="newsroom-page newsroom-articles">
+    <div id="global-header"></div>
+
+    <!-- ====================================================================
+         01 · NEWSROOM HERO (Title, Hub Pills, Filter Tabs, Live Search)
+         ==================================================================== -->
+    <section class="nr-hero">
+      <div class="nr-inner">
+        <div class="nr-hero-head">
+          <div class="nr-hero-copy">
+            <div class="nr-kicker">
+              <span>01</span>
+              <i></i>
+              NEWSROOM / ARTICLES
+            </div>
+            <h1>Perspectives on an <em>intelligent future.</em></h1>
+            <p class="nr-hero-sub">Published thinking, industry conversations, leadership features, and media perspectives exploring the vanguard of visual artificial intelligence.</p>
+          </div>
+
+          <div class="nr-hero-stats" aria-label="Newsroom statistics">
+            <div class="nr-stat-item">
+              <span class="nr-stat-num">28</span>
+              <span class="nr-stat-label">Published Stories</span>
+            </div>
+            <div class="nr-stat-item">
+              <span class="nr-stat-num">14+</span>
+              <span class="nr-stat-label">Media Outlets</span>
+            </div>
+            <div class="nr-stat-item">
+              <span class="nr-stat-num">ISO</span>
+              <span class="nr-stat-label">42001:2023 AI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Newsroom Cross-Navigation Hub -->
+        <nav class="nr-hub-nav" aria-label="Newsroom Navigation Hub">
+          <a href="press-releases.html">
+            <span>01</span> Press Releases (10)
+          </a>
+          <a href="articles.html" class="active">
+            <span>02</span> Articles &amp; Media (28)
+          </a>
+          <a href="blogs.html">
+            <span>03</span> Blogs &amp; Insights (16)
+          </a>
+        </nav>
+
+        <!-- Interactive Search & Topic Filter -->
+        <div class="nr-controls-bar">
+          <div class="nr-filter-pills" role="tablist" aria-label="Article categories">
+            <button type="button" class="nr-filter-btn active" data-nr-filter="all">All Stories</button>
+            <button type="button" class="nr-filter-btn" data-nr-filter="interviews">Leadership &amp; Interviews</button>
+            <button type="button" class="nr-filter-btn" data-nr-filter="travel">Airports &amp; Travel</button>
+            <button type="button" class="nr-filter-btn" data-nr-filter="security">Security &amp; Fintech</button>
+            <button type="button" class="nr-filter-btn" data-nr-filter="industry">Industry &amp; Ethics</button>
+          </div>
+
+          <div class="nr-search-box">
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input type="text" placeholder="Search 28 articles..." aria-label="Search articles" data-nr-search />
+            <button type="button" class="nr-search-clear" aria-label="Clear search" data-nr-clear>
+              <i class="bi bi-x-circle-fill"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02 · FEATURED SPOTLIGHT ARTICLE (Lead Story Bento)
+         ==================================================================== -->
+    <section class="nr-spotlight-section">
+      <div class="nr-inner">
+        <article class="nr-spotlight-card">
+          <div class="nr-spotlight-media">
+            <img src="assets/img/newsroom-assets/articles/28.webp" alt="Prisma AI ISO 42001 Certification" />
+            <span class="nr-spotlight-idx">SPOTLIGHT</span>
+          </div>
+
+          <div class="nr-spotlight-body">
+            <div>
+              <div class="nr-spotlight-meta">
+                <span class="nr-tag-chip">ISO BENCHMARK</span>
+                <span class="nr-spotlight-date">EDITORIAL ARCHIVE</span>
+              </div>
+              <h2>First in India, First in Computer Vision: Prisma AI Shines with ISO 42000:2023 Certification</h2>
+              <p>Marking a monumental breakthrough in global artificial intelligence governance, Prisma AI becomes the pioneering visual AI firm in India to secure prestigious ISO 42001:2023 certification for ethical, robust, and enterprise-grade AI systems.</p>
+            </div>
+
+            <a class="nr-spotlight-cta" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+              <span>Read Full Feature</span>
+              <i>→</i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 · ARTICLES DIRECTORY (All 28 Published Stories Grid)
+         ==================================================================== -->
+    <section class="nr-content-section">
+      <div class="nr-inner">
+        <div class="nr-grid-header">
+          <strong><i></i> PRISMA AI / EDITORIAL ARCHIVE</strong>
+          <span data-nr-count>28 Stories</span>
+        </div>
+
+        <div class="nr-articles-grid" id="articlesGrid">
+          <!-- Article 01 -->
+          <article class="nr-card" data-category="industry" data-source="Economic Times" data-title="Economic Times — Visual AI Feature">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read Economic Times — Visual AI Feature">
+              <img src="assets/img/newsroom-assets/articles/01.webp" alt="Economic Times — Visual AI Feature" loading="lazy" />
+              <span class="nr-card-idx">01</span>
+              <span class="nr-card-source">Economic Times</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">EDITORIAL</span>
+                <span>FEATURE</span>
+              </div>
+              <h2>Economic Times — Visual AI Feature</h2>
+              <p>In-depth editorial feature spotlighting Prisma AI's visual recognition technologies and real-world implementation capabilities.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 02 -->
+          <article class="nr-card" data-category="industry" data-source="Economic Times" data-title="Economic Times — Enterprise AI Deployment">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read Economic Times — Enterprise AI Deployment">
+              <img src="assets/img/newsroom-assets/articles/02.webp" alt="Economic Times — Enterprise AI Deployment" loading="lazy" />
+              <span class="nr-card-idx">02</span>
+              <span class="nr-card-source">Economic Times</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">ENTERPRISE</span>
+                <span>DEPLOYMENT</span>
+              </div>
+              <h2>Economic Times — Enterprise AI Deployment</h2>
+              <p>Comprehensive report on Prisma AI's enterprise-scale computer vision deployments across mission-critical infrastructures.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 03 -->
+          <article class="nr-card" data-category="security" data-source="Prisma AI" data-title="Shirdi Sai Sansthan Deploys AI-Powered Solutions by Prisma AI">
+            <a class="nr-card-visual" href="https://www.prisma.ai/shirdi-sai-sansthan-deploys-ai-powered" target="_blank" rel="noreferrer" aria-label="Read Shirdi Sai Sansthan Deploys AI-Powered Solutions">
+              <img src="assets/img/newsroom-assets/articles/03.webp" alt="Shirdi Sai Sansthan Deploys AI-Powered Solutions" loading="lazy" />
+              <span class="nr-card-idx">03</span>
+              <span class="nr-card-source">Prisma AI</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">PUBLIC SAFETY</span>
+                <span>DEPLOYMENT</span>
+              </div>
+              <h2>Shirdi Sai Sansthan Deploys AI-Powered Solutions by Prisma AI</h2>
+              <p>Deploying intelligent crowd monitoring and incident prevention systems to safeguard millions of pilgrimage visitors.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/shirdi-sai-sansthan-deploys-ai-powered" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 04 -->
+          <article class="nr-card" data-category="industry" data-source="Mint" data-title="Prisma AI featured in Mint">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read Prisma AI featured in Mint">
+              <img src="assets/img/newsroom-assets/articles/04.webp" alt="Prisma AI featured in Mint" loading="lazy" />
+              <span class="nr-card-idx">04</span>
+              <span class="nr-card-source">Mint</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">MEDIA FEATURE</span>
+                <span>BUSINESS</span>
+              </div>
+              <h2>Prisma AI featured in Mint</h2>
+              <p>National business daily Mint highlights Prisma AI's rapid expansion and cutting-edge visual recognition intellectual property.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 05 -->
+          <article class="nr-card" data-category="security" data-source="Entrepreneur" data-title="Combating Deepfakes">
+            <a class="nr-card-visual" href="https://www.entrepreneur.com/en-in/technology/combating-deep-fakes/466415" target="_blank" rel="noreferrer" aria-label="Read Combating Deepfakes on Entrepreneur">
+              <img src="assets/img/newsroom-assets/articles/05.webp" alt="Combating Deepfakes" loading="lazy" />
+              <span class="nr-card-idx">05</span>
+              <span class="nr-card-source">Entrepreneur</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">CYBERSECURITY</span>
+                <span>DEEPFAKES</span>
+              </div>
+              <h2>Combating Deepfakes</h2>
+              <p>Entrepreneur feature exploring advanced biometric liveness detection and visual neural analysis to counteract generative forgery.</p>
+              <a class="nr-card-link" href="https://www.entrepreneur.com/en-in/technology/combating-deep-fakes/466415" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 06 -->
+          <article class="nr-card" data-category="interviews" data-source="IT Voice" data-title="“Artificial intelligence has been growing since its inception in 1956.” — Dr. Shreeram Iyer, Chairman & Group CEO, Prisma AI">
+            <a class="nr-card-visual" href="https://www.itvoice.in/artificial-intelligence-has-been-growing-since-its-inception-in-1956-dr-shreeram-iyer-chairman-and-group-chief-executive-officer-prisma-ai" target="_blank" rel="noreferrer" aria-label="Read Dr. Shreeram Iyer interview on IT Voice">
+              <img src="assets/img/newsroom-assets/articles/06.webp" alt="Dr. Shreeram Iyer interview" loading="lazy" />
+              <span class="nr-card-idx">06</span>
+              <span class="nr-card-source">IT Voice</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">LEADERSHIP</span>
+                <span>EXECUTIVE INTERVIEW</span>
+              </div>
+              <h2>“Artificial intelligence has been growing since its inception in 1956.” — Dr. Shreeram Iyer, Chairman &amp; Group CEO, Prisma AI</h2>
+              <p>Exclusive executive dialogue tracing the historical evolution of artificial intelligence and Prisma AI's modern technological focus.</p>
+              <a class="nr-card-link" href="https://www.itvoice.in/artificial-intelligence-has-been-growing-since-its-inception-in-1956-dr-shreeram-iyer-chairman-and-group-chief-executive-officer-prisma-ai" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 07 -->
+          <article class="nr-card" data-category="industry" data-source="Express Computer" data-title="AI Sector outlook for the year 2023, expectations from the upcoming year">
+            <a class="nr-card-visual" href="https://www.expresscomputer.in/news/ai-sector-outlook-for-the-year-2023-expectations-from-the-upcoming-year/93836/" target="_blank" rel="noreferrer" aria-label="Read AI Sector outlook on Express Computer">
+              <img src="assets/img/newsroom-assets/articles/07.webp" alt="AI Sector outlook" loading="lazy" />
+              <span class="nr-card-idx">07</span>
+              <span class="nr-card-source">Express Computer</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">INDUSTRY OUTLOOK</span>
+                <span>FORECAST</span>
+              </div>
+              <h2>AI Sector outlook for the year 2023, expectations from the upcoming year</h2>
+              <p>Authoritative industry outlook detailing how enterprises are moving from experimentation to scaled computer vision integration.</p>
+              <a class="nr-card-link" href="https://www.expresscomputer.in/news/ai-sector-outlook-for-the-year-2023-expectations-from-the-upcoming-year/93836/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 08 -->
+          <article class="nr-card" data-category="travel" data-source="Times Tech" data-title="Artificial Intelligence Simplifying Lives Of Citizens During Travel">
+            <a class="nr-card-visual" href="https://timestech.in/artificial-intelligence-simplifying-lives-of-citizens-during-travel/" target="_blank" rel="noreferrer" aria-label="Read AI Simplifying Lives During Travel on Times Tech">
+              <img src="assets/img/newsroom-assets/articles/08.webp" alt="AI Simplifying Travel" loading="lazy" />
+              <span class="nr-card-idx">08</span>
+              <span class="nr-card-source">Times Tech</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">SMART TRAVEL</span>
+                <span>AVIATION</span>
+              </div>
+              <h2>Artificial Intelligence Simplifying Lives Of Citizens During Travel</h2>
+              <p>Examining how biometric travel touchpoints, seamless boarding gates, and lost baggage tracking eliminate transit friction.</p>
+              <a class="nr-card-link" href="https://timestech.in/artificial-intelligence-simplifying-lives-of-citizens-during-travel/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 09 -->
+          <article class="nr-card" data-category="security" data-source="Times Tech" data-title="Building Safer and Empowered Society with Artificial Intelligence">
+            <a class="nr-card-visual" href="https://timestech.in/building-safer-and-empowered-society-with-artificial-intelligence/" target="_blank" rel="noreferrer" aria-label="Read Building Safer Society on Times Tech">
+              <img src="assets/img/newsroom-assets/articles/09.webp" alt="Building Safer Society with AI" loading="lazy" />
+              <span class="nr-card-idx">09</span>
+              <span class="nr-card-source">Times Tech</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">PUBLIC SAFETY</span>
+                <span>COMMUNITY</span>
+              </div>
+              <h2>Building Safer and Empowered Society with Artificial Intelligence</h2>
+              <p>How ethical visual surveillance, early danger detection, and automated crowd assistance empower communities.</p>
+              <a class="nr-card-link" href="https://timestech.in/building-safer-and-empowered-society-with-artificial-intelligence/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 10 -->
+          <article class="nr-card" data-category="industry" data-source="Online Media Cafe" data-title="List of 5 Companies in India providing AI technology">
+            <a class="nr-card-visual" href="https://onlinemediacafe.com/business/top-5-companies-in-india-providing-ai-technology/" target="_blank" rel="noreferrer" aria-label="Read Top 5 AI Companies in India">
+              <img src="assets/img/newsroom-assets/articles/10.webp" alt="Top 5 Companies in India" loading="lazy" />
+              <span class="nr-card-idx">10</span>
+              <span class="nr-card-source">Online Media Cafe</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">RANKING</span>
+                <span>INNOVATION</span>
+              </div>
+              <h2>List of 5 Companies in India providing AI technology</h2>
+              <p>Prisma AI selected among the top five tech powerhouses driving native artificial intelligence research and deployments in India.</p>
+              <a class="nr-card-link" href="https://onlinemediacafe.com/business/top-5-companies-in-india-providing-ai-technology/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 11 -->
+          <article class="nr-card" data-category="industry" data-source="Prisma AI" data-title="Can Integrating AI In Business Help Brands To Boost Their Advertising & Marketing Activities?">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read Integrating AI in Business">
+              <img src="assets/img/newsroom-assets/articles/11.webp" alt="AI in Advertising" loading="lazy" />
+              <span class="nr-card-idx">11</span>
+              <span class="nr-card-source">Prisma AI</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">MARKETING</span>
+                <span>ANALYTICS</span>
+              </div>
+              <h2>Can Integrating AI In Business Help Brands To Boost Their Advertising &amp; Marketing Activities?</h2>
+              <p>Analyzing audience sentiment, demographic engagement, and shelf visibility metrics through non-intrusive computer vision.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 12 -->
+          <article class="nr-card" data-category="security" data-source="Times Tech" data-title="Increasing Role of Technology in Future of Security">
+            <a class="nr-card-visual" href="https://timestech.in/increasing-role-of-technology-in-future-of-security/" target="_blank" rel="noreferrer" aria-label="Read Increasing Role of Technology on Times Tech">
+              <img src="assets/img/newsroom-assets/articles/12.webp" alt="Role of Technology in Security" loading="lazy" />
+              <span class="nr-card-idx">12</span>
+              <span class="nr-card-source">Times Tech</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">SECURITY</span>
+                <span>ENTERPRISE TRUST</span>
+              </div>
+              <h2>Increasing Role of Technology in Future of Security</h2>
+              <p>Moving from reactive video surveillance to proactive automated threat detection, intrusion alarms, and perimeter fortification.</p>
+              <a class="nr-card-link" href="https://timestech.in/increasing-role-of-technology-in-future-of-security/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 13 -->
+          <article class="nr-card" data-category="industry" data-source="Business Newsweek" data-title="Five global companies using Artificial Intelligence in the Manufacturing Sector">
+            <a class="nr-card-visual" href="https://businessnewsweek.in/business/five-global-companies-using-artificial-intelligence-in-the-manufacturing-sector/" target="_blank" rel="noreferrer" aria-label="Read Five Global Companies on Business Newsweek">
+              <img src="assets/img/newsroom-assets/articles/13.webp" alt="Global Companies in Manufacturing" loading="lazy" />
+              <span class="nr-card-idx">13</span>
+              <span class="nr-card-source">Business Newsweek</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">MANUFACTURING</span>
+                <span>GLOBAL TECH</span>
+              </div>
+              <h2>Five global companies using Artificial Intelligence in the Manufacturing Sector</h2>
+              <p>Global analysis spotlighting assembly line quality control, defect detection, and automated pallet verification systems.</p>
+              <a class="nr-card-link" href="https://businessnewsweek.in/business/five-global-companies-using-artificial-intelligence-in-the-manufacturing-sector/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 14 -->
+          <article class="nr-card" data-category="interviews" data-source="Times of India" data-title="The Future of Empathetic AI in Today’s Technological World">
+            <a class="nr-card-visual" href="https://timesofindia.indiatimes.com/blogs/voices/the-future-of-empathetic-ai-in-todays-technological-world/" target="_blank" rel="noreferrer" aria-label="Read Empathetic AI on Times of India">
+              <img src="assets/img/newsroom-assets/articles/14.webp" alt="Empathetic AI in Today's World" loading="lazy" />
+              <span class="nr-card-idx">14</span>
+              <span class="nr-card-source">Times of India</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">LEADERSHIP VOICES</span>
+                <span>OP-ED</span>
+              </div>
+              <h2>The Future of Empathetic AI in Today’s Technological World</h2>
+              <p>Times of India Voices column on humanizing artificial intelligence: designing algorithms that recognize human vulnerability and aid people in distress.</p>
+              <a class="nr-card-link" href="https://timesofindia.indiatimes.com/blogs/voices/the-future-of-empathetic-ai-in-todays-technological-world/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 15 -->
+          <article class="nr-card" data-category="industry" data-source="Prisma AI" data-title="Accelerating the Pace of AI">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read Accelerating the Pace of AI">
+              <img src="assets/img/newsroom-assets/articles/15.webp" alt="Accelerating the Pace of AI" loading="lazy" />
+              <span class="nr-card-idx">15</span>
+              <span class="nr-card-source">Prisma AI</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">THOUGHT LEADERSHIP</span>
+                <span>INNOVATION</span>
+              </div>
+              <h2>Accelerating the Pace of AI</h2>
+              <p>Exploring how self-learning neural networks and agile deployment frameworks speed up real-world computer vision maturity.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 16 -->
+          <article class="nr-card" data-category="interviews" data-source="Analytics Insight" data-title="We Aim to Elevate the Scope of AI with Intelligent Cameras">
+            <a class="nr-card-visual" href="https://www.analyticsinsight.net/we-aim-to-elevate-the-scope-of-ai-with-intelligent-cameras-says-shreeram-iyer/" target="_blank" rel="noreferrer" aria-label="Read Intelligent Cameras on Analytics Insight">
+              <img src="assets/img/newsroom-assets/articles/16.webp" alt="Intelligent Cameras Interview" loading="lazy" />
+              <span class="nr-card-idx">16</span>
+              <span class="nr-card-source">Analytics Insight</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">INTERVIEW</span>
+                <span>INTELLIGENT VISION</span>
+              </div>
+              <h2>We Aim to Elevate the Scope of AI with Intelligent Cameras</h2>
+              <p>Dr. Shreeram Iyer discusses turning passive optical lenses into active cognitive intelligence sensors capable of on-the-fly decision science.</p>
+              <a class="nr-card-link" href="https://www.analyticsinsight.net/we-aim-to-elevate-the-scope-of-ai-with-intelligent-cameras-says-shreeram-iyer/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 17 -->
+          <article class="nr-card" data-category="security" data-source="TechGraph" data-title="How Is Fintech Industry Utilizing AI To Its Best">
+            <a class="nr-card-visual" href="https://techgraph.co/fintech/how-is-fintech-industry-utilizing-ai-to-its-best/" target="_blank" rel="noreferrer" aria-label="Read Fintech Industry AI on TechGraph">
+              <img src="assets/img/newsroom-assets/articles/17.webp" alt="Fintech Utilizing AI" loading="lazy" />
+              <span class="nr-card-idx">17</span>
+              <span class="nr-card-source">TechGraph</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">FINTECH</span>
+                <span>BIOMETRICS</span>
+              </div>
+              <h2>How Is Fintech Industry Utilizing AI To Its Best</h2>
+              <p>Facial payment authorization, ATM intrusion detection, and active/passive liveness validation securing financial institutions.</p>
+              <a class="nr-card-link" href="https://techgraph.co/fintech/how-is-fintech-industry-utilizing-ai-to-its-best/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 18 -->
+          <article class="nr-card" data-category="industry" data-source="Express Computer" data-title="How Is Visual Based Artificial Intelligence Impacting Industries">
+            <a class="nr-card-visual" href="https://www.expresscomputer.in/artificial-intelligence-ai/how-is-visual-based-artificial-intelligence-impacting-industries-and-helping-in-making-their-functioning-easy/86177/" target="_blank" rel="noreferrer" aria-label="Read Visual AI Impact on Express Computer">
+              <img src="assets/img/newsroom-assets/articles/18.webp" alt="Visual AI Impacting Industries" loading="lazy" />
+              <span class="nr-card-idx">18</span>
+              <span class="nr-card-source">Express Computer</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">TRANSFORMATION</span>
+                <span>OPERATIONS</span>
+              </div>
+              <h2>How Is Visual Based Artificial Intelligence Impacting Industries</h2>
+              <p>From healthcare hygiene verification to railway safety, visual intelligence automates high-volume operational workflows.</p>
+              <a class="nr-card-link" href="https://www.expresscomputer.in/artificial-intelligence-ai/how-is-visual-based-artificial-intelligence-impacting-industries-and-helping-in-making-their-functioning-easy/86177/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 19 -->
+          <article class="nr-card" data-category="interviews" data-source="IT Voice" data-title="Prisma AI working on Augmented & Virtual Reality as a leader in Visual AI solutions: Interview Dr. Shreeram Iyer">
+            <a class="nr-card-visual" href="https://www.itvoice.in/prisma-ai-working-on-augmented-virtual-reality-trying-best-development-of-virtual-space-as-a-leader-in-visual-based-ai-solutions-products-interview-dr-shree-ram-iyer" target="_blank" rel="noreferrer" aria-label="Read AR & VR Interview on IT Voice">
+              <img src="assets/img/newsroom-assets/articles/19.webp" alt="AR and VR Interview" loading="lazy" />
+              <span class="nr-card-idx">19</span>
+              <span class="nr-card-source">IT Voice</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">SPATIAL AI</span>
+                <span>INTERVIEW</span>
+              </div>
+              <h2>Prisma AI working on Augmented &amp; Virtual Reality as a leader in Visual AI solutions: Interview Dr. Shreeram Iyer</h2>
+              <p>Expanding the frontiers of spatial computing with computer vision algorithms that interpret complex 3D environments.</p>
+              <a class="nr-card-link" href="https://www.itvoice.in/prisma-ai-working-on-augmented-virtual-reality-trying-best-development-of-virtual-space-as-a-leader-in-visual-based-ai-solutions-products-interview-dr-shree-ram-iyer" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 20 -->
+          <article class="nr-card" data-category="industry" data-source="Digital First Magazine" data-title="How is AI shaping the future of technology?">
+            <a class="nr-card-visual" href="https://www.digitalfirstmagazine.com/how-is-ai-shaping-the-future-of-technology/" target="_blank" rel="noreferrer" aria-label="Read Shaping Future of Tech on Digital First">
+              <img src="assets/img/newsroom-assets/articles/20.webp" alt="Shaping the Future of Tech" loading="lazy" />
+              <span class="nr-card-idx">20</span>
+              <span class="nr-card-source">Digital First</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">FUTURE OF TECH</span>
+                <span>FEATURE</span>
+              </div>
+              <h2>How is AI shaping the future of technology?</h2>
+              <p>Global magazine feature dissecting the inflection points where neural inference shifts from server clusters to real-time edge devices.</p>
+              <a class="nr-card-link" href="https://www.digitalfirstmagazine.com/how-is-ai-shaping-the-future-of-technology/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 21 -->
+          <article class="nr-card" data-category="interviews" data-source="DQ India" data-title="Prisma AI envisions a future where AI will become a common tool used daily by mankind: Dr. Shreeram Iyer">
+            <a class="nr-card-visual" href="https://www.dqindia.com/prisma-ai-envisions-a-future-where-ai-will-become-a-common-tool-used-daily-by-mankind-dr-sreeram-iyer/" target="_blank" rel="noreferrer" aria-label="Read DQ India Interview with Dr. Shreeram Iyer">
+              <img src="assets/img/newsroom-assets/articles/21.webp" alt="DQ India Interview" loading="lazy" />
+              <span class="nr-card-idx">21</span>
+              <span class="nr-card-source">DQ India</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">DATAQUEST</span>
+                <span>EXECUTIVE VISION</span>
+              </div>
+              <h2>Prisma AI envisions a future where AI will become a common tool used daily by mankind: Dr. Shreeram Iyer</h2>
+              <p>Dataquest leadership conversation addressing accessibility, everyday utility, and ethical frameworks for visual AI.</p>
+              <a class="nr-card-link" href="https://www.dqindia.com/prisma-ai-envisions-a-future-where-ai-will-become-a-common-tool-used-daily-by-mankind-dr-sreeram-iyer/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 22 -->
+          <article class="nr-card" data-category="interviews" data-source="Prisma AI" data-title="Expert Talk — Focus on creating use cases for the humanization of AI">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read Humanization of AI">
+              <img src="assets/img/newsroom-assets/articles/22.webp" alt="Humanization of AI" loading="lazy" />
+              <span class="nr-card-idx">22</span>
+              <span class="nr-card-source">Prisma AI</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">EXPERT TALK</span>
+                <span>HUMAN-CENTRIC AI</span>
+              </div>
+              <h2>Expert Talk — Focus on creating use cases for the humanization of AI</h2>
+              <p>Designing algorithmic solutions tailored to empower citizens with specialized needs, elderly passengers, and mothers with infants.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 23 -->
+          <article class="nr-card" data-category="travel" data-source="Prisma AI" data-title="Prisma AI Has an ‘Eye on You’ at Adani Airports">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read Adani Airports Feature">
+              <img src="assets/img/newsroom-assets/articles/23.webp" alt="Adani Airports Feature" loading="lazy" />
+              <span class="nr-card-idx">23</span>
+              <span class="nr-card-source">Prisma AI</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">AVIATION</span>
+                <span>ADANI AIRPORTS</span>
+              </div>
+              <h2>Prisma AI Has an ‘Eye on You’ at Adani Airports</h2>
+              <p>Deploying GrySCAN and GryFAS technologies at prominent Adani international airport hubs to enhance passenger flow and security.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 24 -->
+          <article class="nr-card" data-category="travel" data-source="Times Tech" data-title="Prisma AI’s Veri5 Transforms Pro Kabaddi Fan Experience">
+            <a class="nr-card-visual" href="https://timestech.in/prisma-ais-veri5-transforms-pro-kabaddi-fan-experience/" target="_blank" rel="noreferrer" aria-label="Read Pro Kabaddi Veri5 Transformation">
+              <img src="assets/img/newsroom-assets/articles/24.webp" alt="Pro Kabaddi Fan Experience" loading="lazy" />
+              <span class="nr-card-idx">24</span>
+              <span class="nr-card-source">Times Tech</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">SPORTS TECH</span>
+                <span>VERI5</span>
+              </div>
+              <h2>Prisma AI’s Veri5 Transforms Pro Kabaddi Fan Experience</h2>
+              <p>Fast-track contactless facial turnstiles streamline stadium entry for thousands of sports enthusiasts with sub-second verification.</p>
+              <a class="nr-card-link" href="https://timestech.in/prisma-ais-veri5-transforms-pro-kabaddi-fan-experience/" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 25 -->
+          <article class="nr-card" data-category="industry" data-source="Prisma AI" data-title="AI Ethics and Responsible Innovation: Ensuring Ethical Practices in Computer Vision">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read AI Ethics and Responsible Innovation">
+              <img src="assets/img/newsroom-assets/articles/25.webp" alt="AI Ethics & Responsible Innovation" loading="lazy" />
+              <span class="nr-card-idx">25</span>
+              <span class="nr-card-source">Prisma AI</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">GOVERNANCE</span>
+                <span>RESPONSIBLE AI</span>
+              </div>
+              <h2>AI Ethics and Responsible Innovation: Ensuring Ethical Practices in Computer Vision</h2>
+              <p>Establishing transparent audit trails, algorithmic fairness, and strict consent models for optical surveillance systems.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 26 -->
+          <article class="nr-card" data-category="security" data-source="Prisma AI" data-title="Enhancing Security and Privacy in the Age of Computer Vision">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read Enhancing Security and Privacy">
+              <img src="assets/img/newsroom-assets/articles/26.webp" alt="Security & Privacy in Computer Vision" loading="lazy" />
+              <span class="nr-card-idx">26</span>
+              <span class="nr-card-source">Prisma AI</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">PRIVACY</span>
+                <span>DATA INTEGRITY</span>
+              </div>
+              <h2>Enhancing Security and Privacy in the Age of Computer Vision</h2>
+              <p>Zero-knowledge biometric storage, on-premise inference, and privacy-preserving mathematical vector hashing.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 27 -->
+          <article class="nr-card" data-category="travel" data-source="Prisma AI" data-title="Technology and sports merge: Facial recognition takes center stage">
+            <a class="nr-card-visual" href="https://www.prisma.ai/press-releases" target="_blank" rel="noreferrer" aria-label="Read Technology and Sports Merge">
+              <img src="assets/img/newsroom-assets/articles/27.webp" alt="Sports & Technology Merge" loading="lazy" />
+              <span class="nr-card-idx">27</span>
+              <span class="nr-card-source">Prisma AI</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">SPORTS DYNAMICS</span>
+                <span>BIOMETRICS</span>
+              </div>
+              <h2>Technology and sports merge: Facial recognition takes center stage</h2>
+              <p>Revolutionizing VIP hospitality, ticketing verification, and perimeter control across major athletic championships.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/press-releases" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 28 -->
+          <article class="nr-card" data-category="industry" data-source="Prisma AI" data-title="First in India, First in Computer Vision: Prisma AI Shines with ISO 42000:2023 Certification">
+            <a class="nr-card-visual" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer" aria-label="Read ISO 42001 Certification Announcement">
+              <img src="assets/img/newsroom-assets/articles/28.webp" alt="ISO Certification" loading="lazy" />
+              <span class="nr-card-idx">28</span>
+              <span class="nr-card-source">Prisma AI</span>
+            </a>
+            <div class="nr-card-body">
+              <div class="nr-card-meta">
+                <span class="nr-card-category">ISO 42001:2023</span>
+                <span>MILESTONE</span>
+              </div>
+              <h2>First in India, First in Computer Vision: Prisma AI Shines with ISO 42000:2023 Certification</h2>
+              <p>Setting the national gold standard for ethical, trustworthy, and rigorously validated enterprise computer vision solutions.</p>
+              <a class="nr-card-link" href="https://www.prisma.ai/articles" target="_blank" rel="noreferrer">
+                <span>Read More</span>
+                <i>→</i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Empty State -->
+          <div class="nr-no-results">
+            <h4>No matching articles found</h4>
+            <p>Try adjusting your search query or selecting a different category filter.</p>
+            <button type="button" class="nr-reset-btn" data-nr-reset>Reset Filters</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04 · MEDIA RELATIONS & INQUIRIES BANNER
+         ==================================================================== -->
+    <section class="nr-media-banner">
+      <div class="nr-inner">
+        <div class="nr-media-card">
+          <div class="nr-media-copy">
+            <div class="nr-kicker"><span>02</span><i></i> PRESS &amp; MEDIA INQUIRIES</div>
+            <h3>Looking to feature Prisma AI or interview leadership?</h3>
+            <p>Our corporate communications office assists journalists, analysts, and tech editors with high-resolution brand assets, spokesperson interviews, and verified technical briefings.</p>
+          </div>
+          <div class="nr-media-action">
+            <a class="nr-media-btn" href="contact.html">
+              <span>Contact Media Relations</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="global-footer"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/newsroom.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Development and scratch files
+scratch/
+.gemini/
+*.log
+.DS_Store
+Thumbs.db
