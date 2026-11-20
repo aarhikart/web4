@@ -41,6 +41,7 @@ A complete, modern, responsive website for Prisma AI Corporation built with HTML
 ├── contact.html                  # Global Offices, Inquiries & Lead Forms
 ├── articles.html                 # Technical Deep Dives & Industry Insights
 ├── blogs.html                    # Product Announcements & Engineering Posts
+├── blog-*.html                   # 16 Detailed Single Blog / Insight Articles (Complete content & metadata)
 ├── press-releases.html           # Corporate News & Global Media Releases
 ├── disclaimer.html               # Corporate Legal Disclaimer
 ├── important-notice.html         # Shareholder & Trading Advisory
@@ -53,8 +54,8 @@ A complete, modern, responsive website for Prisma AI Corporation built with HTML
 ## 🛠️ Features & Highlights
 
 1. **Light & Dark Theme Engine:** Seamless theme switching with high contrast and smooth transitions.
-2. **20 Complete HTML Pages:** Fully wired navigation with zero broken internal links.
-3. **Optimized Typography:** Uses `Space Grotesk`, `Inter`, and `JetBrains Mono` with accessible font scaling (≥12.5px).
+2. **36 Complete HTML Pages:** 20 core pages + 16 dedicated rich blog detail pages with zero broken internal links.
+3. **Optimized Balanced Typography:** Uses `Space Grotesk`, `Inter`, and `JetBrains Mono` with balanced, professional heading scales (no oversized titles) and accessible font scaling (≥12.5px).
 4. **Clean Dependencies:** Pure vanilla HTML/CSS/JS without heavy runtime dependencies.
 
 ## 💻 Getting Started

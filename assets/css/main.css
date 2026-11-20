@@ -220,7 +220,7 @@ em {
   letter-spacing:-.052em;
   max-width:790px;
   margin-top:30px;
-  font-size:clamp(50px,5vw,80px);
+  font-size:clamp(30px,4vw,50px);
   font-weight:500;
   line-height:.99}
 .hero-copy>p {
@@ -403,7 +403,7 @@ em {
 .section-heading {
   max-width:760px}
 .section-heading h2 {
-  font:500 clamp(38px, 4.2vw, 64px)/1.06 var(--display);
+  font:500 clamp(24px, 2.8vw, 36px)/1.18 var(--display);
   letter-spacing:-.045em;
   margin-top:24px}
 .section-heading>p {
@@ -1240,7 +1240,7 @@ em {
   box-shadow:0 0 12px var(--cyan);
   border-radius:50%}
 .cta-section h2 {
-  font:500 clamp(52px,6vw,90px)/.96 var(--display);
+  font:500 clamp(26px,3.4vw,42px)/1.16 var(--display);
   letter-spacing:-.055em;
   margin-top:30px;
   position:relative}
@@ -1446,7 +1446,7 @@ to {
   min-height:auto;
   padding:140px 20px 80px}
 .hero h1 {
-  font-size:clamp(44px,13vw,64px)}
+  font-size:clamp(28px,7vw,38px)}
 .hero-copy>p {
   font-size:14px}
 .hero-actions,.cta-actions {
@@ -1580,7 +1580,7 @@ to {
 .cta-section {
   min-height:680px}
 .cta-section h2 {
-  font-size:54px}
+  font-size:28px}
 .footer-main {
   grid-template-columns:repeat(2,1fr)}
 .footer-brand,.newsletter {
@@ -1731,7 +1731,7 @@ to {
 .about-hero h1 {
   z-index:2;
   max-width:1000px;
-  font:500 clamp(88px,15vw,230px)/.78 var(--display);
+  font:500 clamp(30px,4vw,50px)/1.12 var(--display);
   letter-spacing:-.08em;
   margin-top:24px;
   position:relative}
@@ -1762,7 +1762,7 @@ to {
   margin-bottom:78px;
   display:flex}
 .about-section-title h2 {
-  font:500 clamp(52px,7vw,104px)/.9 var(--display);
+  font:500 clamp(24px,2.8vw,36px)/1.18 var(--display);
   letter-spacing:-.06em;
   text-align:right}
 .about-profile-list {
@@ -2027,7 +2027,7 @@ to {
   right:-30px}
 .about-hero h1 {
   margin-top:38px;
-  font-size:clamp(76px,26vw,120px);
+  font-size:clamp(30px,4vw,50px);
   line-height:.82}
 .about-intro {
   grid-template-columns:1fr;
@@ -2043,7 +2043,7 @@ to {
   margin-bottom:55px}
 .about-section-title h2 {
   text-align:left;
-  font-size:54px}
+  font-size:26px}
 .about-profile {
   grid-template-columns:42px 1fr;
   gap:18px;
@@ -2147,7 +2147,7 @@ to {
 .products-hero h1 {
   z-index:3;
   width:max-content;
-  font:500 clamp(100px,15vw,220px)/.78 var(--display);
+  font:500 clamp(32px,4vw,52px)/1.12 var(--display);
   letter-spacing:-.08em;
   text-shadow:0 24px 65px #00000073;
   margin-top:26px;
@@ -2328,7 +2328,7 @@ to {
   position:relative;
   box-shadow:45px 0 90px #02060d8c}
 .demo-form-wrap h2 {
-  font:500 clamp(52px,5vw,78px)/.95 var(--display);
+  font:500 clamp(24px,2.8vw,36px)/1.18 var(--display);
   letter-spacing:-.055em;
   margin-top:23px}
 .demo-form-wrap form {
@@ -2456,7 +2456,7 @@ to {
   min-height:760px;
   padding:145px 20px 70px}
 .products-hero h1 {
-  font-size:clamp(78px,25vw,116px)}
+  font-size:clamp(28px,6vw,38px)}
 .products-hero-contact-sheet {
   width:auto;
   inset:355px 20px 55px}
@@ -2657,7 +2657,7 @@ to {
   display:flex}
 .product-section-head h1,.product-section-head h2 {
   width:min(100%,820px);
-  font:500 clamp(48px,5.8vw,88px)/.95 var(--display);
+  font:500 clamp(26px,3.2vw,40px)/1.16 var(--display);
   letter-spacing:-.055em}
 .product-feature-grid {
   border-top:1px solid #26aae175;
@@ -2802,7 +2802,7 @@ to {
   padding:145px max(7vw,32px);
   display:grid}
 .product-demo-intro h2 {
-  font:500 clamp(54px,6vw,88px)/.94 var(--display);
+  font:500 clamp(24px,2.8vw,36px)/1.18 var(--display);
   letter-spacing:-.06em;
   margin-top:28px}
 .product-demo-intro>p {
@@ -2903,7 +2903,7 @@ to {
 .product-capabilities,.product-outcomes,.product-use-cases,.product-demo {
   padding:100px 20px}
 .product-section-head h1,.product-section-head h2 {
-  font-size:48px}
+  font-size:28px}
 .product-feature-grid,.product-outcome-grid {
   grid-template-columns:1fr;
   margin-top:58px}
@@ -2969,7 +2969,7 @@ to {
 .industries-hero h1 {
   z-index:2;
   max-width:1120px;
-  font:500 clamp(58px,7.8vw,118px)/.92 var(--display);
+  font:500 clamp(30px,4vw,50px)/1.12 var(--display);
   letter-spacing:-.065em;
   position:relative}
 .industries-hero-lines {
@@ -3088,7 +3088,7 @@ to {
   padding:0 max(7vw,32px);
   display:flex}
 .deployments-heading h2 {
-  font:500 clamp(48px,6vw,88px)/.95 var(--display);
+  font:500 clamp(24px,2.8vw,36px)/1.18 var(--display);
   letter-spacing:-.055em}
 .deployments-heading>div {
   gap:10px;
@@ -3186,7 +3186,7 @@ to {
   min-height:610px;
   padding:155px 20px 85px}
 .industries-hero h1 {
-  font-size:clamp(54px,15vw,76px)}
+  font-size:clamp(28px,6vw,38px)}
 .industries-hero-lines {
   display:none}
 .industry-atlas {
@@ -3207,7 +3207,7 @@ to {
   align-items:flex-start;
   padding:0 20px}
 .deployments-heading h2 {
-  font-size:52px}
+  font-size:26px}
 .deployment-rail {
   padding:52px 20px 15px}
 .deployment-card {
@@ -3289,7 +3289,7 @@ to {
   position:relative}
 .gryphos-intro h1 {
   max-width:550px;
-  font:500 clamp(48px,5.8vw,88px)/.94 var(--display);
+  font:500 clamp(30px,4vw,48px)/1.12 var(--display);
   letter-spacing:-.06em}
 .gryphos-intro img {
   filter:drop-shadow(0 20px 45px #00000080);
@@ -3320,7 +3320,7 @@ to {
   padding:145px max(7vw,32px)}
 .core-technologies>h2 {
   max-width:980px;
-  font:500 clamp(52px,6.8vw,98px)/.94 var(--display);
+  font:500 clamp(24px,3vw,38px)/1.18 var(--display);
   letter-spacing:-.06em}
 .how-it-works {
   border-top:1px solid #26aae175;
@@ -3537,7 +3537,7 @@ to {
   padding:0 max(7vw,32px);
   display:flex}
 .core-library-heading h2 {
-  font:500 clamp(56px,7vw,102px)/.9 var(--display);
+  font:500 clamp(24px,3vw,38px)/1.18 var(--display);
   letter-spacing:-.06em}
 .core-library-heading>div {
   gap:10px;
@@ -3633,7 +3633,7 @@ to {
   color:#26aae1;
   font:9px var(--mono)}
 .engine-stage-copy h3 {
-  font:500 clamp(42px,5vw,74px)/.94 var(--display);
+  font:500 clamp(20px,2.2vw,28px)/1.25 var(--display);
   letter-spacing:-.055em;
   margin-top:22px}
 .engine-stage-copy p {
@@ -3735,7 +3735,7 @@ to {
   top:180px;
   right:-140px}
 .gryphos-intro h1 {
-  font-size:58px}
+  font-size:30px}
 .gryphos-intro img {
   width:220px}
 .gryphos-copy {
@@ -3747,7 +3747,7 @@ to {
 .core-technologies {
   padding:100px 20px}
 .core-technologies>h2 {
-  font-size:52px}
+  font-size:26px}
 .how-it-works {
   margin-top:65px}
 .how-copy {
@@ -3791,7 +3791,7 @@ to {
   align-items:flex-start;
   padding:0 20px}
 .core-library-heading h2 {
-  font-size:58px}
+  font-size:26px}
 .engine-console {
   margin:55px 20px 0}
 .engine-stage {
@@ -3860,7 +3860,7 @@ to {
   position:relative}
 .company-hero-title h1 {
   max-width:890px;
-  font:500 clamp(66px, 8.2vw, 126px) / .92 var(--display);
+  font:500 clamp(30px, 4vw, 50px) / 1.12 var(--display);
   letter-spacing:-.065em;
   margin-top:25px}
 .company-identity {
@@ -3970,7 +3970,7 @@ to {
 .company-intro-copy {
   max-width:650px}
 .company-intro-copy h2 {
-  font:500 clamp(49px, 5vw, 76px) / .98 var(--display);
+  font:500 clamp(24px, 2.8vw, 36px) / 1.18 var(--display);
   letter-spacing:-.055em;
   margin-top:28px}
 .company-intro-copy>p {
@@ -4022,7 +4022,7 @@ to {
 .company-leader-copy {
   max-width:720px}
 .company-leader-copy h2 {
-  font:500 clamp(47px, 5.4vw, 82px) / .96 var(--display);
+  font:500 clamp(24px, 2.8vw, 36px) / 1.18 var(--display);
   letter-spacing:-.055em;
   margin-top:28px}
 .company-leader-copy>p {
@@ -4113,7 +4113,7 @@ to {
   display:flex}
 .company-section-heading h2 {
   max-width:920px;
-  font:500 clamp(49px, 6vw, 90px) / .95 var(--display);
+  font:500 clamp(24px, 2.8vw, 36px) / 1.18 var(--display);
   letter-spacing:-.06em;
   text-align:right}
 .culture-intro {
@@ -4539,7 +4539,7 @@ to {
   position:relative}
 .newsroom-hero h1 {
   max-width:1050px;
-  font:500 clamp(61px, 7.2vw, 108px) / .94 var(--display);
+  font:500 clamp(30px, 4vw, 48px) / 1.14 var(--display);
   letter-spacing:-.065em;
   margin-top:28px;
   animation:.85s ease-out both contact-copy-in}
@@ -4778,7 +4778,7 @@ to {
   min-height:650px;
   padding:150px 20px 80px}
 .newsroom-hero h1 {
-  font-size:53px}
+  font-size:30px}
 .newsroom-hero-index {
   border-top:1px solid var(--line-bright);
   border-left:0;
@@ -4860,7 +4860,7 @@ to {
 .company-hero-title {
   margin-bottom:210px}
 .company-hero-title h1 {
-  font-size:60px}
+  font-size:32px}
 .company-identity {
   grid-template-columns:1fr 1fr;
   gap:22px 10px;
@@ -4893,7 +4893,7 @@ to {
 .company-photo-frame {
   height:360px}
 .company-intro-copy h2 {
-  font-size:48px}
+  font-size:26px}
 .company-values {
   grid-template-columns:1fr;
   gap:24px;
@@ -4912,7 +4912,7 @@ to {
   min-height:0;
   padding:100px 20px}
 .company-leader-copy h2 {
-  font-size:49px}
+  font-size:26px}
 .company-leader blockquote {
   margin-top:40px;
   font-size:23px}
@@ -4930,7 +4930,7 @@ to {
   align-items:flex-start}
 .company-section-heading h2 {
   text-align:left;
-  font-size:49px}
+  font-size:26px}
 .culture-intro {
   grid-template-columns:1fr;
   gap:35px;
@@ -5154,7 +5154,7 @@ to {
   width:min(100%,850px);
   position:relative}
 .jobs-hero h1 {
-  font:500 clamp(63px, 7.3vw, 110px) / .93 var(--display);
+  font:500 clamp(30px, 4vw, 48px) / 1.14 var(--display);
   letter-spacing:-.065em;
   margin-top:28px}
 .jobs-hero-copy>p {
@@ -5215,7 +5215,7 @@ to {
   display:flex}
 .jobs-section-heading h2 {
   width:min(100%,870px);
-  font:500 clamp(49px, 5.8vw, 88px) / .95 var(--display);
+  font:500 clamp(24px, 2.8vw, 36px) / 1.18 var(--display);
   letter-spacing:-.06em}
 .jobs-values {
   background:var(--line);
@@ -5262,7 +5262,7 @@ to {
   position:sticky;
   top:150px}
 .jobs-life-copy h2 {
-  font:500 clamp(49px, 5.6vw, 84px) / .95 var(--display);
+  font:500 clamp(24px, 2.8vw, 36px) / 1.18 var(--display);
   letter-spacing:-.06em;
   margin-top:28px}
 .jobs-life-copy>p {
@@ -5461,7 +5461,7 @@ to {
   letter-spacing:.16em}
 .jobs-cta h2 {
   max-width:940px;
-  font:500 clamp(58px, 7vw, 105px) / .93 var(--display);
+  font:500 clamp(26px, 3.4vw, 40px) / 1.16 var(--display);
   letter-spacing:-.065em;
   margin-top:28px}
 .jobs-cta p {
@@ -5623,7 +5623,7 @@ to {
   animation:.9s ease-out both contact-copy-in;
   position:relative}
 .contact-hero h1 {
-  font:500 clamp(105px, 16vw, 245px) / .78 var(--display);
+  font:500 clamp(32px, 4.2vw, 52px) / 1.1 var(--display);
   letter-spacing:-.085em;
   margin-top:28px}
 .contact-hero-copy>a {
@@ -5674,7 +5674,7 @@ to {
   display:flex}
 .contact-section-heading h2 {
   width:min(100%,850px);
-  font:500 clamp(52px, 6.2vw, 94px) / .94 var(--display);
+  font:500 clamp(24px, 2.8vw, 36px) / 1.18 var(--display);
   letter-spacing:-.06em}
 .office-list {
   border-top:1px solid #67e8f980;
@@ -5875,7 +5875,7 @@ to {
   min-height:950px;
   display:grid}
 .contact-form-intro h2 {
-  font:500 clamp(54px, 6vw, 90px) / .94 var(--display);
+  font:500 clamp(24px, 2.8vw, 36px) / 1.18 var(--display);
   letter-spacing:-.06em;
   margin-top:28px}
 .contact-form-intro>p {
@@ -6058,7 +6058,7 @@ to {
 .contact-hero-shade {
   background:linear-gradient(90deg,#02050cde,#02050c38),linear-gradient(#0000 42%,#02050c 100%)}
 .contact-hero h1 {
-  font-size:92px}
+  font-size:32px}
 .contact-hero-copy>a {
   margin-top:38px;
   font-size:20px}
@@ -6075,7 +6075,7 @@ to {
   flex-direction:column;
   align-items:flex-start}
 .contact-section-heading h2 {
-  font-size:49px}
+  font-size:26px}
 .office-list {
   margin-top:58px}
 .office-list article {
@@ -6116,7 +6116,7 @@ to {
 .contact-form-section {
   gap:60px}
 .contact-form-intro h2 {
-  font-size:50px}
+  font-size:26px}
 .contact-form {
   grid-template-columns:1fr;
   padding:35px 22px}
@@ -6129,7 +6129,7 @@ to {
   .global-footer .about-footer-grid {
   grid-template-columns:1fr}
 .contact-hero h1 {
-  font-size:78px}
+  font-size:28px}
 }
 @media (prefers-reduced-motion:reduce) {
   .contact-page *,.contact-page :before,.contact-page :after {
@@ -6159,7 +6159,7 @@ to {
 .jobs-hero-image:after {
   background:linear-gradient(90deg,#02070de6,#02070d59),linear-gradient(#02070d38 30%,#02070d 100%)}
 .jobs-hero h1 {
-  font-size:55px}
+  font-size:30px}
 .jobs-hero-copy>p {
   font-size:13px}
 .jobs-hero-actions {
@@ -6183,7 +6183,7 @@ to {
   flex-direction:column;
   align-items:flex-start}
 .jobs-section-heading h2 {
-  font-size:48px}
+  font-size:26px}
 .jobs-values {
   grid-template-columns:1fr;
   margin-top:58px}
@@ -6198,7 +6198,7 @@ to {
   position:relative;
   top:auto}
 .jobs-life-copy h2 {
-  font-size:49px}
+  font-size:26px}
 .jobs-life-gallery {
   grid-auto-rows:200px}
 .jobs-life-gallery .jobs-life-main {
@@ -6228,7 +6228,7 @@ to {
   min-height:680px;
   padding:100px 20px}
 .jobs-cta h2 {
-  font-size:56px}
+  font-size:28px}
 .jobs-cta .button {
   width:100%}
 }
@@ -6977,3 +6977,50 @@ p {
   color: #0284c7 !important;
 }
 
+
+
+/* ==========================================================================
+   PRODUCTION TYPOGRAPHY SCALE: GLOBAL HEADING BALANCE GUARDS
+   Enforces clean, balanced, and responsive proportions across all screen sizes
+   ========================================================================== */
+h1, .h1 {
+  font-size: clamp(1.85rem, 3.8vw, 2.9rem) !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.03em !important;
+}
+h2, .h2 {
+  font-size: clamp(1.45rem, 2.6vw, 2.15rem) !important;
+  line-height: 1.22 !important;
+  letter-spacing: -0.02em !important;
+}
+h3, .h3 {
+  font-size: clamp(1.18rem, 1.8vw, 1.48rem) !important;
+  line-height: 1.3 !important;
+  letter-spacing: -0.015em !important;
+}
+/* Allow hero display titles to have targeted prominence without blowing up */
+.hero h1,
+.about-hero h1,
+.products-hero h1,
+.industries-hero h1,
+.jobs-hero h1,
+.contact-hero h1,
+.nr-hero h1,
+.company-hero-title h1,
+.gryphos-intro h1 {
+  font-size: clamp(28px, 4vw, 50px) !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.035em !important;
+}
+
+/* Section titles */
+.section-heading h2,
+.product-section-head h2,
+.about-section-title h2,
+.deployments-heading h2,
+.company-section-heading h2,
+.jobs-section-heading h2,
+.contact-section-heading h2 {
+  font-size: clamp(24px, 2.8vw, 36px) !important;
+  line-height: 1.2 !important;
+}
