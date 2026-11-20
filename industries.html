@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
   <link rel="stylesheet" href="assets/css/main.css" />
   <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/industries-page.css" />
 </head>
 <body data-page="industries">
   <main class="industries-page">
@@ -18,250 +19,586 @@
     <!-- ====================================================================
          01 · INDUSTRIES HERO
          ==================================================================== -->
-    <section class="industries-hero">
-      <h1>Computer Vision Platform For Industries</h1>
-      <div class="industries-hero-lines" aria-hidden="true"></div>
+    <section class="ind-hero">
+      <div class="ind-inner">
+        <div class="ind-hero-head">
+          <div class="ind-hero-copy">
+            <div class="ind-kicker">
+              <span>01</span>
+              <i></i>
+              ENTERPRISE COMPUTER VISION PLATFORM
+            </div>
+            <h1>Computer Vision Platform For <em>Industries.</em></h1>
+            <p class="ind-hero-sub">Prisma AI operationalizes visual artificial intelligence across 7 mission-critical sectors—delivering predictive intelligence, biometric security, and real-time situational awareness at enterprise scale.</p>
+          </div>
+
+          <!-- Hero Stats Bento -->
+          <div class="ind-hero-stats" aria-label="Industries overview statistics">
+            <div class="ind-stat-item">
+              <span class="ind-stat-num">07</span>
+              <span class="ind-stat-label">Core Verticals</span>
+            </div>
+            <div class="ind-stat-item">
+              <span class="ind-stat-num">100M+</span>
+              <span class="ind-stat-label">Events Processed</span>
+            </div>
+            <div class="ind-stat-item">
+              <span class="ind-stat-num">99.8%</span>
+              <span class="ind-stat-label">Accuracy Rate</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Nav Sector Hub Pills -->
+        <nav class="ind-hub-nav" aria-label="Jump to industry sector">
+          <a href="#banking"><span>01</span> Banking &amp; Finance</a>
+          <a href="#aviation"><span>02</span> Aviation</a>
+          <a href="#infrastructure"><span>03</span> Infrastructure</a>
+          <a href="#security"><span>04</span> Security</a>
+          <a href="#education"><span>05</span> Education</a>
+          <a href="#events"><span>06</span> Events</a>
+          <a href="#manufacturing"><span>07</span> Manufacturing</a>
+        </nav>
+      </div>
     </section>
 
     <!-- ====================================================================
          02 · INDUSTRY ATLAS (7 Core Verticals)
          ==================================================================== -->
-    <section class="industry-atlas">
-      <article class="industry-panel industry-panel-1" id="banking">
-        <div class="industry-media">
-          <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=88&w=1600" alt="Banking and Finance visual AI" loading="lazy" />
-          <span>01</span>
+    <section class="ind-atlas-section" id="sectors">
+      <div class="ind-inner">
+        <div class="ind-atlas-header">
+          <div>
+            <div class="ind-kicker">
+              <span>02</span>
+              <i></i>
+              SECTOR CAPABILITIES &amp; INTEGRATIONS
+            </div>
+            <h2>Specialized Visual AI Across Critical Sectors</h2>
+          </div>
         </div>
-        <div class="industry-copy">
-          <h2>Banking &amp; Finance</h2>
-          <ul>
-            <li>Face recognition based financial transactions</li>
-            <li>Illegal object detection</li>
-            <li>Suspicious behaviour alert</li>
-            <li>Identification of lost bag</li>
-            <li>Tracking of attendance</li>
-            <li>Providing assistance to elderly</li>
-            <li>Many more...</li>
-          </ul>
-        </div>
-      </article>
 
-      <article class="industry-panel industry-panel-2" id="aviation">
-        <div class="industry-media">
-          <img src="https://images.unsplash.com/photo-1655919640606-28088c64edb0?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=88&w=1600" alt="Aviation visual AI" loading="lazy" />
-          <span>02</span>
-        </div>
-        <div class="industry-copy">
-          <h2>Aviation</h2>
-          <ul>
-            <li>Providing assistance to special individuals</li>
-            <li>Face-as-boarding pass for access</li>
-            <li>Providing assistance to elderly</li>
-            <li>Identification of lost bag</li>
-            <li>Alert for unattended bag/purse</li>
-            <li>Many more...</li>
-          </ul>
-        </div>
-      </article>
+        <div class="ind-atlas-grid">
+          
+          <!-- Sector 01: Banking & Finance -->
+          <article class="ind-card" id="banking">
+            <div class="ind-card-media">
+              <img src="assets/img/industries-assets/banking-group.jpg" alt="Banking and Finance Visual AI" loading="lazy" />
+              <span class="ind-badge">FINANCIAL BIOMETRICS</span>
+              <span class="ind-media-idx">01</span>
+            </div>
+            <div class="ind-card-body">
+              <div>
+                <div class="ind-card-meta">
+                  <span>SECTOR 01</span>
+                  <span>•</span>
+                  <span>FINANCIAL INSTITUTIONS &amp; ATMS</span>
+                </div>
+                <h3>Banking &amp; Finance</h3>
+                <p class="ind-card-desc">Securing transactions, physical vaults, and branch infrastructure through biometric facial authentication, real-time posture analysis, and fraud prevention algorithms.</p>
+                <div class="ind-capabilities-grid">
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-shield-lock-fill ind-cap-icon"></i>
+                    <span>Face recognition based financial transactions</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-exclamation-triangle-fill ind-cap-icon"></i>
+                    <span>Illegal object detection</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-bell-fill ind-cap-icon"></i>
+                    <span>Suspicious behaviour alert</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-bag-check-fill ind-cap-icon"></i>
+                    <span>Identification of lost bag</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-person-check-fill ind-cap-icon"></i>
+                    <span>Tracking of attendance</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-heart-pulse-fill ind-cap-icon"></i>
+                    <span>Providing assistance to elderly</span>
+                  </div>
+                  <div class="ind-cap-pill" style="grid-column: 1 / -1;">
+                    <i class="bi bi-stars ind-cap-icon"></i>
+                    <span>Many more tailored financial compliance features...</span>
+                  </div>
+                </div>
+              </div>
+              <a href="gryfas.html" class="ind-card-action">
+                <span>Explore GryFAS Financial Platform</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </article>
 
-      <article class="industry-panel industry-panel-3" id="infrastructure">
-        <div class="industry-media">
-          <img src="https://images.unsplash.com/photo-1536099629323-44806c1ea264?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=88&w=1600" alt="Infrastructure and Smart Mobility visual AI" loading="lazy" />
-          <span>03</span>
-        </div>
-        <div class="industry-copy">
-          <h2>Infrastructure</h2>
-          <ul>
-            <li>Ticketing for red light violations</li>
-            <li>Ticketing for reckless driving</li>
-            <li>Alert on accident</li>
-            <li>Toll collection through license plate</li>
-            <li>Ticketing for speed violation</li>
-            <li>Many more...</li>
-          </ul>
-        </div>
-      </article>
+          <!-- Sector 02: Aviation -->
+          <article class="ind-card reverse" id="aviation">
+            <div class="ind-card-media">
+              <img src="assets/img/industries-assets/asian-airport.jpg" alt="Aviation Visual AI" loading="lazy" />
+              <span class="ind-badge">PASSENGER JOURNEY</span>
+              <span class="ind-media-idx">02</span>
+            </div>
+            <div class="ind-card-body">
+              <div>
+                <div class="ind-card-meta">
+                  <span>SECTOR 02</span>
+                  <span>•</span>
+                  <span>INTERNATIONAL AIRPORTS &amp; TERMINALS</span>
+                </div>
+                <h3>Aviation</h3>
+                <p class="ind-card-desc">Powering frictionless terminal walkthroughs, automated boarding gate authentication, baggage security scans, and passenger assistance from curb to cabin.</p>
+                <div class="ind-capabilities-grid">
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-person-wheelchair ind-cap-icon"></i>
+                    <span>Providing assistance to special individuals</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-person-bounding-box ind-cap-icon"></i>
+                    <span>Face-as-boarding pass for access</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-heart-fill ind-cap-icon"></i>
+                    <span>Providing assistance to elderly</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-search ind-cap-icon"></i>
+                    <span>Identification of lost bag</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-exclamation-octagon-fill ind-cap-icon"></i>
+                    <span>Alert for unattended bag/purse</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-stars ind-cap-icon"></i>
+                    <span>Many more airport operational algorithms...</span>
+                  </div>
+                </div>
+              </div>
+              <a href="gryscan.html" class="ind-card-action">
+                <span>Explore GrySCAN Aviation Security</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </article>
 
-      <article class="industry-panel industry-panel-4" id="security">
-        <div class="industry-media">
-          <img src="https://images.unsplash.com/photo-1639313521811-fdfb1c040ddb?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=88&w=1600" alt="Security visual AI" loading="lazy" />
-          <span>04</span>
-        </div>
-        <div class="industry-copy">
-          <h2>Security</h2>
-          <ul>
-            <li>Incident detection in crowd</li>
-            <li>Crowd sentiment analysis</li>
-            <li>Hazardous object detection</li>
-            <li>Facial authentication for entry</li>
-            <li>Banned person alert</li>
-            <li>Suspicious behavior alert</li>
-            <li>Many more...</li>
-          </ul>
-        </div>
-      </article>
+          <!-- Sector 03: Infrastructure -->
+          <article class="ind-card" id="infrastructure">
+            <div class="ind-card-media">
+              <img src="assets/img/industries-assets/european-highway-group.jpg" alt="Infrastructure and Smart Mobility Visual AI" loading="lazy" />
+              <span class="ind-badge">SMART MOBILITY</span>
+              <span class="ind-media-idx">03</span>
+            </div>
+            <div class="ind-card-body">
+              <div>
+                <div class="ind-card-meta">
+                  <span>SECTOR 03</span>
+                  <span>•</span>
+                  <span>HIGHWAYS, TOLLS &amp; URBAN TRAFFIC</span>
+                </div>
+                <h3>Infrastructure</h3>
+                <p class="ind-card-desc">Transforming highway corridors and arterial routes into intelligent smart transit grids with real-time automatic license plate recognition, violation ticketing, and hazard dispatch.</p>
+                <div class="ind-capabilities-grid">
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-stoplights-fill ind-cap-icon"></i>
+                    <span>Ticketing for red light violations</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-speedometer2 ind-cap-icon"></i>
+                    <span>Ticketing for reckless driving</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-cone-striped ind-cap-icon"></i>
+                    <span>Alert on accident</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-credit-card-2-front-fill ind-cap-icon"></i>
+                    <span>Toll collection through license plate</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-speedometer ind-cap-icon"></i>
+                    <span>Ticketing for speed violation</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-stars ind-cap-icon"></i>
+                    <span>Many more highway telemetry applications...</span>
+                  </div>
+                </div>
+              </div>
+              <a href="products.html" class="ind-card-action">
+                <span>Explore Infrastructure Solutions</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </article>
 
-      <article class="industry-panel industry-panel-5" id="education">
-        <div class="industry-media">
-          <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=88&w=1600" alt="Education visual AI" loading="lazy" />
-          <span>05</span>
-        </div>
-        <div class="industry-copy">
-          <h2>Education</h2>
-          <ul>
-            <li>Suspicious activity - body movements</li>
-            <li>Suspicious activity - eye movements</li>
-            <li>Sentiment analysis</li>
-            <li>Detection of banned objects</li>
-            <li>Tracking of attendance</li>
-            <li>Automated paper corrections</li>
-            <li>Many more...</li>
-          </ul>
-        </div>
-      </article>
+          <!-- Sector 04: Security -->
+          <article class="ind-card reverse" id="security">
+            <div class="ind-card-media">
+              <img src="assets/img/products-assets/grysec-visual.jpg" alt="Security Visual AI" loading="lazy" />
+              <span class="ind-badge">PERIMETER &amp; VAULTS</span>
+              <span class="ind-media-idx">04</span>
+            </div>
+            <div class="ind-card-body">
+              <div>
+                <div class="ind-card-meta">
+                  <span>SECTOR 04</span>
+                  <span>•</span>
+                  <span>HOMELAND DEFENSE &amp; DATA CENTERS</span>
+                </div>
+                <h3>Security</h3>
+                <p class="ind-card-desc">Military-grade physical access control and high-threat perimeter surveillance powered by multi-sensor cognitive AI, behavioral anomaly detection, and watchlist alerts.</p>
+                <div class="ind-capabilities-grid">
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-people-fill ind-cap-icon"></i>
+                    <span>Incident detection in crowd</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-emoji-smile-fill ind-cap-icon"></i>
+                    <span>Crowd sentiment analysis</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-radioactive ind-cap-icon"></i>
+                    <span>Hazardous object detection</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-person-badge-fill ind-cap-icon"></i>
+                    <span>Facial authentication for entry</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-slash-circle-fill ind-cap-icon"></i>
+                    <span>Banned person alert</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-exclamation-diamond-fill ind-cap-icon"></i>
+                    <span>Suspicious behavior alert</span>
+                  </div>
+                </div>
+              </div>
+              <a href="grysec.html" class="ind-card-action">
+                <span>Explore GrySEC Vault Protection</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </article>
 
-      <article class="industry-panel industry-panel-6" id="events">
-        <div class="industry-media">
-          <img src="https://images.unsplash.com/photo-1537228783107-df09e892bdbb?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=88&w=1600" alt="Events visual AI" loading="lazy" />
-          <span>06</span>
-        </div>
-        <div class="industry-copy">
-          <h2>Events</h2>
-          <ul>
-            <li>Incident detection in crowd</li>
-            <li>Crowd sentiment analysis</li>
-            <li>Parking management system</li>
-            <li>Face-as-a-ticket for entry</li>
-            <li>Crowd density analysis</li>
-            <li>Hazardous object detection</li>
-            <li>Many more...</li>
-          </ul>
-        </div>
-      </article>
+          <!-- Sector 05: Education -->
+          <article class="ind-card" id="education">
+            <div class="ind-card-media">
+              <img src="assets/img/industries-assets/examination-center.jpg" alt="Education Visual AI" loading="lazy" />
+              <span class="ind-badge">ACADEMIC INTEGRITY</span>
+              <span class="ind-media-idx">05</span>
+            </div>
+            <div class="ind-card-body">
+              <div>
+                <div class="ind-card-meta">
+                  <span>SECTOR 05</span>
+                  <span>•</span>
+                  <span>UNIVERSITIES &amp; EXAMINATION COUNCILS</span>
+                </div>
+                <h3>Education</h3>
+                <p class="ind-card-desc">Safeguarding academic honesty at national scale through biometric student authentication, AI-driven proctoring, behavioral anomaly flags, and automated grading analytics.</p>
+                <div class="ind-capabilities-grid">
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-person-arms-up ind-cap-icon"></i>
+                    <span>Suspicious activity - body movements</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-eye-fill ind-cap-icon"></i>
+                    <span>Suspicious activity - eye movements</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-graph-up-arrow ind-cap-icon"></i>
+                    <span>Sentiment analysis</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-phone-vibrate-fill ind-cap-icon"></i>
+                    <span>Detection of banned objects</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-calendar-check-fill ind-cap-icon"></i>
+                    <span>Tracking of attendance</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-file-earmark-check-fill ind-cap-icon"></i>
+                    <span>Automated paper corrections</span>
+                  </div>
+                </div>
+              </div>
+              <a href="veri5.html" class="ind-card-action">
+                <span>Explore Veri5 Identity Verification</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </article>
 
-      <article class="industry-panel industry-panel-7" id="manufacturing">
-        <div class="industry-media">
-          <img src="https://images.unsplash.com/photo-1647427060118-4911c9821b82?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=88&w=1600" alt="Manufacturing visual AI" loading="lazy" />
-          <span>07</span>
+          <!-- Sector 06: Events -->
+          <article class="ind-card reverse" id="events">
+            <div class="ind-card-media">
+              <img src="assets/img/newsroom-assets/blogs/how-artificial-intelligence-is-enhancing-safety-and-experience-at-places-of-worship.webp" alt="Events and Public Gatherings Visual AI" loading="lazy" />
+              <span class="ind-badge">CROWD MANAGEMENT</span>
+              <span class="ind-media-idx">06</span>
+            </div>
+            <div class="ind-card-body">
+              <div>
+                <div class="ind-card-meta">
+                  <span>SECTOR 06</span>
+                  <span>•</span>
+                  <span>STADIUMS, VENUES &amp; CONGREGATIONS</span>
+                </div>
+                <h3>Events</h3>
+                <p class="ind-card-desc">Managing hyper-dense public gatherings and large-scale entertainment stadiums with face-ticket gating, automated parking optimization, and real-time stampede prevention.</p>
+                <div class="ind-capabilities-grid">
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-broadcast ind-cap-icon"></i>
+                    <span>Incident detection in crowd</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-emoji-sunglasses-fill ind-cap-icon"></i>
+                    <span>Crowd sentiment analysis</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-p-square-fill ind-cap-icon"></i>
+                    <span>Parking management system</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-ticket-perforated-fill ind-cap-icon"></i>
+                    <span>Face-as-a-ticket for entry</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-bar-chart-steps ind-cap-icon"></i>
+                    <span>Crowd density analysis</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-shield-slash-fill ind-cap-icon"></i>
+                    <span>Hazardous object detection</span>
+                  </div>
+                </div>
+              </div>
+              <a href="contact.html" class="ind-card-action">
+                <span>Inquire for Venue Systems</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Sector 07: Manufacturing -->
+          <article class="ind-card" id="manufacturing">
+            <div class="ind-card-media">
+              <img src="assets/img/newsroom-assets/blogs/computer-vision-applications-for-oil-gas-industry.webp" alt="Manufacturing and Industrial Visual AI" loading="lazy" />
+              <span class="ind-badge">INDUSTRY 4.0</span>
+              <span class="ind-media-idx">07</span>
+            </div>
+            <div class="ind-card-body">
+              <div>
+                <div class="ind-card-meta">
+                  <span>SECTOR 07</span>
+                  <span>•</span>
+                  <span>FACTORIES, PLANTS &amp; CLEANROOMS</span>
+                </div>
+                <h3>Manufacturing</h3>
+                <p class="ind-card-desc">Enforcing plant safety protocols, automated PPE checks, continuous inline defect inspection, and predictive maintenance across automated production lines.</p>
+                <div class="ind-capabilities-grid">
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-door-open-fill ind-cap-icon"></i>
+                    <span>Face recognition for entry</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-clock-history ind-cap-icon"></i>
+                    <span>Tracking of attendance</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-shield-shaded ind-cap-icon"></i>
+                    <span>Detection of safety gear (PPE)</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-tools ind-cap-icon"></i>
+                    <span>Predictive maintenance</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-patch-exclamation-fill ind-cap-icon"></i>
+                    <span>Alert on defect detection</span>
+                  </div>
+                  <div class="ind-cap-pill">
+                    <i class="bi bi-stars ind-cap-icon"></i>
+                    <span>Many more industrial compliance suites...</span>
+                  </div>
+                </div>
+              </div>
+              <a href="core-algorithm.html" class="ind-card-action">
+                <span>Learn About Core Algorithm</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
         </div>
-        <div class="industry-copy">
-          <h2>Manufacturing</h2>
-          <ul>
-            <li>Face recognition for entry</li>
-            <li>Tracking of attendance</li>
-            <li>Detection of safety gear</li>
-            <li>Predictive maintenance</li>
-            <li>Alert on defect detection</li>
-            <li>Many more...</li>
-          </ul>
-        </div>
-      </article>
+      </div>
     </section>
 
     <!-- ====================================================================
          03 · INSTANCES OF DEPLOYMENT (Horizontal Showcase Rail)
          ==================================================================== -->
-    <section class="deployments-section">
-      <div class="deployments-heading">
-        <h2>Instances of deployment</h2>
-        <div>
-          <button type="button" id="deployPrevBtn" aria-label="Previous deployment">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
-          </button>
-          <button type="button" id="deployNextBtn" aria-label="Next deployment">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-          </button>
+    <section class="ind-deployments-section">
+      <div class="ind-inner">
+        <div class="ind-deployments-head">
+          <div>
+            <div class="ind-kicker">
+              <span>03</span>
+              <i></i>
+              GLOBAL FIELD TRACK RECORD
+            </div>
+            <h2>Instances of Deployment</h2>
+          </div>
+          <div class="ind-rail-controls" aria-label="Deployment slider navigation">
+            <button type="button" class="ind-rail-btn" id="deployPrevBtn" aria-label="Previous deployment">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <button type="button" class="ind-rail-btn" id="deployNextBtn" aria-label="Next deployment">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="ind-deployment-track" id="deploymentRail">
+          
+          <article class="ind-deploy-card">
+            <div class="ind-deploy-media">
+              <img src="assets/img/industries-assets/asian-airport.jpg" alt="Asian Airport deployment" loading="lazy" />
+              <span class="ind-deploy-badge">AVIATION</span>
+            </div>
+            <div class="ind-deploy-body">
+              <h4>Asian Airport</h4>
+              <p>Prisma AI matches faces to visas and allows passengers to use their face as a boarding pass for walk-through access.</p>
+            </div>
+          </article>
+
+          <article class="ind-deploy-card">
+            <div class="ind-deploy-media">
+              <img src="assets/img/industries-assets/european-highway-group.jpg" alt="European Highway Group deployment" loading="lazy" />
+              <span class="ind-deploy-badge">INFRASTRUCTURE</span>
+            </div>
+            <div class="ind-deploy-body">
+              <h4>European Highway Group</h4>
+              <p>Prisma AI's license plate recognition system monitors the highway and issues tickets for speeding and reckless driving to commuters caught on CCTV.</p>
+            </div>
+          </article>
+
+          <article class="ind-deploy-card">
+            <div class="ind-deploy-media">
+              <img src="assets/img/industries-assets/european-furniture-company.png" alt="European Furniture Company deployment" loading="lazy" />
+              <span class="ind-deploy-badge">RETAIL &amp; AR</span>
+            </div>
+            <div class="ind-deploy-body">
+              <h4>European Furniture Company</h4>
+              <p>Prisma AI enabled an app to display a 3D Augmented Reality view of user-selected furniture in their home.</p>
+            </div>
+          </article>
+
+          <article class="ind-deploy-card">
+            <div class="ind-deploy-media">
+              <img src="assets/img/industries-assets/examination-center.jpg" alt="Examination Center deployment" loading="lazy" />
+              <span class="ind-deploy-badge">EDUCATION</span>
+            </div>
+            <div class="ind-deploy-body">
+              <h4>Examination Center</h4>
+              <p>Prisma AI assists one of Asia's largest Examination Centers to verify the identity of candidates and secure against copying.</p>
+            </div>
+          </article>
+
+          <article class="ind-deploy-card">
+            <div class="ind-deploy-media">
+              <img src="assets/img/industries-assets/asian-airport-group.jpg" alt="Asian Airport Group deployment" loading="lazy" />
+              <span class="ind-deploy-badge">SPECIAL ASSISTANCE</span>
+            </div>
+            <div class="ind-deploy-body">
+              <h4>Asian Airport Group</h4>
+              <p>Prisma AI is assisting one of the largest airport groups in Asia to identify individuals that need assistance by their body posture.</p>
+            </div>
+          </article>
+
+          <article class="ind-deploy-card">
+            <div class="ind-deploy-media">
+              <img src="assets/img/industries-assets/banking-group.jpg" alt="Banking Group deployment" loading="lazy" />
+              <span class="ind-deploy-badge">FINANCE</span>
+            </div>
+            <div class="ind-deploy-body">
+              <h4>Banking Group</h4>
+              <p>Prisma AI enables its client's ATM cameras to act as an additional form of verification.</p>
+            </div>
+          </article>
+
+          <article class="ind-deploy-card">
+            <div class="ind-deploy-media">
+              <img src="assets/img/industries-assets/asian-university.jpg" alt="Asian University deployment" loading="lazy" />
+              <span class="ind-deploy-badge">CAMPUS MOBILITY</span>
+            </div>
+            <div class="ind-deploy-body">
+              <h4>Asian University</h4>
+              <p>An Asian University noted many cars were illegally parked and engaged Prisma AI's system to identify and monitor the movement and parking of cars across their campus.</p>
+            </div>
+          </article>
+
         </div>
       </div>
+    </section>
 
-      <div class="deployment-rail" id="deploymentRail">
-        <article class="deployment-card">
-          <div class="deployment-image">
-            <img src="assets/img/industries-assets/asian-airport.jpg" alt="Asian Airport deployment" loading="lazy" />
-            <span>01</span>
+    <!-- ====================================================================
+         04 · ENTERPRISE CTA SECTION
+         ==================================================================== -->
+    <section class="ind-cta-section">
+      <div class="ind-inner">
+        <div class="ind-cta-box">
+          <div class="ind-cta-copy">
+            <div class="ind-kicker">
+              <span>PARTNER WITH PRISMA AI</span>
+              <i></i>
+              INTELLIGENT IMPLEMENTATIONS
+            </div>
+            <h3>Deploy Visual Artificial Intelligence in Your Sector</h3>
+            <p>From custom algorithm adaptation to turnkey edge appliance installations, our solutions engineering team designs and delivers mission-critical cognitive vision platforms globally.</p>
           </div>
-          <div>
-            <h3>Asian Airport</h3>
-            <p>Prisma AI matches faces to visas and allows passengers to use their face as a boarding pass for walk-through access.</p>
+          <div class="ind-cta-actions">
+            <a href="contact.html" class="ind-cta-btn-primary">
+              <span>Request Sector Consultation</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="products.html" class="ind-cta-btn-secondary">
+              <span>Explore All Products</span>
+            </a>
           </div>
-        </article>
-
-        <article class="deployment-card">
-          <div class="deployment-image">
-            <img src="assets/img/industries-assets/european-highway-group.jpg" alt="European Highway Group deployment" loading="lazy" />
-            <span>02</span>
-          </div>
-          <div>
-            <h3>European Highway Group</h3>
-            <p>Prisma AI's license plate recognition system monitors the highway and issues tickets for speeding and reckless driving to commuters caught on CCTV.</p>
-          </div>
-        </article>
-
-        <article class="deployment-card">
-          <div class="deployment-image">
-            <img src="assets/img/industries-assets/european-furniture-company.png" alt="European Furniture Company deployment" loading="lazy" />
-            <span>03</span>
-          </div>
-          <div>
-            <h3>European Furniture Company</h3>
-            <p>Prisma AI enabled an app to display a 3D Augmented Reality view of user-selected furniture in their home.</p>
-          </div>
-        </article>
-
-        <article class="deployment-card">
-          <div class="deployment-image">
-            <img src="assets/img/industries-assets/examination-center.jpg" alt="Examination Center deployment" loading="lazy" />
-            <span>04</span>
-          </div>
-          <div>
-            <h3>Examination Center</h3>
-            <p>Prisma AI assists one of Asia's largest Examination Centers to verify the identity of candidates and secure against copying.</p>
-          </div>
-        </article>
-
-        <article class="deployment-card">
-          <div class="deployment-image">
-            <img src="assets/img/industries-assets/asian-airport-group.jpg" alt="Asian Airport Group deployment" loading="lazy" />
-            <span>05</span>
-          </div>
-          <div>
-            <h3>Asian Airport Group</h3>
-            <p>Prisma AI is assisting one of the largest airport groups in Asia to identify individuals that need assistance by their body posture.</p>
-          </div>
-        </article>
-
-        <article class="deployment-card">
-          <div class="deployment-image">
-            <img src="assets/img/industries-assets/banking-group.jpg" alt="Banking Group deployment" loading="lazy" />
-            <span>06</span>
-          </div>
-          <div>
-            <h3>Banking Group</h3>
-            <p>Prisma AI enables its client's ATM cameras to act as an additional form of verification.</p>
-          </div>
-        </article>
-
-        <article class="deployment-card">
-          <div class="deployment-image">
-            <img src="assets/img/industries-assets/asian-university.jpg" alt="Asian University deployment" loading="lazy" />
-            <span>07</span>
-          </div>
-          <div>
-            <h3>Asian University</h3>
-            <p>An Asian University noted many cars were illegally parked and engaged Prisma AI's system to identify and monitor the movement and parking of cars across their campus.</p>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
     <div id="global-footer"></div>
   </main>
 
+  <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="assets/js/components.js"></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/animations.js"></script>
+  <script>
+    // Smooth interactive rail scrolling
+    document.addEventListener('DOMContentLoaded', () => {
+      const rail = document.getElementById('deploymentRail');
+      const prevBtn = document.getElementById('deployPrevBtn');
+      const nextBtn = document.getElementById('deployNextBtn');
+
+      if (rail && prevBtn && nextBtn) {
+        prevBtn.addEventListener('click', () => {
+          rail.scrollBy({ left: -380, behavior: 'smooth' });
+        });
+        nextBtn.addEventListener('click', () => {
+          rail.scrollBy({ left: 380, behavior: 'smooth' });
+        });
+      }
+    });
+  </script>
 </body>
 </html>

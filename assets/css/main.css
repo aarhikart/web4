@@ -6353,8 +6353,8 @@ p {
 :root[data-theme='light'] .global-footer,
 :root[data-theme='light'] .about-footer,
 :root[data-theme='light'] .industries-footer {
-  background: #ffffff !important;
-  border-top: 1px solid #e2e8f0 !important;
+  background: #f8fafc !important;
+  border-top: 1px solid #cbd5e1 !important;
   color: #334155 !important;
 }
 
@@ -6362,12 +6362,15 @@ p {
 :root[data-theme='light'] .industries-footer strong,
 :root[data-theme='light'] .global-footer strong {
   color: #0f172a !important;
+  font-weight: 700 !important;
 }
 
 :root[data-theme='light'] .about-footer a,
 :root[data-theme='light'] .industries-footer a,
 :root[data-theme='light'] .global-footer a {
-  color: #475569 !important;
+  color: #334155 !important;
+  font-weight: 500 !important;
+  transition: color 0.2s ease !important;
 }
 
 :root[data-theme='light'] .about-footer a:hover,
@@ -6383,8 +6386,8 @@ p {
 }
 
 :root[data-theme='light'] .about-copyright {
-  color: #94a3b8 !important;
-  border-top-color: #e2e8f0 !important;
+  color: #64748b !important;
+  border-top: 1px solid #e2e8f0 !important;
 }
 
 /* 3. Index Page Sections in Light Mode */
@@ -6479,6 +6482,7 @@ p {
 :root[data-theme='light'] .contact-section-heading h2,
 :root[data-theme='light'] .contact-form-intro h2 {
   color: #0f172a !important;
+  opacity: 1 !important;
 }
 
 :root[data-theme='light'] .contact-hero-copy p,
@@ -6487,8 +6491,10 @@ p {
   color: #475569 !important;
 }
 
+:root[data-theme='light'] .contact-hero-copy a,
 :root[data-theme='light'] .contact-hero-copy .contact-email {
   color: #0284c7 !important;
+  font-weight: 600 !important;
 }
 
 :root[data-theme='light'] .contact-offices {
@@ -6692,6 +6698,17 @@ p {
 :root[data-theme='light'] .jobs-cta {
   background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%) !important;
   border: 1px solid #cbd5e1 !important;
+}
+
+:root[data-theme='light'] .jobs-text-link {
+  color: #0f172a !important;
+  font-weight: 600 !important;
+}
+:root[data-theme='light'] .jobs-text-link span {
+  color: #0284c7 !important;
+}
+:root[data-theme='light'] .jobs-text-link:hover {
+  color: #0284c7 !important;
 }
 
 /* 6. Industries Page in Light Mode */
@@ -6900,9 +6917,9 @@ p {
 :root[data-theme='light'] .contact-hero-shade:after {
   opacity: 0.1 !important;
 }
-:root[data-theme='light'] .contact-hero h1 {
+:root[data-theme='light'] .contact-hero-copy h1 {
   color: #0f172a !important;
-  opacity: 0.12 !important;
+  opacity: 1 !important;
 }
 :root[data-theme='light'] .contact-earth {
   opacity: 0.25 !important;

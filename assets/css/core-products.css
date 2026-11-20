@@ -1238,7 +1238,24 @@ body[data-page='products'] .request-demo-section {
   background: radial-gradient(circle at 14% 48%, rgba(29, 78, 216, 0.16), transparent 36%), var(--void) !important;
 }
 :root[data-theme='light'] body[data-page='products'] .request-demo-section {
-  background: radial-gradient(circle at 14% 48%, rgba(6, 182, 212, 0.08), transparent 38%), var(--void) !important;
+  background: radial-gradient(circle at 14% 48%, rgba(6, 182, 212, 0.08), transparent 38%), #f1f5f9 !important;
+}
+:root[data-theme='light'] body[data-page='products'] .demo-form-wrap h2 {
+  color: #0f172a !important;
+}
+:root[data-theme='light'] body[data-page='products'] .demo-form-wrap label > span {
+  color: #475569 !important;
+}
+:root[data-theme='light'] body[data-page='products'] .demo-visual-badge {
+  background: rgba(255, 255, 255, 0.94) !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+}
+:root[data-theme='light'] body[data-page='products'] .demo-visual-badge strong {
+  color: #0f172a !important;
+}
+:root[data-theme='light'] body[data-page='products'] .demo-visual-badge span {
+  color: #0284c7 !important;
 }
 body[data-page='products'] .cp-demo-grid {
   display: grid;
