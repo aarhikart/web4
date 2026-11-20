@@ -246,29 +246,41 @@
         });
       }
 
-      // Homepage Impact at Scale: Pinned showcase with video zoom & staggered metric reveal
+      // Homepage Impact at Scale: Smooth non-blocking video scale & staggered metric reveal
       const impactSection = document.querySelector('.impact-section');
       const impactVideo = document.querySelector('.impact-visual video');
       const impactStats = document.querySelectorAll('.impact-section .stats-grid > div');
       if (impactSection && impactVideo) {
-        const tl = gsap.timeline({
-          scrollTrigger: {
-            trigger: impactSection,
-            start: 'top top',
-            end: '+=55%',
-            pin: true,
-            pinSpacing: true,
-            scrub: 0.85,
-            anticipatePin: 1
+        gsap.fromTo(
+          impactVideo,
+          { scale: 1.12 },
+          {
+            scale: 1.0,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: impactSection,
+              start: 'top bottom',
+              end: 'bottom top',
+              scrub: 0.8
+            }
           }
-        });
-        tl.fromTo(impactVideo, { scale: 1.14 }, { scale: 1.0, ease: 'none' }, 0);
+        );
         if (impactStats.length) {
-          tl.fromTo(
+          gsap.fromTo(
             impactStats,
-            { y: 24, opacity: 0.35 },
-            { y: 0, opacity: 1, stagger: 0.12, ease: 'power2.out' },
-            0.05
+            { y: 28, opacity: 0 },
+            {
+              y: 0,
+              opacity: 1,
+              stagger: 0.12,
+              duration: 0.85,
+              ease: 'power2.out',
+              scrollTrigger: {
+                trigger: '.impact-section .stats-grid',
+                start: 'top 85%',
+                toggleActions: 'play none none none'
+              }
+            }
           );
         }
       }

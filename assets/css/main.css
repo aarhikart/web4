@@ -1403,6 +1403,56 @@ to {
 .newsletter {
   grid-column:2/-1}
 }
+@media (min-width: 761px) and (max-width: 1100px) {
+  .intelligence-loop {
+    height: auto !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 16px !important;
+    padding-top: 260px !important;
+    position: relative !important;
+    margin-top: 40px !important;
+    width: 100% !important;
+  }
+  .loop-orbit {
+    position: absolute !important;
+    grid-column: 1 / -1 !important;
+    top: 120px !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: translate(-50%, -50%) !important;
+    width: 200px !important;
+    height: 200px !important;
+    margin: 0 !important;
+  }
+  .loop-core {
+    position: absolute !important;
+    grid-column: 1 / -1 !important;
+    top: 120px !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: translate(-50%, -50%) !important;
+    width: 135px !important;
+    height: 135px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 4 !important;
+    margin: 0 !important;
+  }
+  .loop-stage {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    min-height: 120px !important;
+    border-radius: 14px !important;
+    animation: none !important;
+    box-sizing: border-box !important;
+  }
+}
 @media (width<=760px) {
   .nav-shell {
   border-radius:15px;
@@ -1524,38 +1574,98 @@ to {
   margin-top:100px;
   padding-top:80px}
 .intelligence-loop {
-  flex-direction:column;
-  align-items:stretch;
-  gap:12px;
-  height:auto;
-  margin-top:55px;
-  padding-top:220px;
-  display:flex}
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 14px !important;
+  height: auto !important;
+  margin-top: 40px !important;
+  padding-top: 250px !important;
+  display: flex !important;
+  position: relative !important;
+  width: 100% !important;
+}
 .loop-orbit {
-  width:180px;
-  height:180px;
-  top:88px;
-  transform:translate(-50%)}
+  width: 190px !important;
+  height: 190px !important;
+  position: absolute !important;
+  top: 115px !important;
+  left: 50% !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: translate(-50%, -50%) !important;
+  margin: 0 !important;
+}
 .loop-orbit:before {
-  inset:14px}
+  inset: 16px;
+}
 .loop-orbit:after {
-  inset:38px}
+  inset: 42px;
+}
 .particle {
-  animation-name:orbit-particle-mobile}
+  animation-name: orbit-particle-mobile;
+}
 .loop-core {
-  width:120px;
-  height:120px;
-  top:178px}
+  width: 125px !important;
+  height: 125px !important;
+  position: absolute !important;
+  top: 115px !important;
+  left: 50% !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: translate(-50%, -50%) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  z-index: 4 !important;
+  margin: 0 !important;
+}
 .loop-core strong {
-  font-size:11px}
+  font-size: 13px !important;
+  margin-top: 8px !important;
+}
 .loop-core span {
-  font-size:5px}
+  font-size: 8px !important;
+  letter-spacing: 0.12em !important;
+  margin-top: 4px !important;
+}
+.loop-core svg {
+  width: 22px !important;
+  height: 22px !important;
+}
 .loop-stage {
-  width:100%;
-  min-height:0;
-  animation:none;
-  position:relative;
-  inset:auto}
+  width: 100% !important;
+  min-height: auto !important;
+  animation: none !important;
+  position: relative !important;
+  inset: auto !important;
+  border-radius: 14px !important;
+  padding: 20px 22px !important;
+  display: flex !important;
+  gap: 16px !important;
+  align-items: flex-start !important;
+  box-sizing: border-box !important;
+}
+.loop-stage > span {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  font-family: var(--mono) !important;
+  color: var(--cyan) !important;
+  background: rgba(6, 182, 212, 0.12) !important;
+  padding: 4px 8px !important;
+  border-radius: 6px !important;
+  flex: none !important;
+}
+.loop-stage h3 {
+  font-size: 17px !important;
+  margin: 0 0 6px !important;
+}
+.loop-stage p {
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+  margin: 0 !important;
+}
 .loop-note {
   margin-top:24px}
 .outcome-grid {
@@ -1641,9 +1751,11 @@ to {
 }
 @keyframes orbit-particle-mobile {
   0% {
-  transform:rotate(0)translate(90px)rotate(0)}
-to {
-  transform:rotate(360deg)translate(90px)rotate(-360deg)}
+    transform: rotate(0) translate(95px) rotate(0);
+  }
+  to {
+    transform: rotate(360deg) translate(95px) rotate(-360deg);
+  }
 }
 @media (prefers-reduced-motion:reduce) {
   *,:before,:after {
@@ -6407,9 +6519,15 @@ p {
 }
 
 :root[data-theme='light'] .intelligence-loop {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+:root[data-theme='light'] .loop-stage {
   background: #ffffff !important;
-  border-color: #e2e8f0 !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04) !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05) !important;
 }
 
 :root[data-theme='light'] .loop-stage h3 {
@@ -6421,9 +6539,16 @@ p {
 }
 
 :root[data-theme='light'] .loop-core {
-  background: #f1f5f9 !important;
+  background: #ffffff !important;
   border-color: #cbd5e1 !important;
+  color: #0284c7 !important;
+  box-shadow: 0 10px 30px rgba(2, 132, 199, 0.12) !important;
+}
+:root[data-theme='light'] .loop-core strong {
   color: #0f172a !important;
+}
+:root[data-theme='light'] .loop-core span {
+  color: #64748b !important;
 }
 
 :root[data-theme='light'] .roi-section {
