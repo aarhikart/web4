@@ -39,7 +39,7 @@
 
   function buildHeaderHTML(activePage) {
     const isProductActive = ['products', 'gryfas', 'gryscan', 'grysec', 'veri5'].includes(activePage);
-    const isNewsActive = ['press', 'articles', 'blogs'].includes(activePage);
+    const isNewsActive = ['press', 'articles', 'blogs', 'jobs'].includes(activePage);
 
     return `
       <div class="scroll-progress-track" aria-hidden="true">
@@ -100,7 +100,6 @@
             </div>
           </div>
 
-          <a href="jobs.html" class="${activePage === 'jobs' ? 'active' : ''}">Jobs</a>
           <a href="contact.html" class="${activePage === 'contact' ? 'active' : ''}">Contact</a>
 
           <div class="nav-dropdown" data-dropdown="more">
@@ -109,25 +108,46 @@
               ${CHEVRON_SVG}
             </button>
             <div class="products-menu newsroom-menu" role="menu">
-              <a href="press-releases.html" role="menuitem">
+              <a href="press-releases.html" role="menuitem" class="${activePage === 'press' ? 'active' : ''}">
                 <span class="menu-idx">01</span>
                 <span class="menu-item-text">
                   <strong>Press Releases</strong>
                   <small>Official announcements &amp; milestones</small>
                 </span>
               </a>
-              <a href="articles.html" role="menuitem">
+              <a href="articles.html" role="menuitem" class="${activePage === 'articles' ? 'active' : ''}">
                 <span class="menu-idx">02</span>
                 <span class="menu-item-text">
                   <strong>Articles</strong>
                   <small>Media features &amp; leadership interviews</small>
                 </span>
               </a>
-              <a href="blogs.html" role="menuitem">
+              <a href="blogs.html" role="menuitem" class="${activePage === 'blogs' ? 'active' : ''}">
                 <span class="menu-idx">03</span>
                 <span class="menu-item-text">
                   <strong>Blogs</strong>
                   <small>Computer vision insights &amp; use cases</small>
+                </span>
+              </a>
+              <a href="jobs.html" role="menuitem" class="${activePage === 'jobs' ? 'active' : ''}">
+                <span class="menu-idx">04</span>
+                <span class="menu-item-text">
+                  <strong>Jobs</strong>
+                  <small>Careers &amp; open opportunities</small>
+                </span>
+              </a>
+              <a href="https://investors.prismagl.com/" target="_blank" rel="noopener noreferrer" role="menuitem">
+                <span class="menu-idx">05</span>
+                <span class="menu-item-text">
+                  <strong>Investor Login</strong>
+                  <small>Shareholder portal &amp; filings</small>
+                </span>
+              </a>
+              <a href="https://pdr.prisma.ai/" target="_blank" rel="noopener noreferrer" role="menuitem">
+                <span class="menu-idx">06</span>
+                <span class="menu-item-text">
+                  <strong>Partner Login</strong>
+                  <small>Partner delivery &amp; resources</small>
                 </span>
               </a>
             </div>
