@@ -659,3 +659,501 @@ select option {
     scroll-behavior: auto !important;
   }
 }
+
+/* ==========================================================================
+   PRISMA GLOBAL POPUP MODALS:
+   1. Request a Demo Modal (All Pages)
+   2. Important Notice Modal (index.html only)
+   ========================================================================== */
+
+/* Base Modal Overlay Shared Styles */
+.prisma-modal-backdrop,
+.notice-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  box-sizing: border-box;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  background: rgba(3, 7, 18, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.28s ease, visibility 0.28s ease;
+}
+
+.prisma-modal-backdrop.is-open,
+.notice-modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* ==========================================================================
+   1. REQUEST A DEMO MODAL
+   ========================================================================== */
+.prisma-demo-dialog {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 540px;
+  margin: auto;
+  border-radius: 18px;
+  padding: 34px 36px 36px;
+  background: linear-gradient(145deg, #091322 0%, #040813 100%);
+  border: 1px solid rgba(103, 232, 249, 0.28);
+  box-shadow: 0 30px 80px -15px rgba(0, 0, 0, 0.85), 0 0 45px rgba(6, 182, 212, 0.12);
+  color: #f1f5f9;
+  transform: scale(0.92) translateY(14px);
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.28s ease;
+}
+
+.prisma-modal-backdrop.is-open .prisma-demo-dialog {
+  transform: scale(1) translateY(0);
+}
+
+:root[data-theme='light'] .prisma-demo-dialog {
+  background: #ffffff;
+  border-color: rgba(8, 145, 178, 0.26);
+  box-shadow: 0 25px 70px -15px rgba(15, 23, 42, 0.22), 0 0 35px rgba(6, 182, 212, 0.08);
+  color: #0f172a;
+}
+
+/* Modal Close Button */
+.prisma-modal-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 2;
+}
+
+.prisma-modal-close:hover {
+  background: rgba(6, 182, 212, 0.15);
+  border-color: rgba(103, 232, 249, 0.5);
+  color: #67e8f9;
+  transform: rotate(90deg);
+}
+
+:root[data-theme='light'] .prisma-modal-close {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #64748b;
+}
+
+:root[data-theme='light'] .prisma-modal-close:hover {
+  background: rgba(6, 182, 212, 0.12);
+  border-color: #0891b2;
+  color: #0891b2;
+}
+
+/* Modal Header */
+.prisma-demo-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--cyan);
+  margin-bottom: 8px;
+}
+
+.prisma-demo-kicker i {
+  display: inline-block;
+  width: 20px;
+  height: 1px;
+  background: var(--cyan);
+}
+
+.prisma-demo-title {
+  font-family: var(--display);
+  font-size: clamp(22px, 3vw, 26px);
+  font-weight: 600;
+  color: inherit;
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+}
+
+.prisma-demo-desc {
+  font-family: var(--body);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #94a3b8;
+  margin: 0 0 24px;
+}
+
+:root[data-theme='light'] .prisma-demo-desc {
+  color: #64748b;
+}
+
+/* Form Groups & Inputs */
+.prisma-demo-form {
+  display: grid;
+  gap: 16px;
+}
+
+.prisma-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.prisma-form-group label {
+  font-family: var(--body);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #cbd5e1;
+  letter-spacing: 0.01em;
+}
+
+:root[data-theme='light'] .prisma-form-group label {
+  color: #334155;
+}
+
+.prisma-form-group label span.req {
+  color: var(--cyan);
+  margin-left: 2px;
+}
+
+:root[data-theme='light'] .prisma-form-group label span.req {
+  color: #0891b2;
+}
+
+.prisma-demo-form input,
+.prisma-demo-form textarea {
+  width: 100%;
+  font-family: var(--body);
+  font-size: 13.5px;
+  padding: 11px 14px;
+  border-radius: 9px;
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  color: #f8fafc;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.prisma-demo-form textarea {
+  min-height: 84px;
+  resize: vertical;
+}
+
+.prisma-demo-form input::placeholder,
+.prisma-demo-form textarea::placeholder {
+  color: #64748b;
+  opacity: 0.8;
+}
+
+.prisma-demo-form input:focus,
+.prisma-demo-form textarea:focus {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.18);
+  background: rgba(15, 23, 42, 0.95);
+}
+
+:root[data-theme='light'] .prisma-demo-form input,
+:root[data-theme='light'] .prisma-demo-form textarea {
+  background: #f8fafc;
+  border-color: rgba(148, 163, 184, 0.38);
+  color: #0f172a;
+}
+
+:root[data-theme='light'] .prisma-demo-form input:focus,
+:root[data-theme='light'] .prisma-demo-form textarea:focus {
+  background: #ffffff;
+  border-color: #0891b2;
+  box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.15);
+}
+
+/* Error States */
+.prisma-form-group.has-error input,
+.prisma-form-group.has-error textarea {
+  border-color: #ef4444 !important;
+  background: rgba(239, 68, 68, 0.05) !important;
+}
+
+.prisma-form-error {
+  font-size: 11.5px;
+  color: #f87171;
+  font-weight: 500;
+  display: none;
+  margin-top: 2px;
+}
+
+.prisma-form-group.has-error .prisma-form-error {
+  display: block;
+}
+
+:root[data-theme='light'] .prisma-form-error {
+  color: #dc2626;
+}
+
+/* Submit Button & States */
+.prisma-demo-submit-btn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 24px;
+  font-family: var(--display);
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1d4ed8 0%, #0891b2 100%);
+  border: 1px solid rgba(103, 232, 249, 0.4);
+  border-radius: 9px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(6, 182, 212, 0.22);
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+  margin-top: 4px;
+}
+
+.prisma-demo-submit-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(6, 182, 212, 0.32);
+}
+
+.prisma-demo-submit-btn:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.prisma-demo-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: prismaSpin 0.7s linear infinite;
+  display: none;
+}
+
+.prisma-demo-submit-btn.is-loading .prisma-demo-spinner {
+  display: inline-block;
+}
+
+@keyframes prismaSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* Success View */
+.prisma-demo-success {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 24px 10px 10px;
+}
+
+.prisma-demo-success.is-visible {
+  display: flex;
+  animation: prismaFadeUp 0.3s ease-out both;
+}
+
+.prisma-success-badge {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #10b981;
+  margin-bottom: 18px;
+}
+
+.prisma-demo-success h3 {
+  font-family: var(--display);
+  font-size: 22px;
+  margin: 0 0 10px;
+  color: inherit;
+}
+
+.prisma-demo-success p {
+  font-family: var(--body);
+  font-size: 14px;
+  line-height: 1.6;
+  color: #94a3b8;
+  max-width: 420px;
+  margin: 0 0 22px;
+}
+
+:root[data-theme='light'] .prisma-demo-success p {
+  color: #475569;
+}
+
+.prisma-demo-success-done-btn {
+  padding: 10px 28px;
+  font-family: var(--display);
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  background: rgba(6, 182, 212, 0.14);
+  border: 1px solid var(--cyan);
+  color: var(--cyan);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.prisma-demo-success-done-btn:hover {
+  background: var(--cyan);
+  color: #020617;
+}
+
+:root[data-theme='light'] .prisma-demo-success-done-btn {
+  background: rgba(8, 145, 178, 0.1);
+  border-color: #0891b2;
+  color: #0891b2;
+}
+
+:root[data-theme='light'] .prisma-demo-success-done-btn:hover {
+  background: #0891b2;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   2. IMPORTANT NOTICE MODAL (index.html only)
+   Exact match to visual reference:
+   Clean white card, centered title, sky-blue X button, clear readable text
+   ========================================================================== */
+.notice-modal-backdrop {
+  z-index: 100000;
+  background: rgba(15, 23, 42, 0.65);
+}
+
+.notice-modal-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 860px;
+  margin: auto;
+  background: #ffffff !important;
+  border-radius: 12px;
+  padding: 38px 48px 42px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+  transform: scale(0.92) translateY(12px);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.28s ease;
+  color: #1e293b !important;
+}
+
+.notice-modal-backdrop.is-open .notice-modal-card {
+  transform: scale(1) translateY(0);
+}
+
+.notice-modal-close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #0284c7;
+  padding: 0;
+  border-radius: 6px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.notice-modal-close:hover {
+  transform: scale(1.12);
+  opacity: 0.85;
+}
+
+.notice-modal-close svg {
+  display: block;
+}
+
+.notice-modal-title {
+  text-align: center;
+  font-family: var(--display), 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: clamp(24px, 3.2vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: #0f172a !important;
+  margin: 0 0 26px;
+}
+
+.notice-modal-body {
+  font-family: var(--body), 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: clamp(14px, 1.4vw, 15.5px);
+  line-height: 1.68;
+  color: #273449 !important;
+}
+
+.notice-modal-body p {
+  margin: 0 0 16px;
+  color: inherit !important;
+}
+
+.notice-modal-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Modal Responsive Mobile Adjustments */
+@media (max-width: 640px) {
+  .prisma-modal-backdrop,
+  .notice-modal-backdrop {
+    padding: 24px 16px;
+    align-items: center;
+  }
+  .prisma-demo-dialog {
+    padding: 26px 20px 24px;
+    border-radius: 14px;
+    margin: auto;
+  }
+  .prisma-modal-close {
+    top: 14px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+  }
+  .notice-modal-card {
+    padding: 28px 20px 24px;
+    border-radius: 10px;
+    margin: auto;
+  }
+  .notice-modal-close {
+    top: 14px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+  }
+  .notice-modal-title {
+    font-size: 21px;
+    margin-bottom: 16px;
+    padding-right: 28px;
+    padding-left: 28px;
+  }
+  .notice-modal-body {
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+}

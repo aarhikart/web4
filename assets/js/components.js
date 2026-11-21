@@ -313,6 +313,277 @@
     onScroll();
   }
 
+  /* ==========================================================================
+     GLOBAL REQUEST A DEMO POPUP MODAL (All Pages)
+     ========================================================================== */
+  function buildDemoModalHTML() {
+    return `
+      <div class="prisma-modal-backdrop" id="prismaDemoModal" role="dialog" aria-modal="true" aria-labelledby="prismaDemoTitle" aria-hidden="true">
+        <div class="prisma-demo-dialog">
+          <button type="button" class="prisma-modal-close" id="prismaDemoCloseBtn" aria-label="Close Request a Demo dialog">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+
+          <div class="prisma-demo-header" id="prismaDemoHeader">
+            <div class="prisma-demo-kicker">
+              <span>01 // REQUEST DEMO</span>
+              <i></i>
+            </div>
+            <h3 class="prisma-demo-title" id="prismaDemoTitle">Request an Enterprise Demo</h3>
+            <p class="prisma-demo-desc">Experience our visual artificial intelligence and computer vision platform tailored to your organization's infrastructure.</p>
+          </div>
+
+          <form class="prisma-demo-form" id="prismaDemoForm" novalidate>
+            <div class="prisma-form-group" id="groupCompanyName">
+              <label for="demoCompanyName">Company Name <span class="req">*</span></label>
+              <input type="text" id="demoCompanyName" name="companyName" placeholder="Organization or company name" required autocomplete="organization" />
+              <span class="prisma-form-error" id="errCompanyName">Please enter your company name.</span>
+            </div>
+
+            <div class="prisma-form-group" id="groupEmail">
+              <label for="demoEmail">Email Address <span class="req">*</span></label>
+              <input type="email" id="demoEmail" name="email" placeholder="name@company.com" required autocomplete="email" />
+              <span class="prisma-form-error" id="errEmail">Please enter a valid work email address.</span>
+            </div>
+
+            <div class="prisma-form-group" id="groupPhone">
+              <label for="demoPhone">Phone Number <span class="req">*</span></label>
+              <input type="tel" id="demoPhone" name="phone" placeholder="+1 (555) 000-0000 / +65 ..." required autocomplete="tel" />
+              <span class="prisma-form-error" id="errPhone">Please enter a valid contact phone number (at least 7 digits).</span>
+            </div>
+
+            <div class="prisma-form-group" id="groupMessage">
+              <label for="demoMessage">Message <span class="req">*</span></label>
+              <textarea id="demoMessage" name="message" rows="3" placeholder="Tell us about your visual AI use cases or deployment requirements..." required></textarea>
+              <span class="prisma-form-error" id="errMessage">Please enter your message (at least 5 characters).</span>
+            </div>
+
+            <button type="submit" class="prisma-demo-submit-btn" id="demoSubmitBtn">
+              <span class="prisma-demo-spinner" aria-hidden="true"></span>
+              <span class="btn-text">Submit Request</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+
+          <div class="prisma-demo-success" id="prismaDemoSuccess">
+            <div class="prisma-success-badge" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3>Request Received</h3>
+            <p id="prismaDemoSuccessMsg">Thank you for your interest in Prisma AI. Our enterprise solutions team will review your requirements and reach out within 24 hours.</p>
+            <button type="button" class="prisma-demo-success-done-btn" id="demoSuccessDoneBtn">Done</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function initDemoModalBehavior() {
+    let modal = document.getElementById('prismaDemoModal');
+    if (!modal) {
+      const container = document.createElement('div');
+      container.innerHTML = buildDemoModalHTML();
+      document.body.appendChild(container.firstElementChild);
+      modal = document.getElementById('prismaDemoModal');
+    }
+    if (!modal) return;
+
+    const closeBtn = document.getElementById('prismaDemoCloseBtn');
+    const doneBtn = document.getElementById('demoSuccessDoneBtn');
+    const form = document.getElementById('prismaDemoForm');
+    const submitBtn = document.getElementById('demoSubmitBtn');
+    const headerEl = document.getElementById('prismaDemoHeader');
+    const successEl = document.getElementById('prismaDemoSuccess');
+
+    const companyInput = document.getElementById('demoCompanyName');
+    const emailInput = document.getElementById('demoEmail');
+    const phoneInput = document.getElementById('demoPhone');
+    const messageInput = document.getElementById('demoMessage');
+
+    const groupCompany = document.getElementById('groupCompanyName');
+    const groupEmail = document.getElementById('groupEmail');
+    const groupPhone = document.getElementById('groupPhone');
+    const groupMessage = document.getElementById('groupMessage');
+
+    function openDemoModal() {
+      // If form was previously submitted, restore view
+      if (form && successEl && successEl.classList.contains('is-visible')) {
+        form.style.display = 'grid';
+        if (headerEl) headerEl.style.display = 'block';
+        successEl.classList.remove('is-visible');
+        form.reset();
+        clearErrors();
+        resetSubmitBtn();
+      }
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+
+      setTimeout(() => {
+        if (companyInput) companyInput.focus();
+      }, 100);
+    }
+
+    function closeDemoModal() {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function resetSubmitBtn() {
+      if (!submitBtn) return;
+      submitBtn.disabled = false;
+      submitBtn.classList.remove('is-loading');
+      const textSpan = submitBtn.querySelector('.btn-text');
+      if (textSpan) textSpan.textContent = 'Submit Request';
+    }
+
+    function clearErrors() {
+      [groupCompany, groupEmail, groupPhone, groupMessage].forEach((grp) => {
+        if (grp) grp.classList.remove('has-error');
+      });
+    }
+
+    // Bind inputs to clear error on input
+    [
+      { input: companyInput, group: groupCompany },
+      { input: emailInput, group: groupEmail },
+      { input: phoneInput, group: groupPhone },
+      { input: messageInput, group: groupMessage }
+    ].forEach(({ input, group }) => {
+      if (input && group) {
+        input.addEventListener('input', () => {
+          group.classList.remove('has-error');
+        });
+      }
+    });
+
+    // Form validation
+    function validateForm() {
+      let isValid = true;
+      let firstInvalid = null;
+
+      const companyVal = companyInput ? companyInput.value.trim() : '';
+      if (companyVal.length < 2) {
+        if (groupCompany) groupCompany.classList.add('has-error');
+        if (!firstInvalid) firstInvalid = companyInput;
+        isValid = false;
+      } else {
+        if (groupCompany) groupCompany.classList.remove('has-error');
+      }
+
+      const emailVal = emailInput ? emailInput.value.trim() : '';
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+      if (!emailRegex.test(emailVal)) {
+        if (groupEmail) groupEmail.classList.add('has-error');
+        if (!firstInvalid) firstInvalid = emailInput;
+        isValid = false;
+      } else {
+        if (groupEmail) groupEmail.classList.remove('has-error');
+      }
+
+      const phoneVal = phoneInput ? phoneInput.value.trim() : '';
+      const digitsOnly = phoneVal.replace(/\D/g, '');
+      const phoneRegex = /^[\+]?[(]?[0-9]{1,4}[)]?[-\s\./0-9]{6,16}$/;
+      if (digitsOnly.length < 7 || !phoneRegex.test(phoneVal)) {
+        if (groupPhone) groupPhone.classList.add('has-error');
+        if (!firstInvalid) firstInvalid = phoneInput;
+        isValid = false;
+      } else {
+        if (groupPhone) groupPhone.classList.remove('has-error');
+      }
+
+      const messageVal = messageInput ? messageInput.value.trim() : '';
+      if (messageVal.length < 5) {
+        if (groupMessage) groupMessage.classList.add('has-error');
+        if (!firstInvalid) firstInvalid = messageInput;
+        isValid = false;
+      } else {
+        if (groupMessage) groupMessage.classList.remove('has-error');
+      }
+
+      if (firstInvalid) {
+        firstInvalid.focus();
+      }
+
+      return isValid;
+    }
+
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!validateForm()) return;
+
+        // Loading state
+        submitBtn.disabled = true;
+        submitBtn.classList.add('is-loading');
+        const textSpan = submitBtn.querySelector('.btn-text');
+        if (textSpan) textSpan.textContent = 'Submitting...';
+
+        // Simulate professional API dispatch
+        setTimeout(() => {
+          form.style.display = 'none';
+          if (headerEl) headerEl.style.display = 'none';
+          if (successEl) {
+            successEl.classList.add('is-visible');
+            const successMsg = document.getElementById('prismaDemoSuccessMsg');
+            if (successMsg && companyInput) {
+              const comp = companyInput.value.trim();
+              successMsg.textContent = `Thank you for your interest in Prisma AI. Our enterprise solutions team will review the requirements for ${comp} and reach out within 24 hours.`;
+            }
+          }
+        }, 750);
+      });
+    }
+
+    // Attach open triggers: .nav-cta, .mobile-demo-link, a[href*="#request-demo"], [data-open-demo]
+    function attachTriggers() {
+      const triggers = document.querySelectorAll('.nav-cta, .mobile-demo-link, [data-open-demo], a[href$="#request-demo"], a[href="products.html#request-demo"]');
+      triggers.forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          // If mobile nav is open, close it
+          const nav = document.getElementById('primaryNav');
+          const menuBtn = document.getElementById('mobileMenuBtn');
+          if (nav && nav.classList.contains('nav-open')) {
+            nav.classList.remove('nav-open');
+            if (menuBtn) {
+              menuBtn.setAttribute('aria-expanded', 'false');
+              menuBtn.innerHTML = MENU_SVG;
+            }
+          }
+          openDemoModal();
+        });
+      });
+    }
+
+    attachTriggers();
+
+    if (closeBtn) closeBtn.addEventListener('click', closeDemoModal);
+    if (doneBtn) doneBtn.addEventListener('click', closeDemoModal);
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeDemoModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+        closeDemoModal();
+      }
+    });
+
+    window.openPrismaDemoModal = openDemoModal;
+    window.closePrismaDemoModal = closeDemoModal;
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     const activePage = document.body.dataset.page || 'home';
     const headerMount = document.getElementById('global-header');
@@ -326,5 +597,6 @@
     }
 
     initHeaderBehavior();
+    initDemoModalBehavior();
   });
 })();

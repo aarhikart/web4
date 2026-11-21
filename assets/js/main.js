@@ -304,11 +304,55 @@
     });
   }
 
+  /* ------------------------------------------------------------------------
+     6. Important Notice Popup Modal (index.html only)
+     ------------------------------------------------------------------------ */
+  function initImportantNoticeModal() {
+    const noticeModal = document.getElementById('prismaNoticeModal');
+    if (!noticeModal) return;
+
+    const closeBtn = document.getElementById('noticeModalClose');
+
+    function openNotice() {
+      noticeModal.classList.add('is-open');
+      noticeModal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeNotice() {
+      noticeModal.classList.remove('is-open');
+      noticeModal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    // Auto-open whenever a visitor opens or reloads index.html
+    requestAnimationFrame(() => {
+      openNotice();
+    });
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', closeNotice);
+    }
+
+    noticeModal.addEventListener('click', (e) => {
+      if (e.target === noticeModal) {
+        closeNotice();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && noticeModal.classList.contains('is-open')) {
+        closeNotice();
+      }
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initHomeEngineConsole();
     initCoreEngineConsole();
     initDeploymentRail();
     initContactMap();
     initForms();
+    initImportantNoticeModal();
   });
 })();
