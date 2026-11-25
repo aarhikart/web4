@@ -1,0 +1,1140 @@
+/* ==========================================================================
+   Prisma AI — Custom Career Sections (Isolated & Dedicated Stylesheet)
+   Section 01: "Hi, We're Prisma AI" (Video Frame + Mission Narrative)
+   Section 02: "WE ARE: Family | Innovation | Vision" & Dr. Shreeram Iyer Spotlight
+   Full Dark Mode & Light Mode Native Compatibility
+   ========================================================================== */
+
+/* --- COMPONENT THEME VARIABLES --- */
+:root {
+  --jcs-bg: var(--void, #030712);
+  --jcs-bg-soft: var(--void-soft, #070e1c);
+  --jcs-panel: var(--panel, #0a1324);
+  --jcs-panel-card: #0d1a30;
+  --jcs-panel-elevated: #112240;
+  --jcs-text-primary: var(--white, #f4f8fb);
+  --jcs-text-secondary: var(--slate, #94a3b8);
+  --jcs-text-muted: #64748b;
+  --jcs-cyan: #06b6d4;
+  --jcs-cyan-glow: #67e8f9;
+  --jcs-cyan-subtle: rgba(6, 182, 212, 0.12);
+  --jcs-blue: #1d4ed8;
+  --jcs-border: rgba(103, 232, 249, 0.16);
+  --jcs-border-bright: rgba(103, 232, 249, 0.45);
+  --jcs-offset-block-bg: #0d2042;
+  --jcs-dots-color: rgba(103, 232, 249, 0.28);
+  --jcs-shadow-card: 0 20px 50px -12px rgba(0, 0, 0, 0.65), 0 0 0 1px var(--jcs-border);
+  --jcs-quote-bg: linear-gradient(135deg, rgba(6, 182, 212, 0.08) 0%, rgba(29, 78, 216, 0.04) 100%);
+}
+
+:root[data-theme="light"] {
+  --jcs-bg: #ffffff;
+  --jcs-bg-soft: #f8fafc;
+  --jcs-panel: #ffffff;
+  --jcs-panel-card: #f1f5f9;
+  --jcs-panel-elevated: #e2e8f0;
+  --jcs-text-primary: #0b1525;
+  --jcs-text-secondary: #475569;
+  --jcs-text-muted: #64748b;
+  --jcs-cyan: #0284c7;
+  --jcs-cyan-glow: #0ea5e9;
+  --jcs-cyan-subtle: rgba(2, 132, 199, 0.08);
+  --jcs-blue: #2563eb;
+  --jcs-border: rgba(15, 23, 42, 0.1);
+  --jcs-border-bright: rgba(6, 182, 212, 0.4);
+  --jcs-offset-block-bg: #dbeafe;
+  --jcs-dots-color: rgba(2, 132, 199, 0.3);
+  --jcs-shadow-card: 0 15px 40px -10px rgba(15, 23, 42, 0.08), 0 0 0 1px var(--jcs-border);
+  --jcs-quote-bg: linear-gradient(135deg, rgba(2, 132, 199, 0.06) 0%, rgba(37, 99, 235, 0.03) 100%);
+}
+
+/* ==========================================================================
+   SHARED CONTAINER & SECTION WRAPPERS
+   ========================================================================== */
+.jcs-section {
+  position: relative;
+  padding: 100px 0;
+  background-color: var(--jcs-bg);
+  color: var(--jcs-text-primary);
+  overflow: hidden;
+  font-family: var(--body, 'Inter', -apple-system, sans-serif);
+}
+
+.jcs-section-alt {
+  background: linear-gradient(180deg, var(--jcs-bg) 0%, var(--jcs-bg-soft) 50%, var(--jcs-bg) 100%);
+  border-top: 1px solid var(--jcs-border);
+  border-bottom: 1px solid var(--jcs-border);
+}
+
+.jcs-container {
+  width: min(100% - 64px, 1340px);
+  margin-inline: auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* Kicker Badge */
+.jcs-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--mono, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--jcs-cyan-glow);
+  margin-bottom: 18px;
+}
+
+.jcs-kicker span {
+  opacity: 0.6;
+}
+
+.jcs-kicker i {
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: var(--jcs-cyan);
+}
+
+/* High-Tech Dot Matrix Pattern */
+.jcs-dots-pattern {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  background-image: radial-gradient(var(--jcs-dots-color) 2px, transparent 2px);
+  background-size: 14px 14px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ==========================================================================
+   SECTION 01: "HI, WE'RE PRISMA AI" (WITH VIDEO ON LEFT)
+   ========================================================================== */
+.jcs-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(320px, 540px) 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+/* Left Visual/Video Frame */
+.jcs-visual-wrapper {
+  position: relative;
+  padding: 30px 20px 20px 30px;
+}
+
+/* Offset Solid Geometric Block (Matching Screenshot 1) */
+.jcs-offset-block {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 200px;
+  background-color: var(--jcs-offset-block-bg);
+  border-radius: 18px;
+  border: 1px solid var(--jcs-border);
+  z-index: 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Dot pattern positions for Section 1 */
+.jcs-dots-top-right {
+  top: -15px;
+  right: -10px;
+}
+
+.jcs-dots-bottom-left {
+  bottom: -20px;
+  left: -20px;
+}
+
+/* Video Card Container */
+.jcs-video-card {
+  position: relative;
+  z-index: 1;
+  /* border-radius: 16px; */
+  overflow: hidden;
+  background: #02060d;
+  border: 1px solid var(--jcs-border-bright);
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7), 0 0 40px rgba(6, 182, 212, 0.15);
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jcs-video-element {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: contrast(1.05) saturate(1.1);
+  transition: transform 0.4s ease;
+}
+
+.jcs-video-card:hover .jcs-video-element {
+  transform: scale(1.02);
+}
+
+/* Video Status Tag */
+.jcs-video-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  background: rgba(3, 7, 18, 0.75);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--jcs-border);
+  border-radius: 999px;
+  font-family: var(--mono, monospace);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--jcs-cyan-glow);
+  text-transform: uppercase;
+}
+
+.jcs-pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--jcs-cyan-glow);
+  box-shadow: 0 0 8px var(--jcs-cyan-glow);
+  animation: jcs-pulse 2s infinite ease-in-out;
+}
+
+@keyframes jcs-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.8); }
+}
+
+/* Custom Play/Pause Overlay Button */
+.jcs-video-ctrl-btn {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  z-index: 3;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(3, 7, 18, 0.75);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--jcs-border-bright);
+  color: var(--jcs-cyan-glow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.jcs-video-ctrl-btn:hover {
+  background: var(--jcs-cyan);
+  color: #ffffff;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.5);
+}
+
+/* Right Copy Column */
+.jcs-intro-content {
+  position: relative;
+}
+
+.jcs-intro-title {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: clamp(32px, 3.8vw, 48px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  color: var(--jcs-text-primary);
+  margin-bottom: 24px;
+}
+
+.jcs-intro-title em {
+  font-style: normal;
+  color: var(--jcs-cyan-glow);
+  text-shadow: 0 0 25px rgba(6, 182, 212, 0.3);
+}
+
+.jcs-intro-p1 {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--jcs-text-secondary);
+  margin-bottom: 24px;
+}
+
+/* Vertical Accent Divider Line (from user's screenshot) */
+.jcs-narrative-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 22px 0;
+}
+
+.jcs-narrative-bar {
+  width: 3px;
+  height: 38px;
+  background: linear-gradient(180deg, var(--jcs-cyan-glow) 0%, rgba(6, 182, 212, 0.2) 100%);
+  border-radius: 2px;
+  box-shadow: 0 0 12px var(--jcs-cyan-glow);
+}
+
+.jcs-narrative-label {
+  font-family: var(--mono, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--jcs-cyan);
+}
+
+.jcs-intro-p2 {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--jcs-text-secondary);
+  margin-bottom: 32px;
+}
+
+/* Highlight Chips Row */
+.jcs-highlights-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 34px;
+}
+
+.jcs-highlight-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--jcs-panel-card);
+  border: 1px solid var(--jcs-border);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--jcs-text-primary);
+  font-family: var(--mono, monospace);
+  transition: all 0.2s ease;
+}
+
+.jcs-highlight-chip i {
+  color: var(--jcs-cyan);
+  font-size: 13px;
+}
+
+.jcs-highlight-chip:hover {
+  border-color: var(--jcs-border-bright);
+  color: var(--jcs-cyan-glow);
+  transform: translateY(-2px);
+}
+
+/* Action Links */
+.jcs-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.jcs-btn-glow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 26px;
+  background: linear-gradient(135deg, #0284c7 0%, #06b6d4 100%);
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 25px rgba(6, 182, 212, 0.35);
+  border: 1px solid #67e8f95c;
+  transition: all 0.25s ease;
+}
+
+.jcs-btn-glow:hover {
+  background: linear-gradient(135deg, #0369a1 0%, #0891b2 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(6, 182, 212, 0.5);
+  color: #ffffff;
+}
+
+.jcs-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--jcs-text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.jcs-link-arrow:hover {
+  color: var(--jcs-cyan-glow);
+}
+
+.jcs-link-arrow i {
+  transition: transform 0.2s ease;
+}
+
+.jcs-link-arrow:hover i {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   SECTION 02: "WE ARE: FAMILY | INNOVATION | VISION" & DR. SHREERAM IYER
+   ========================================================================== */
+.jcs-values-card-wrap {
+  /* border-radius: 24px; */
+  border: 1px solid var(--jcs-border);
+  background: var(--jcs-panel);
+  box-shadow: var(--jcs-shadow-card);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Top Banner Header: "WE ARE" + 3 Pillars */
+.jcs-values-top-banner {
+  padding:18px 40px 14px;
+  background: linear-gradient(180deg, var(--jcs-panel-elevated) 0%, var(--jcs-panel) 100%);
+  border-bottom: 1px solid var(--jcs-border);
+  text-align: center;
+  position: relative;
+}
+
+.jcs-we-are-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 16px;
+  background: var(--jcs-cyan-subtle);
+  border: 1px solid var(--jcs-border-bright);
+  /* border-radius: 999px; */
+  font-family: var(--mono, monospace);
+  font-size: 11px;
+  font-weight: normal;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--jcs-cyan-glow);
+  margin-bottom: 7px;
+}
+
+.jcs-values-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.jcs-value-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 16px;
+}
+
+.jcs-value-word {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: clamp(26px, 3.4vw, 42px);
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: -0.03em;
+  color: var(--jcs-text-primary);
+  transition: all 0.25s ease;
+}
+
+.jcs-value-item:hover .jcs-value-word {
+  color: var(--jcs-cyan-glow);
+  transform: translateY(-2px);
+}
+
+.jcs-value-sub {
+  font-size: 12px;
+  color: var(--jcs-text-muted);
+  margin-top: 4px;
+  font-weight: 400;
+}
+
+.jcs-values-vdivider {
+  width: 1px;
+  height: 52px;
+  background: linear-gradient(180deg, transparent 0%, var(--jcs-cyan-glow) 50%, transparent 100%);
+  opacity: 0.5;
+}
+
+/* Lower Section: Dr. Shreeram Iyer Spotlight */
+.jcs-leader-body {
+  padding: 56px 48px;
+  display: grid;
+  grid-template-columns: 1fr minmax(280px, 420px);
+  gap: 56px;
+  align-items: center;
+}
+
+/* Leader Copy (Left Side) */
+.jcs-leader-copy {
+  position: relative;
+}
+
+.jcs-leader-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.jcs-leader-tag {
+  font-family: var(--mono, monospace);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--jcs-cyan);
+}
+
+.jcs-leader-name {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--jcs-text-primary);
+  margin-bottom: 18px;
+}
+
+.jcs-leader-statement {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--jcs-text-secondary);
+  margin-bottom: 28px;
+}
+
+/* Highlighted Quote Callout */
+.jcs-quote-card {
+  background: var(--jcs-quote-bg);
+  border: 1px solid var(--jcs-border-bright);
+  /* border-left: 4px solid var(--jcs-cyan); */
+  /* border-radius: 14px; */
+  padding: 13px 28px;
+  position: relative;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+.jcs-quote-mark {
+  position: absolute;
+  top: 10px;
+  right: 18px;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  line-height: 1;
+  color: var(--jcs-cyan);
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.jcs-quote-text {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: clamp(17px, 2vw, 21px);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--jcs-text-primary);
+  margin: 0;
+  letter-spacing: -0.015em;
+}
+
+.jcs-quote-text em {
+  font-style: italic;
+  color: var(--jcs-cyan-glow);
+}
+
+/* Credentials Pill Badges */
+.jcs-creds-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.jcs-cred-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: var(--jcs-text-muted);
+  background: var(--jcs-panel-card);
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--jcs-border);
+}
+
+.jcs-cred-item i {
+  color: var(--jcs-cyan);
+  font-size: 13px;
+}
+
+/* Leader Portrait (Right Side) */
+.jcs-leader-visual-wrap {
+  position: relative;
+  padding: 20px 0 20px 20px;
+}
+
+/* Offset Backdrop Solid Block for Leader (Matching Screenshot 2) */
+.jcs-leader-offset-block {
+  position: absolute;
+  top: 0;
+  right: -10px;
+  width: 75%;
+  height: 85%;
+  background-color: var(--jcs-offset-block-bg);
+  border-radius: 18px;
+  border: 1px solid var(--jcs-border);
+  z-index: 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Dot pattern for Leader frame */
+.jcs-dots-leader {
+  bottom: -15px;
+  left: 5px;
+}
+
+/* Portrait Image Frame */
+.jcs-leader-img-frame {
+  position: relative;
+  z-index: 1;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--jcs-border-bright);
+  box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.7), 0 0 35px rgba(6, 182, 212, 0.18);
+  aspect-ratio: 4 / 3.8;
+  background: #02070e;
+}
+
+.jcs-leader-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  filter: contrast(1.04) saturate(1.05);
+  transition: transform 0.4s ease;
+}
+
+.jcs-leader-img-frame:hover .jcs-leader-img {
+  transform: scale(1.03);
+}
+
+/* Portrait Bottom Overlay Pill */
+.jcs-leader-overlay-pill {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  z-index: 3;
+  padding: 10px 14px;
+  background: rgba(3, 7, 18, 0.85);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--jcs-border);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.jcs-leader-overlay-pill strong {
+  font-size: 13px;
+  color: #ffffff;
+  display: block;
+}
+
+.jcs-leader-overlay-pill span {
+  font-size: 11px;
+  color: var(--jcs-cyan-glow);
+  font-family: var(--mono, monospace);
+  display: block;
+}
+
+.jcs-verified-badge {
+  color: #10b981;
+  font-size: 16px;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1100px) {
+  .jcs-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .jcs-visual-wrapper {
+    max-width: 580px;
+    margin-inline: auto;
+    padding: 20px 10px 10px 20px;
+  }
+
+  .jcs-leader-body {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    padding: 40px 32px;
+  }
+
+  .jcs-leader-visual-wrap {
+    max-width: 440px;
+    margin-inline: auto;
+    padding: 15px 0 15px 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .jcs-section {
+    padding: 60px 0;
+  }
+
+  .jcs-container {
+    width: min(100% - 32px, 1340px);
+  }
+
+  .jcs-intro-title {
+    font-size: 28px;
+  }
+
+  .jcs-values-top-banner {
+    padding: 30px 20px 24px;
+  }
+
+  .jcs-values-row {
+    gap: 16px;
+  }
+
+  .jcs-values-vdivider {
+    display: none;
+  }
+
+  .jcs-value-word {
+    font-size: 26px;
+  }
+
+  .jcs-leader-body {
+    padding: 28px 20px;
+  }
+
+  .jcs-leader-name {
+    font-size: 26px;
+  }
+
+  .jcs-quote-card {
+    padding: 18px 20px;
+  }
+
+  .jcs-quote-text {
+    font-size: 16px;
+  }
+
+  .jcs-offset-block,
+  .jcs-leader-offset-block {
+    width: 120px;
+    height: 120px;
+  }
+
+  .jcs-dots-pattern {
+    display: none;
+  }
+
+  .jcs-actions-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .jcs-btn-glow {
+    justify-content: center;
+  }
+}
+
+/* ==========================================================================
+   SECTION 03: GREAT PLACE TO WORK CERTIFIED BANNER (IMAGE 2)
+   ========================================================================== */
+.jcs-gptw-section {
+  padding: 40px 0 60px;
+}
+
+.jcs-gptw-card {
+  background: linear-gradient(135deg, var(--jcs-panel-elevated) 0%, var(--jcs-panel) 100%);
+  border: 1px solid var(--jcs-border-bright);
+
+  padding: 38px 48px;
+  box-shadow: var(--jcs-shadow-card);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.jcs-gptw-card::after {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgba(6, 182, 212, 0.15), transparent 70%);
+  pointer-events: none;
+}
+
+.jcs-gptw-content {
+  position: relative;
+  z-index: 2;
+}
+
+.jcs-gptw-title {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: clamp(28px, 3.2vw, 42px);
+  font-weight: 600;
+  color: var(--jcs-text-primary);
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.jcs-gptw-sub {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.jcs-gptw-sub strong {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--jcs-cyan-glow);
+  letter-spacing: -0.01em;
+}
+
+.jcs-gptw-date {
+  font-family: var(--mono, monospace);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--jcs-text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.jcs-gptw-trust-pills {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.jcs-gptw-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  background: var(--jcs-panel-card);
+  border: 1px solid var(--jcs-border);
+  border-radius: 999px;
+  font-size: 11px;
+  color: var(--jcs-text-secondary);
+  font-family: var(--mono, monospace);
+}
+
+.jcs-gptw-pill i {
+  color: #10b981;
+}
+
+.jcs-gptw-badge-wrap {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jcs-gptw-badge-img {
+  width: auto;
+  height: 125px;
+  max-width: 170px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.45));
+  transition: transform 0.3s ease;
+}
+
+.jcs-gptw-card:hover .jcs-gptw-badge-img {
+  transform: scale(1.05);
+}
+
+/* ==========================================================================
+   SECTION 04: ACCREDITATIONS (IMAGE 1)
+   ========================================================================== */
+.jcs-accreditations-section {
+  padding: 80px 0;
+  background: var(--jcs-bg);
+  position: relative;
+}
+
+.jcs-section-header-center {
+  text-align: center;
+  max-width: 720px;
+  margin-inline: auto;
+  margin-bottom: 56px;
+}
+
+.jcs-section-header-center h2 {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: clamp(30px, 3.6vw, 44px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--jcs-text-primary);
+  margin-bottom: 12px;
+}
+
+.jcs-section-header-center p {
+  font-size: 15px;
+  color: var(--jcs-text-secondary);
+  line-height: 1.6;
+}
+
+.jcs-accreditations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.jcs-accreditation-card {
+  background: var(--jcs-panel);
+  border: 1px solid var(--jcs-border);
+  
+  padding: 44px 32px 36px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: var(--jcs-shadow-card);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.jcs-accreditation-card:hover {
+  border-color: var(--jcs-border-bright);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px -10px rgba(0, 0, 0, 0.6), 0 0 25px rgba(245, 158, 11, 0.15);
+}
+
+/* Laurel Wreath Graphic */
+.jcs-wreath-wrap {
+  position: relative;
+  width: 190px;
+  height: 150px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jcs-wreath-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: #f59e0b; /* Golden Laurel Wreath */
+  filter: drop-shadow(0 4px 12px rgba(245, 158, 11, 0.25));
+  transition: transform 0.35s ease;
+}
+
+:root[data-theme="light"] .jcs-wreath-svg {
+  color: #d97706;
+}
+
+.jcs-accreditation-card:hover .jcs-wreath-svg {
+  transform: scale(1.06);
+}
+
+.jcs-wreath-text {
+  position: relative;
+  z-index: 2;
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--jcs-text-primary);
+  max-width: 130px;
+  text-align: center;
+  letter-spacing: -0.01em;
+}
+
+.jcs-accreditation-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--jcs-text-secondary);
+  margin: 0;
+  max-width: 300px;
+}
+
+/* ==========================================================================
+   SECTION 05: TECHNOLOGY WE USE (IMAGE 3)
+   ========================================================================== */
+.jcs-tech-section {
+  padding: 80px 0 100px;
+  background: var(--jcs-bg-soft);
+  position: relative;
+}
+
+.jcs-tech-card-container {
+  background: var(--jcs-panel);
+  border: 1px solid var(--jcs-border);
+
+  padding: 56px 48px;
+  box-shadow: var(--jcs-shadow-card);
+}
+
+.jcs-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 32px;
+  margin-top: 40px;
+}
+
+.jcs-tech-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 20px;
+
+  background: var(--jcs-panel-card);
+  border: 1px solid var(--jcs-border);
+  transition: all 0.25s ease;
+}
+
+.jcs-tech-item:hover {
+  border-color: var(--jcs-border-bright);
+  background: var(--jcs-panel-elevated);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4), 0 0 20px rgba(6, 182, 212, 0.12);
+}
+
+/* Tech Icon Box (Framed with Cyan/Blue Border matching Screenshot 3) */
+.jcs-tech-icon-box {
+  width: 58px;
+  height: 58px;
+
+  border: 1px solid #67e8f9;
+  box-shadow: 0 0 14px rgba(37, 99, 235, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: 8px;
+  transition: all 0.25s ease;
+}
+
+:root[data-theme="light"] .jcs-tech-icon-box {
+  background: #f8fafc;
+  border-color: #0284c7;
+}
+
+.jcs-tech-item:hover .jcs-tech-icon-box {
+  border-color: var(--jcs-cyan-glow);
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.6);
+  transform: scale(1.05);
+}
+
+.jcs-tech-icon-box svg,
+.jcs-tech-icon-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.jcs-tech-badge-txt {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-weight: 700;
+  font-size: 15px;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+/* Tech Info */
+.jcs-tech-info {
+  min-width: 0;
+}
+
+.jcs-tech-name {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--jcs-text-primary);
+  margin: 0 0 4px 0;
+  letter-spacing: -0.015em;
+}
+
+.jcs-tech-category {
+  font-size: 12px;
+  color: var(--jcs-text-muted);
+  font-family: var(--mono, monospace);
+  display: block;
+  text-transform: capitalize;
+}
+
+/* Responsive Overrides for Accreditations, GPTW & Tech */
+@media (max-width: 1100px) {
+  .jcs-accreditations-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jcs-tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .jcs-gptw-card {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 24px;
+  }
+
+  .jcs-gptw-sub {
+    justify-content: center;
+  }
+
+  .jcs-gptw-trust-pills {
+    justify-content: center;
+  }
+
+  .jcs-accreditations-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .jcs-tech-card-container {
+    padding: 30px 20px;
+  }
+
+  .jcs-tech-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

@@ -1,0 +1,855 @@
+{
+  "disclaimer": [
+    {
+      "tag": "h1",
+      "text": "Disclaimer",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:24px;\" class=\"wixui-rich-text__text\">Disclaimer</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "The information contained in this website is published in good faith and for general information purpose only. The information is provided by Prisma AI and while we endeavour to keep the information up to date and correct, we make no representations or warranties of any kind, expressed or implied, about the completeness, accuracy, reliability, suitability or availability with respect to the website or the information, products, services, or related graphics contained on the website for any purpose. Any reliance you place on such information is therefore strictly at your own risk.",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">The information contained in this website is published in good faith and for general information purpose only. The information is provided by Prisma AI and while we endeavour to keep the information up to date and correct, we make no representations or warranties of any kind, expressed or implied, about the completeness, accuracy, reliability, suitability or availability with respect to the website or the information, products, services, or related graphics contained on the website for any purpose. Any reliance you place on such information is therefore strictly at your own risk.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">​</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Unless otherwise indicated, the website is our proprietary property and all source code, database, functionality, website design, audio, video, text, photograph and graphic on the site and trademark, logos contained therein are owned and controlled by us or licensed to us and are protected by copyright, trademark and intellectual property rights as per applicable laws.",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Unless otherwise indicated, the website is our proprietary property and all source code, database, functionality, website design, audio, video, text, photograph and graphic on the site and trademark, logos contained therein are owned and controlled by us or licensed to us and are protected by copyright, trademark and intellectual property rights as per applicable laws.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">​</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "In no event Prisma AI will be liable for any expense, loss or damage including, without limitation, indirect or consequential loss or damage, or any expense, loss or damage whatsoever arising from use, or loss of use, of data, arising out of or in connection with the use of this website.",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">In no event Prisma AI will be liable for any expense, loss or damage including, without limitation, indirect or consequential loss or damage, or any expense, loss or damage whatsoever arising from use, or loss of use, of data, arising out of or in connection with the use of this website.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">​</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "From our website, you can visit other websites by following hyperlinks to such external sites. While we strive to provide only quality links to useful and ethical websites, we have no control over the content and nature of these sites. These links to other websites do not imply a recommendation for all the content found on these sites. Site owners and content may change without notice and may occur before we have the opportunity to remove a link which may have gone 'bad'.",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">From our website, you can visit other websites by following hyperlinks to such external sites. While we strive to provide only quality links to useful and ethical websites, we have no control over the content and nature of these sites. These links to other websites do not imply a recommendation for all the content found on these sites. Site owners and content may change without notice and may occur before we have the opportunity to remove a link which may have gone 'bad'.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">​</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Every effort is made to keep the website up and running smoothly. However, Prisma AI takes no responsibility for, and will not be liable for, the website being temporarily unavailable due to technical issues beyond our control.",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Every effort is made to keep the website up and running smoothly. However, Prisma AI takes no responsibility for, and will not be liable for, the website being temporarily unavailable due to technical issues beyond our control.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "By using our website, you hereby consent to our disclaimer and agree to its terms.",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">By using our website, you hereby consent to our disclaimer and agree to its terms.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "GET IN TOUCH",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">GET IN TOUCH</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Company",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g7r7dl\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Company</span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Executive Team",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-mtgv7p36\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\">Executive Team</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Advisor",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g7nrga\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\">Advisor</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Alliance Partners",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-msn0uzs1\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Alliance Partners</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "History",
+      "rawHtml": "<span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g658ok\" class=\"wixui-rich-text__text\">History</a></span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Awards",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-msr5ldl7\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Awards</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Partner Login",
+      "rawHtml": "<a href=\"https://pdr.prisma.ai/\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Partner Login</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Jobs​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/jobs\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Jo</span></span></span></a></span><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/jobs\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">bs</span></span></span></a></span><span style=\"font-size:16px;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "NEWSROOM",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"color:rgb(0, 173, 239);\" class=\"wixui-rich-text__text\">NEWSROOM</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Press Release",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/press-releases\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Press Release</span></span></span></a></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Articles",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/articles\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Articles</span></span></span></a></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Blogs",
+      "rawHtml": "<a href=\"https://www.prisma.ai/blog\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Blogs</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "OTHER LINKS",
+      "rawHtml": "<span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">OTHER LINKS</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Disclaimer",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/disclaimer\" target=\"_self\" class=\"wixui-rich-text__text\">Disclaimer</a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Important Notice",
+      "rawHtml": "<a href=\"https://www.prisma.ai/important-notice\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Important Notice</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Privacy Policy",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/privacy-policy\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Privacy Policy</span></a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Terms & Conditions",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/terms-and-conditions\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Terms & Conditions</span></a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "CONNECT WITH PRISMA AI",
+      "rawHtml": "<span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">CONNECT WITH PRISMA AI</span></span></span></span>"
+    }
+  ],
+  "important-notice": [
+    {
+      "tag": "h1",
+      "text": "Important Notice",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:24px;\" class=\"wixui-rich-text__text\">Important Notice</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "It has come to the management's attention that certain third‑party websites and online platforms are displaying unverified, unsolicited or unauthorised share prices, market data, analyst commentary and/or other financial information relating to the Company. Such information has not been supplied, authorised, or endorsed by the Company in any manner, and the Company expressly disclaims all liability for the accuracy, completeness, timeliness, reliability, or suitability of any such information.",
+      "rawHtml": "<span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:16px;\" class=\"wixui-rich-text__text\">It has come to the management's attention that certain third‑party websites and online platforms are displaying unverified, unsolicited or unauthorised share prices, market data, analyst commentary and/or other financial information relating to the Company. Such information has not been supplied, authorised, or endorsed by the Company in any manner, and the Company expressly disclaims all liability for the accuracy, completeness, timeliness, reliability, or suitability of any such information. </span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "The Company is not responsible for and disclaims any liability arising from transactions, agreements, or dealings between third parties in relation to the Company’s shares or securities, and any reliance on or use of financial information published by unauthorised third parties is at the reader’s sole risk for authoritative information, refer only to the Company’s official disclosures and filings or contact the Company directly.",
+      "rawHtml": "<span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:16px;\" class=\"wixui-rich-text__text\">The Company is not responsible for and disclaims any liability arising from transactions, agreements, or dealings between third parties in relation to the Company’s shares or securities, and any reliance on or use of financial information published by unauthorised third parties is at the reader’s sole risk for authoritative information, refer only to the Company’s official disclosures and filings or contact the Company directly.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "GET IN TOUCH",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">GET IN TOUCH</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Company",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g7r7dl\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Company</span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Executive Team",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-mtgv7p36\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\">Executive Team</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Advisor",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g7nrga\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\">Advisor</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Alliance Partners",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-msn0uzs1\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Alliance Partners</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "History",
+      "rawHtml": "<span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g658ok\" class=\"wixui-rich-text__text\">History</a></span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Awards",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-msr5ldl7\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Awards</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Partner Login",
+      "rawHtml": "<a href=\"https://pdr.prisma.ai/\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Partner Login</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Jobs​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/jobs\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Jo</span></span></span></a></span><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/jobs\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">bs</span></span></span></a></span><span style=\"font-size:16px;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "NEWSROOM",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"color:rgb(0, 173, 239);\" class=\"wixui-rich-text__text\">NEWSROOM</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Press Release",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/press-releases\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Press Release</span></span></span></a></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Articles",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/articles\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Articles</span></span></span></a></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Blogs",
+      "rawHtml": "<a href=\"https://www.prisma.ai/blog\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Blogs</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "OTHER LINKS",
+      "rawHtml": "<span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">OTHER LINKS</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Disclaimer",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/disclaimer\" target=\"_self\" class=\"wixui-rich-text__text\">Disclaimer</a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Important Notice",
+      "rawHtml": "<a href=\"https://www.prisma.ai/important-notice\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Important Notice</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Privacy Policy",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/privacy-policy\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Privacy Policy</span></a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Terms & Conditions",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/terms-and-conditions\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Terms & Conditions</span></a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "CONNECT WITH PRISMA AI",
+      "rawHtml": "<span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">CONNECT WITH PRISMA AI</span></span></span></span>"
+    }
+  ],
+  "privacy-policy": [
+    {
+      "tag": "h1",
+      "text": "Privacy Policy",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:26px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Privacy Policy</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "This Privacy Policy explains how information about you is collected, used and disclosed by Prisma AI and any subsidiaries or affiliated companies (collectively, \"Prisma AI,\" \"we\" or \"us\") when you access and use our websites or any subscription-based features or services offered by PRISMA AI (collectively, the “Services”), or when you otherwise interact with us. Please note that this Privacy Policy does not apply to the practices of third parties that PRISMA AI does not own or control, or to individuals that PRISMA AI does not employ or manage. For avoidance of doubt, this Privacy Policy does not apply to any third-party information gathered by PRISMA AI customers when they use our Services. For this type of information, our customers’ privacy policies will apply and we encourage you to contact the customer who provided such information to PRISMA AI for more information about its privacy practices.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">This Privacy Policy explains how information about you is collected, used and disclosed by Prisma AI and any subsidiaries or affiliated companies (collectively, \"Prisma AI,\" \"we\" or \"us\") when you access and use our websites or any subscription-based features or services offered by PRISMA AI (collectively, the “Services”), or when you otherwise interact with us. Please note that this Privacy Policy does not apply to the practices of third parties that PRISMA AI does not own or control, or to individuals that PRISMA AI does not employ or manage. For avoidance of doubt, this Privacy Policy does not apply to any third-party information gathered by PRISMA AI customers when they use our Services. For this type of information, our customers’ privacy policies will apply and we encourage you to contact the customer who provided such information to PRISMA AI for more information about its privacy practices.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "What Personal Information About Customers Does PRISMA AI Collect? Information You Provide to Us.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">What Personal Information About Customers Does PRISMA AI Collect? Information You Provide to Us.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "We collect information you provide directly to us. For example, we collect information when you sign up for an account, make a purchase, or use our Services.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">We collect information you provide directly to us. For example, we collect information when you sign up for an account, make a purchase, or use our Services.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "The types of information we may collect directly from you include:",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">The types of information we may collect directly from you include:</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "ul",
+      "text": "Contact information, such as your name, company name, address, phone number, e-mail address and any other contact information you choose to provide.\n\n\nFinancial information, including billing name, billing address, financial qualification information, and information about payments made to PRISMA AI. (such as dates and amounts of payments)\n\n\nDemographic information, such as information about the location of your company’s offices and key personnel.\n\n\nLogin credentials for third party platforms, in order for us to access your sales data information and deliver the Services to you and Information you choose to provide through community forums or other interactive areas of our Services.",
+      "rawHtml": "\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Contact information, such as your name, company name, address, phone number, e-mail address and any other contact information you choose to provide.</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Financial information, including billing name, billing address, financial qualification information, and information about payments made to PRISMA AI. (such as dates and amounts of payments)</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Demographic information, such as information about the location of your company’s offices and key personnel.</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Login credentials for third party platforms, in order for us to access your sales data information and deliver the Services to you and Information you choose to provide through community forums or other interactive areas of our Services.</span></span></p>\n</li>\n"
+    },
+    {
+      "tag": "p",
+      "text": "Information We Collect Automatically",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Information We Collect Automatically</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "When you access and use our Services, we automatically collect certain types of information from you, including:",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">When you access and use our Services, we automatically collect certain types of information from you, including:</span></span>"
+    },
+    {
+      "tag": "ul",
+      "text": "Log information, such as your IP address, the type of browser you use, access times and pages you request and Information collected via cookies, web beacons and other tracking technologies. Cookies are small data files stored on your hard drive or in device memory that help us improve our Services and your experience, see which pages and features of our Services are popular and count visits. Web beacons are electronic images that may be used in our Services and emails to help deliver cookies, count visits and understand usage and campaign effectiveness.\n\n\nWe may also obtain information from other sources and combine that with information we collect directly about you.",
+      "rawHtml": "\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Log information, such as your IP address, the type of browser you use, access times and pages you request and Information collected via cookies, web beacons and other tracking technologies. Cookies are small data files stored on your hard drive or in device memory that help us improve our Services and your experience, see which pages and features of our Services are popular and count visits. Web beacons are electronic images that may be used in our Services and emails to help deliver cookies, count visits and understand usage and campaign effectiveness.</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">We may also obtain information from other sources and combine that with information we collect directly about you.</span></span></p>\n</li>\n"
+    },
+    {
+      "tag": "p",
+      "text": "How Does PRISMA AI Use the Information It Collects?",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">How Does PRISMA AI Use the Information It Collects?</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "We use the information we collect about you for purposes, including to:",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">We use the information we collect about you for purposes, including to:</span></span>"
+    },
+    {
+      "tag": "ul",
+      "text": "Provide, maintain and improve our products and Services and send you related information, including confirmations, invoices, technical notices, updates, security alerts and support and administrative messages,\n\n\nRespond to your comments, questions and requests and provide customer service.\n\n\nCommunicate with you about products, services, offers, promotions, rewards and events offered by PRISMA AI and provide news and information we think will be of interest to you.\n\n\nMonitor and analyze trends, usage and activities in connection with our Services.\n\n\nPersonalize and improve our Services and provide content or features that match your profile or interests.\n\n\nProcess and deliver contest entries and rewards.\n\n\nLink or combine with information we get from others to help understand your needs and provide you with better service and\n\n\nCarry out any other purpose for which the information was collected.",
+      "rawHtml": "\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Provide, maintain and improve our products and Services and send you related information, including confirmations, invoices, technical notices, updates, security alerts and support and administrative messages,</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Respond to your comments, questions and requests and provide customer service.</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Communicate with you about products, services, offers, promotions, rewards and events offered by PRISMA AI and provide news and information we think will be of interest to you.</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Monitor and analyze trends, usage and activities in connection with our Services.</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Personalize and improve our Services and provide content or features that match your profile or interests.</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Process and deliver contest entries and rewards.</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Link or combine with information we get from others to help understand your needs and provide you with better service and</span></span></p>\n</li>\n<li class=\"wixui-rich-text__text\">\n<p class=\"font_8 wixui-rich-text__text\" style=\"font-size:14px;\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Carry out any other purpose for which the information was collected.</span></span></p>\n</li>\n"
+    },
+    {
+      "tag": "p",
+      "text": "PRISMA AI is based in Singapore, and the information we collect is governed by Singapore Law. By accessing or using our Services or otherwise providing information to us, you consent to the processing and transfer of information in and to Singapore and other countries.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">PRISMA AI is based in Singapore, and the information we collect is governed by Singapore Law. By accessing or using our Services or otherwise providing information to us, you consent to the processing and transfer of information in and to Singapore and other countries.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Will PRISMA AI Share Any of the Information It Receives?",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Will PRISMA AI Share Any of the Information It Receives?</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Information about our customers is an integral part of our business. We neither rent nor sell your personal information to anyone, except as provided below. We share your personal information only as described below.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Information about our customers is an integral part of our business. We neither rent nor sell your personal information to anyone, except as provided below. We share your personal information only as described below.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Service Providers/ Consultants/ Agents",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Service Providers/ Consultants/ Agents</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "We employ other companies and people to perform tasks on our behalf and may need to share your information with them to provide products or services to you. Examples may include fulfilling orders, delivering packages, sending postal mail and e-mail, removing repetitive information from customer lists, analyzing data, providing marketing assistance, and providing customer service. We may also provide your personal information to agents who will use it to verify aggregate usage data that we provide to our partners.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">We employ other companies and people to perform tasks on our behalf and may need to share your information with them to provide products or services to you. Examples may include fulfilling orders, delivering packages, sending postal mail and e-mail, removing repetitive information from customer lists, analyzing data, providing marketing assistance, and providing customer service. We may also provide your personal information to agents who will use it to verify aggregate usage data that we provide to our partners.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Other Registered Users",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Other Registered Users</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "In the event you participate in our community forum or other interactive areas of our Services, the information you provide will be viewable by other registered users.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">In the event you participate in our community forum or other interactive areas of our Services, the information you provide will be viewable by other registered users.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Business Transfers",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Business Transfers</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "In some cases, we may choose to buy or sell assets or businesses. In these types of transactions, customer information is typically one of the business assets that are transferred. Moreover, if PRISMA AI, or substantially all of its assets, were acquired, customer information would be one of the assets that are transferred.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">In some cases, we may choose to buy or sell assets or businesses. In these types of transactions, customer information is typically one of the business assets that are transferred. Moreover, if PRISMA AI, or substantially all of its assets, were acquired, customer information would be one of the assets that are transferred.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Protection of PRISMA AI and Others",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Protection of PRISMA AI and Others</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "We may release personal information when we believe in good faith that release is necessary to comply with that law; enforce or apply our conditions of use and other agreements; or protect the rights, property, or safety of PRISMA AI, our employees, our users, or others. This includes exchanging information with other companies and organizations for fraud protection and credit risk reduction.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">We may release personal information when we believe in good faith that release is necessary to comply with that law; enforce or apply our conditions of use and other agreements; or protect the rights, property, or safety of PRISMA AI, our employees, our users, or others. This includes exchanging information with other companies and organizations for fraud protection and credit risk reduction.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "With Your Consent",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">With Your Consent</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Except as set forth above, you will be notified when your personal information may be shared with third parties.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Except as set forth above, you will be notified when your personal information may be shared with third parties.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Aggregated or De-Identified Information",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Aggregated or De-Identified Information</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "We may also share aggregated or de-identified information, which cannot reasonably be used to identify you.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">We may also share aggregated or de-identified information, which cannot reasonably be used to identify you.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Social Sharing Features",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Social Sharing Features</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "The Services may offer social sharing features and other integrated tools (such as the Facebook “Like” button), which let you share actions you take on our Services with other media, and vice versa. The use of such features enables the sharing of information with your friends or the public, depending on the settings you establish with the entity that provides the social sharing feature. For more information about the purpose and scope of data collection and processing in connection with social sharing features, please visit the privacy policies of the entities that provide these features.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">The Services may offer social sharing features and other integrated tools (such as the Facebook “Like” button), which let you share actions you take on our Services with other media, and vice versa. The use of such features enables the sharing of information with your friends or the public, depending on the settings you establish with the entity that provides the social sharing feature. For more information about the purpose and scope of data collection and processing in connection with social sharing features, please visit the privacy policies of the entities that provide these features.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Analytics Services Provided by Others",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Analytics Services Provided by Others</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "We may allow others to provide analytics services on our behalf. These entities may use cookies, web beacons and other technologies to collect information about your use of the Services and other websites, including your IP address, web browser, pages viewed, time spent on pages, links clicked and conversion information. This information may be used to, among other things, analyze and track data, determine the popularity of certain content, deliver content targeted to your interests and better understand your online activity.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">We may allow others to provide analytics services on our behalf. These entities may use cookies, web beacons and other technologies to collect information about your use of the Services and other websites, including your IP address, web browser, pages viewed, time spent on pages, links clicked and conversion information. This information may be used to, among other things, analyze and track data, determine the popularity of certain content, deliver content targeted to your interests and better understand your online activity.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Is Information About Me Secure?",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Is Information About Me Secure?</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "PRISMA AI takes reasonable measures to help protect information about you from loss, theft, misuse and unauthorized access, disclosure, alteration and destruction.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">PRISMA AI takes reasonable measures to help protect information about you from loss, theft, misuse and unauthorized access, disclosure, alteration and destruction.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Your Choices",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Your Choices</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Account Information",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Account Information</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "You may update, correct or delete information about you at any time by contacting: contact@prisma.ai . If you wish to deactivate your account, please contact on contact@prisma.ai , but note that we may retain certain information as required by law or for legitimate business purposes. We may also retain cached or archived copies of information about you for a certain period of time.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">You may update, correct or delete information about you at any time by contacting: <span style=\"text-decoration:underline;\" class=\"wixui-rich-text__text\"><a href=\"mailto:contact@prisma.ai?subject=Privacy%20Policy%3A%20Support\" target=\"_self\" class=\"wixui-rich-text__text\">contact@prisma.ai </a></span>. If you wish to deactivate your account, please contact on <span class=\"wixui-rich-text__text\"><a data-auto-recognition=\"true\" href=\"mailto:contact@prisma.ai\" class=\"wixui-rich-text__text\">contact@prisma.ai</a> </span>, but note that we may retain certain information as required by law or for legitimate business purposes. We may also retain cached or archived copies of information about you for a certain period of time.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Cookies",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Cookies</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Most web browsers are set to accept cookies by default. If you prefer, you can usually choose to set your browser to remove or reject browser cookies. Please note that if you choose to remove or reject cookies, this could affect the availability and functionality of our Services.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Most web browsers are set to accept cookies by default. If you prefer, you can usually choose to set your browser to remove or reject browser cookies. Please note that if you choose to remove or reject cookies, this could affect the availability and functionality of our Services.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Promotional Communications",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Promotional Communications</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "You may opt out of receiving promotional communications from Prisma AI by following the instructions in those communications or by sending an email to contact@prisma.ai . If you opt out, we may still send you non-promotional communications, such as those about your account or our ongoing business relations.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">You may opt out of receiving promotional communications from Prisma AI by following the instructions in those communications or by sending an email to <span class=\"wixui-rich-text__text\"><a data-auto-recognition=\"true\" href=\"mailto:contact@prisma.ai\" class=\"wixui-rich-text__text\">contact@prisma.ai</a> </span>. If you opt out, we may still send you non-promotional communications, such as those about your account or our ongoing business relations.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Third-Party Sites",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Third-Party Sites</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "The Services may permit you to link to other websites on the Internet, and other websites may contain links to our Services. These other websites are not under PRISMA AI control, and such links do not constitute an endorsement by PRISMA AI of those other websites or the services offered through them. The privacy and security practices of third-party websites are not covered by this Privacy Policy, and PRISMA AI is not responsible for the privacy or security practices or the content of such websites.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">The Services may permit you to link to other websites on the Internet, and other websites may contain links to our Services. These other websites are not under PRISMA AI control, and such links do not constitute an endorsement by PRISMA AI of those other websites or the services offered through them. The privacy and security practices of third-party websites are not covered by this Privacy Policy, and PRISMA AI is not responsible for the privacy or security practices or the content of such websites.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span>​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​​",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span>​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Changes to this Privacy Policy",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Changes to this Privacy Policy</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "We may change this Privacy Policy from time to time. If we make changes, we will notify you by revising the date at the top of the policy and, in some cases, we may provide you with additional notice (such as adding a statement to our homepage or sending you a notification). We encourage you to review the Privacy Policy whenever you access the Services or otherwise interact with us to stay informed about our information practices and the ways you can help protect your privacy.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">We may change this Privacy Policy from time to time. If we make changes, we will notify you by revising the date at the top of the policy and, in some cases, we may provide you with additional notice (such as adding a statement to our homepage or sending you a notification). We encourage you to review the Privacy Policy whenever you access the Services or otherwise interact with us to stay informed about our information practices and the ways you can help protect your privacy.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "GET IN TOUCH",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">GET IN TOUCH</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Company",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g7r7dl\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Company</span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Executive Team",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-mtgv7p36\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\">Executive Team</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Advisor",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g7nrga\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\">Advisor</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Alliance Partners",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-msn0uzs1\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Alliance Partners</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "History",
+      "rawHtml": "<span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g658ok\" class=\"wixui-rich-text__text\">History</a></span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Awards",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-msr5ldl7\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Awards</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Partner Login",
+      "rawHtml": "<a href=\"https://pdr.prisma.ai/\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Partner Login</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Jobs​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/jobs\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Jo</span></span></span></a></span><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/jobs\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">bs</span></span></span></a></span><span style=\"font-size:16px;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "NEWSROOM",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"color:rgb(0, 173, 239);\" class=\"wixui-rich-text__text\">NEWSROOM</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Press Release",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/press-releases\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Press Release</span></span></span></a></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Articles",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/articles\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Articles</span></span></span></a></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Blogs",
+      "rawHtml": "<a href=\"https://www.prisma.ai/blog\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Blogs</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "OTHER LINKS",
+      "rawHtml": "<span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">OTHER LINKS</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Disclaimer",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/disclaimer\" target=\"_self\" class=\"wixui-rich-text__text\">Disclaimer</a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Important Notice",
+      "rawHtml": "<a href=\"https://www.prisma.ai/important-notice\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Important Notice</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Privacy Policy",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/privacy-policy\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Privacy Policy</span></a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Terms & Conditions",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/terms-and-conditions\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Terms & Conditions</span></a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "CONNECT WITH PRISMA AI",
+      "rawHtml": "<span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">CONNECT WITH PRISMA AI</span></span></span></span>"
+    }
+  ],
+  "terms-and-conditions": [
+    {
+      "tag": "h1",
+      "text": "Terms and conditions",
+      "rawHtml": "<span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\"><span style=\"font-size:24px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Terms and conditions</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Welcome to our website, www.prisma.ai If you continue to browse and use this website, you are agreeing to comply with and be bound by the following terms and conditions of use, which together with our privacy policy govern Prisma’s relationship with you in relation to this website. If you disagree with any part of these terms and conditions, please do not use our website.",
+      "rawHtml": "<span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\">Welcome to our website, <a data-auto-recognition=\"true\" href=\"http://www.prisma.ai\" target=\"_blank\" class=\"wixui-rich-text__text\">www.prisma.ai</a> If you continue to browse and use this website, you are agreeing to comply with and be bound by the following terms and conditions of use, which together with our privacy policy govern Prisma’s relationship with you in relation to this website. If you disagree with any part of these terms and conditions, please do not use our website.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:bai jamjuree,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixGuard wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "The term \"Prisma AI\" or \"us\" or \"we\" refers to the owner of the website. The term \"you\" refers to the user or viewer of our website.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">The term \"Prisma AI\" or \"us\" or \"we\" refers to the owner of the website. The term \"you\" refers to the user or viewer of our website.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:bai jamjuree,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixGuard wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "The use of this website is subject to the following terms of use:",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-weight:bold;\" class=\"wixui-rich-text__text\">The use of this website is subject to the following terms of use:</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:bai jamjuree,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixGuard wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "The content of the pages of this website is for your general information and use only. It is subject to change without notice.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">The content of the pages of this website is for your general information and use only. It is subject to change without notice.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:bai jamjuree,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixGuard wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Neither we nor any third parties provide any warranty or guarantee as to the accuracy, timeliness, performance, completeness or suitability of the information and materials found or offered on this website for any particular purpose. You acknowledge that such information and materials may contain inaccuracies or errors and we expressly exclude liability for any such inaccuracies or errors to the fullest extent permitted by law.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Neither we nor any third parties provide any warranty or guarantee as to the accuracy, timeliness, performance, completeness or suitability of the information and materials found or offered on this website for any particular purpose. You acknowledge that such information and materials may contain inaccuracies or errors and we expressly exclude liability for any such inaccuracies or errors to the fullest extent permitted by law.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:bai jamjuree,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixGuard wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Your use of any information or materials on this website is entirely at your own risk, for which we shall not be liable. It shall be your own responsibility to ensure that any products, services or information available through this website meet your specific requirements.",
+      "rawHtml": "<span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\">Your use of any information or materials on this website is entirely at your own risk, for which we shall not be liable. It shall be your own responsibility to ensure that any products, services or information available through this website meet your specific requirements.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:bai jamjuree,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixGuard wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "This website contains material which is owned by or licensed to us. This material includes, but is not limited to, the design, layout, look, appearance and graphics. Reproduction is prohibited other than in accordance with the copyright notice, which forms part of these terms and conditions.",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">This website contains material which is owned by or licensed to us. This material includes, but is not limited to, the design, layout, look, appearance and graphics. Reproduction is prohibited other than in accordance with the copyright notice, which forms part of these terms and conditions.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:bai jamjuree,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixGuard wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "All trademarks reproduced in this website which are not the property of, or licensed to, the operator are acknowledged on the website. Unauthorized use of this website may give rise to a claim for damages and/or be a criminal offence.",
+      "rawHtml": "<span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:14px;\" class=\"wixui-rich-text__text\">All trademarks reproduced in this website which are not the property of, or licensed to, the operator are acknowledged on the website. Unauthorized use of this website may give rise to a claim for damages and/or be a criminal offence.</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:bai jamjuree,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixGuard wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "From time to time this website may also include links to other websites. These links are provided for your convenience to provide further information. They do not signify that we endorse the website(s). We have no responsibility for the content of the linked website(s).",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">From time to time this website may also include links to other websites. These links are provided for your convenience to provide further information. They do not signify that we endorse the website(s). We have no responsibility for the content of the linked website(s).</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:bai jamjuree,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"wixGuard wixui-rich-text__text\">​</span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Your use of this website and any dispute arising out of such use of the website is subject to the laws of Singapore .",
+      "rawHtml": "<span style=\"font-size:14px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Your use of this website and any dispute arising out of such use of the website is subject to the laws of Singapore .</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "GET IN TOUCH",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">GET IN TOUCH</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Company",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g7r7dl\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Company</span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Executive Team",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-mtgv7p36\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\">Executive Team</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Advisor",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g7nrga\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\">Advisor</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Alliance Partners",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-msn0uzs1\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Alliance Partners</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "History",
+      "rawHtml": "<span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-l6g658ok\" class=\"wixui-rich-text__text\">History</a></span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Awards",
+      "rawHtml": "<a href=\"https://www.prisma.ai/about\" target=\"_self\" data-anchor=\"dataItem-msr5ldl7\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Awards</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Partner Login",
+      "rawHtml": "<a href=\"https://pdr.prisma.ai/\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Partner Login</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Jobs​",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/jobs\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Jo</span></span></span></a></span><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/jobs\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">bs</span></span></span></a></span><span style=\"font-size:16px;\" class=\"wixui-rich-text__text\"><span class=\"wixui-rich-text__text\">​</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "NEWSROOM",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"color:rgb(0, 173, 239);\" class=\"wixui-rich-text__text\">NEWSROOM</span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Press Release",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/press-releases\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Press Release</span></span></span></a></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Articles",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/articles\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Articles</span></span></span></a></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Blogs",
+      "rawHtml": "<a href=\"https://www.prisma.ai/blog\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Blogs</span></span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "OTHER LINKS",
+      "rawHtml": "<span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">OTHER LINKS</span></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Disclaimer",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/disclaimer\" target=\"_self\" class=\"wixui-rich-text__text\">Disclaimer</a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Important Notice",
+      "rawHtml": "<a href=\"https://www.prisma.ai/important-notice\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\">Important Notice</span></span></span></a>"
+    },
+    {
+      "tag": "p",
+      "text": "Privacy Policy",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/privacy-policy\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Privacy Policy</span></a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "Terms & Conditions",
+      "rawHtml": "<span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span class=\"color_15 wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><a href=\"https://www.prisma.ai/terms-and-conditions\" target=\"_self\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">Terms & Conditions</span></a></span></span></span>"
+    },
+    {
+      "tag": "p",
+      "text": "CONNECT WITH PRISMA AI",
+      "rawHtml": "<span style=\"color:#00ADEF;\" class=\"wixui-rich-text__text\"><span style=\"font-size:15px;\" class=\"wixui-rich-text__text\"><span style=\"font-family:montserrat,sans-serif;\" class=\"wixui-rich-text__text\"><span style=\"letter-spacing:normal;\" class=\"wixui-rich-text__text\">CONNECT WITH PRISMA AI</span></span></span></span>"
+    }
+  ]
+}

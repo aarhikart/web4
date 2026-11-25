@@ -1,0 +1,178 @@
+[
+  {
+    "index": 1,
+    "url": "https://www.prisma.ai/post/when-systems-never-sleep-security-can-t-either",
+    "slug": "when-systems-never-sleep-security-can-t-either",
+    "title": "When Systems Never Sleep, Security Can’t Either",
+    "category": "VAPT &amp; RESILIENCE",
+    "readTime": "5 MIN READ",
+    "date": "Mar 24",
+    "desc": "Why VAPT Is the Backbone of Modern Cyber Resilience: Cloud infrastructure, AI models, APIs, data pipelines, and connected devices are constantly exposed — making ongoing Vulnerability Assessment and Penetration Testing non-negotiable.",
+    "img": "assets/img/newsroom-assets/blogs/when-systems-never-sleep-security-can-t-either.webp"
+  },
+  {
+    "index": 2,
+    "url": "https://www.prisma.ai/post/how-artificial-intelligence-is-enhancing-safety-and-experience-at-places-of-worship",
+    "slug": "how-artificial-intelligence-is-enhancing-safety-and-experience-at-places-of-worship",
+    "title": "How Artificial Intelligence is Enhancing Safety and Experience at Places of Worship",
+    "category": "PUBLIC SAFETY",
+    "readTime": "4 MIN READ",
+    "date": "Jan 19",
+    "desc": "Millions of devotees visit places of worship daily. Visual AI transforms high-density public spaces with intelligent crowd management, queue optimization, and real-time safety awareness.",
+    "img": "assets/img/newsroom-assets/blogs/how-artificial-intelligence-is-enhancing-safety-and-experience-at-places-of-worship.webp"
+  },
+  {
+    "index": 3,
+    "url": "https://www.prisma.ai/post/how-visual-ai-is-transforming-healthcare-raising-hospital-safety-standards-1",
+    "slug": "how-visual-ai-is-transforming-healthcare-raising-hospital-safety-standards-1",
+    "title": "How Visual AI is Transforming Healthcare &amp; Raising Hospital Safety Standards",
+    "category": "HEALTHCARE",
+    "readTime": "6 MIN READ",
+    "date": "Jan 7",
+    "desc": "Hospitals are dynamic, high-stakes environments where every second counts. Visual AI elevates patient monitoring, fall detection, restricted-zone security, and operational flow across OPDs and ICUs.",
+    "img": "assets/img/newsroom-assets/blogs/how-visual-ai-is-transforming-healthcare-raising-hospital-safety-standards-1.webp"
+  },
+  {
+    "index": 4,
+    "url": "https://www.prisma.ai/post/writesign-upsign-inthe-future-of-payments-how-ai-is-making-your-face-the-new-password",
+    "slug": "writesign-upsign-inthe-future-of-payments-how-ai-is-making-your-face-the-new-password",
+    "title": "The Future of Payments: How AI is Making Your Face the New Password",
+    "category": "FINANCIAL BIOMETRICS",
+    "readTime": "5 MIN READ",
+    "date": "Dec 3",
+    "desc": "Digital payments are evolving rapidly with frictionless face-based authentication, pairing high-trust biometric liveness with seamless transaction approvals.",
+    "img": "assets/img/newsroom-assets/blogs/writesign-upsign-inthe-future-of-payments-how-ai-is-making-your-face-the-new-password.webp"
+  },
+  {
+    "index": 5,
+    "url": "https://www.prisma.ai/post/how-ai-is-revolutionising-road-safety-in-india-1",
+    "slug": "how-ai-is-revolutionising-road-safety-in-india-1",
+    "title": "How AI is Revolutionising Road Safety in India",
+    "category": "ROAD TRANSPORT",
+    "readTime": "5 MIN READ",
+    "date": "Dec 3",
+    "desc": "Proactive computer vision systems detect helmet violations, speeding, wrong-way driving, and accidents in real time to make highways and urban roads safer.",
+    "img": "assets/img/newsroom-assets/blogs/how-ai-is-revolutionising-road-safety-in-india-1.webp"
+  },
+  {
+    "index": 6,
+    "url": "https://www.prisma.ai/post/exploring-computer-vision-and-artificial-intelligence-in-the-defense-sector",
+    "slug": "exploring-computer-vision-and-artificial-intelligence-in-the-defense-sector",
+    "title": "Exploring Computer Vision and Artificial Intelligence in the Defense Sector",
+    "category": "DEFENSE &amp; SURVEILLANCE",
+    "readTime": "6 MIN READ",
+    "date": "Jul 20",
+    "desc": "How computer vision and real-time predictive intelligence strengthen perimeter surveillance, situational awareness, and strategic defense operations.",
+    "img": "assets/img/newsroom-assets/blogs/exploring-computer-vision-and-artificial-intelligence-in-the-defense-sector.webp"
+  },
+  {
+    "index": 7,
+    "url": "https://www.prisma.ai/post/computer-vision-based-applications-for-agriculture",
+    "slug": "computer-vision-based-applications-for-agriculture",
+    "title": "Computer Vision-based Applications for Agriculture",
+    "category": "AGRITECH",
+    "readTime": "4 MIN READ",
+    "date": "Jul 6",
+    "desc": "Modernizing crop monitoring, quality grading, and harvest management through scalable computer vision analytics.",
+    "img": "assets/img/newsroom-assets/blogs/computer-vision-based-applications-for-agriculture.webp"
+  },
+  {
+    "index": 8,
+    "url": "https://www.prisma.ai/post/computer-vision-applications-for-oil-gas-industry",
+    "slug": "computer-vision-applications-for-oil-gas-industry",
+    "title": "Computer Vision Applications for Oil &amp; Gas Industry",
+    "category": "ENERGY &amp; UTILITIES",
+    "readTime": "5 MIN READ",
+    "date": "Jun 8",
+    "desc": "Enhancing industrial safety, PPE compliance, leak and fire detection, and infrastructure monitoring across high-risk energy facilities.",
+    "img": "assets/img/newsroom-assets/blogs/computer-vision-applications-for-oil-gas-industry.webp"
+  },
+  {
+    "index": 9,
+    "url": "https://www.prisma.ai/post/role-of-computer-vision-in-hospitality-industry-to-improve-guest-experience",
+    "slug": "role-of-computer-vision-in-hospitality-industry-to-improve-guest-experience",
+    "title": "Role Of Computer Vision In Hospitality Industry to Improve Guest Experiences",
+    "category": "HOSPITALITY",
+    "readTime": "4 MIN READ",
+    "date": "Dec 20",
+    "desc": "Contactless check-in, VIP recognition, and sentiment analytics enabling personalized, effortless hospitality services.",
+    "img": "assets/img/newsroom-assets/blogs/role-of-computer-vision-in-hospitality-industry-to-improve-guest-experience.webp"
+  },
+  {
+    "index": 10,
+    "url": "https://www.prisma.ai/post/prisma-ai-computer-vision-applications-for-the-pharmaceutical-industry",
+    "slug": "prisma-ai-computer-vision-applications-for-the-pharmaceutical-industry",
+    "title": "Prisma AI’s Computer Vision-based Applications for the Pharmaceutical Industry",
+    "category": "PHARMACEUTICAL",
+    "readTime": "5 MIN READ",
+    "date": "Dec 20",
+    "desc": "Automated quality control, cleanroom compliance, and packaging verification driven by visual AI.",
+    "img": "assets/img/newsroom-assets/blogs/prisma-ai-computer-vision-applications-for-the-pharmaceutical-industry.webp"
+  },
+  {
+    "index": 11,
+    "url": "https://www.prisma.ai/post/role-of-artificial-intelligence-in-mining",
+    "slug": "role-of-artificial-intelligence-in-mining",
+    "title": "Role Of Computer Vision in the Mining Industry",
+    "category": "MINING SAFETY",
+    "readTime": "4 MIN READ",
+    "date": "Oct 13",
+    "desc": "Upgrading mining safety, equipment tracking, and operational yield with real-time visual intelligence.",
+    "img": "assets/img/newsroom-assets/blogs/role-of-artificial-intelligence-in-mining.webp"
+  },
+  {
+    "index": 12,
+    "url": "https://www.prisma.ai/post/revolutionizing-ports-with-artificial-intelligence-solutions",
+    "slug": "revolutionizing-ports-with-artificial-intelligence-solutions",
+    "title": "Revolutionizing Ports with Computer Vision Technology",
+    "category": "MARITIME LOGISTICS",
+    "readTime": "5 MIN READ",
+    "date": "Oct 13",
+    "desc": "Container OCR, contraband detection, and perimeter intelligence streamlining global maritime logistics.",
+    "img": "assets/img/newsroom-assets/blogs/revolutionizing-ports-with-artificial-intelligence-solutions.webp"
+  },
+  {
+    "index": 13,
+    "url": "https://www.prisma.ai/post/gryphos-the-computer-vision-platform-for-all-your-ai-needs",
+    "slug": "gryphos-the-computer-vision-platform-for-all-your-ai-needs",
+    "title": "Gryphos: The Computer Vision Platform For All Your AI Needs",
+    "category": "CORE PLATFORM",
+    "readTime": "6 MIN READ",
+    "date": "Oct 13",
+    "desc": "Inside Prisma AI's proprietary core computer vision platform uniting deep neural networks, cognitive intelligence, and decision science.",
+    "img": "assets/img/newsroom-assets/blogs/gryphos-the-computer-vision-platform-for-all-your-ai-needs.webp"
+  },
+  {
+    "index": 14,
+    "url": "https://www.prisma.ai/post/copy-of-computer-vision-in-retail",
+    "slug": "copy-of-computer-vision-in-retail",
+    "title": "Computer Vision In Retail",
+    "category": "SMART RETAIL",
+    "readTime": "4 MIN READ",
+    "date": "Jul 29",
+    "desc": "Shelf inventory counting, footfall analytics, and queue management redefining modern retail operations.",
+    "img": "assets/img/newsroom-assets/blogs/copy-of-computer-vision-in-retail.webp"
+  },
+  {
+    "index": 15,
+    "url": "https://www.prisma.ai/post/copy-of-computer-vision-in-highway-administration",
+    "slug": "copy-of-computer-vision-in-highway-administration",
+    "title": "Computer Vision in Highway Administration",
+    "category": "HIGHWAY TECH",
+    "readTime": "5 MIN READ",
+    "date": "Jul 29",
+    "desc": "Automated license plate recognition, traffic violation ticketing, and incident alerts for intelligent highway corridors.",
+    "img": "assets/img/newsroom-assets/blogs/copy-of-computer-vision-in-highway-administration.webp"
+  },
+  {
+    "index": 16,
+    "url": "https://www.prisma.ai/post/computer-and-online-exams",
+    "slug": "computer-and-online-exams",
+    "title": "Computer Vision for Online Exams",
+    "category": "EDTECH INTEGRITY",
+    "readTime": "4 MIN READ",
+    "date": "Jul 29",
+    "desc": "Ensuring examination integrity at scale through real-time identity verification, eye-movement tracking, and behavioral alerts.",
+    "img": "assets/img/newsroom-assets/blogs/computer-and-online-exams.webp"
+  }
+]

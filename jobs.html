@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
   <link rel="stylesheet" href="assets/css/main.css" />
   <link rel="stylesheet" href="assets/css/animations.css" />
+  <!-- Dedicated Standalone Stylesheet for Custom Sections -->
+  <link rel="stylesheet" href="assets/css/jobs-custom-sections.css" />
 </head>
 <body data-page="jobs">
   <main class="jobs-page">
@@ -51,30 +53,186 @@
     </section>
 
     <!-- ====================================================================
-         02 · WHY PRISMA AI
+         02A · HI, WE'RE PRISMA AI (Video on Left + Mission Narrative on Right)
          ==================================================================== -->
-    <section class="jobs-why">
-      <div class="jobs-section-heading">
-        <div class="about-hero-kicker"><span>02</span><i></i> WHY PRISMA AI</div>
-        <h2>Where ambitious people build <em>meaningful</em> technology.</h2>
-      </div>
+    <section class="jcs-section" id="hi-were-prisma-ai">
+      <div class="jcs-container">
+        <div class="jcs-intro-grid">
+          
+          <!-- LEFT: VIDEO FRAME WITH OFFSET ACCENT BLOCKS & DOT MATRIX -->
+          <div class="jcs-visual-wrapper">
+            <!-- Solid Offset Accent Block (Matches Screenshot 1) -->
+            
+            <!-- High-Tech Dot Matrix Pattern (Top Right & Bottom Left) -->
+            <div class="jcs-dots-pattern jcs-dots-top-right" aria-hidden="true"></div>
+            <div class="jcs-dots-pattern jcs-dots-bottom-left" aria-hidden="true"></div>
 
-      <div class="jobs-values">
-        <article>
-          <span>FAMILY</span>
-          <h3>Belong to a team.</h3>
-          <p>Discover the amazing tales of our business and keep up with the noteworthy occasions that define our vibrant community.</p>
-        </article>
-        <article>
-          <span>INNOVATION</span>
-          <h3>Work beyond the expected.</h3>
-          <p>Explore your potential with exciting opportunities at our innovative company—join a group that values development, creativity, and cooperation.</p>
-        </article>
-        <article>
-          <span>VISION</span>
-          <h3>Shape what comes next.</h3>
-          <p>Look into various career options and have a lasting effect while building computer vision systems deployed across six continents.</p>
-        </article>
+            <!-- Video Player Card -->
+            <div class="jcs-video-card">
+              <!-- Live Status Pill Tag -->
+           
+
+              <!-- HTML5 Autoplay/Loop Video -->
+              <video 
+                id="jcsIntroVideo" 
+                class="jcs-video-element" 
+                autoplay 
+                muted 
+                loop 
+                playsinline 
+                preload="metadata"
+                poster="assets/img/company-assets/culture-main.jpg"
+                aria-label="Prisma AI Computer Vision Technology in action">
+                <source src="assets/media/prisma-impact-video.mp4" type="video/mp4" />
+                <source src="assets/media/prisma-hero-video.mp4" type="video/mp4" />
+              </video>
+
+              <!-- Play/Pause Control Overlay Button -->
+              <button type="button" class="jcs-video-ctrl-btn" id="jcsVideoCtrlBtn" aria-label="Pause video">
+                <i class="bi bi-pause-fill"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- RIGHT: MISSION & CAREER VISION NARRATIVE -->
+          <div class="jcs-intro-content">
+            <div class="jcs-kicker">
+              <span>02A</span>
+              <i></i>
+              DISCOVER PRISMA AI
+            </div>
+
+            <h2 class="jcs-intro-title">
+              Hi, We're <em>Prisma AI</em>
+            </h2>
+
+            <p class="jcs-intro-p1">
+              Prisma AI is a global pioneer in providing visual artificial intelligence-based solutions, specializing in predictive information technologies, more specifically visual-based artificial intelligence applications for body behavioral analysis and sentiment analysis, along with OCR, image, video, face, and object recognition.
+            </p>
+
+           
+
+            <p class="jcs-intro-p2">
+              Explore your potential with exciting opportunities at our innovative company. Join a group that values development, creativity, and cooperation. Look into various career options and have a lasting effect while shaping technology deployed worldwide.
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02B · WE ARE: FAMILY | INNOVATION | VISION & DR. SHREERAM IYER
+         ==================================================================== -->
+    <section class="jcs-section jcs-section-alt" id="leadership-vision">
+      <div class="jcs-container">
+        
+        <div class="jcs-values-card-wrap">
+          
+          <!-- TOP BANNER: WE ARE (Family | Innovation | Vision) -->
+          <div class="jcs-values-top-banner">
+            <div class="jcs-we-are-pill">WE ARE</div>
+            <div class="jcs-values-row">
+              
+              <div class="jcs-value-item">
+                <span class="jcs-value-word">Family</span>
+                
+              </div>
+
+              <div class="jcs-values-vdivider" aria-hidden="true"></div>
+
+              <div class="jcs-value-item">
+                <span class="jcs-value-word">Innovation</span>
+              </div>
+
+              <div class="jcs-values-vdivider" aria-hidden="true"></div>
+
+              <div class="jcs-value-item">
+                <span class="jcs-value-word">Vision</span>
+                  </div>
+
+            </div>
+          </div>
+
+          <!-- LOWER BODY: DR. SHREERAM IYER SPOTLIGHT -->
+          <div class="jcs-leader-body">
+            
+            <!-- LEFT: LEADER STATEMENT & QUOTE CALLOUT -->
+            <div class="jcs-leader-copy">
+             
+
+              <h3 class="jcs-leader-name">Dr. Shreeram Iyer</h3>
+
+              <p class="jcs-leader-statement">
+                Prisma AI envisages being one of the leaders in vision-based AI, wherein Prisma's Gryphos will change the perspective of visual recognition along with cognitive-based solutions globally.
+              </p>
+
+              <!-- Highlighted Quote Box (Matches Screenshot 2) -->
+              <div class="jcs-quote-card">
+                <span class="jcs-quote-mark" aria-hidden="true">“</span>
+                <blockquote class="jcs-quote-text">
+                  “We Aim to Elevate the Scope of AI with Intelligent Cameras”
+                </blockquote>
+              </div>
+
+            
+            </div>
+
+            <!-- RIGHT: PORTRAIT WITH OFFSET BLOCK & DOT PATTERN -->
+            <div class="jcs-leader-visual-wrap">
+              <!-- Solid Offset Backdrop Block (Matches Screenshot 2) -->
+              <div class="jcs-leader-offset-block" aria-hidden="true"></div>
+              <!-- Dot Matrix Grid Pattern -->
+              <div class="jcs-dots-pattern jcs-dots-leader" aria-hidden="true"></div>
+
+              <!-- Portrait Frame -->
+              <div class="jcs-leader-img-frame">
+                <img 
+                  src="assets/img/about-assets/iyer.jpg" 
+                  srcset="assets/img/about-assets/iyer.jpg 1x, assets/img/about-prisma/exec/dr-shreeram-iyer.png 2x"
+                  alt="Dr. Shreeram Iyer — Founder and Global CEO of Prisma AI" 
+                  class="jcs-leader-img" 
+                  loading="lazy" 
+                  onerror="this.src='assets/img/about-prisma/exec/dr-shreeram-iyer.png'" />
+
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         GREAT PLACE TO WORK CERTIFIED BANNER (IMAGE 2)
+         ==================================================================== -->
+    <section class="jcs-section jcs-gptw-section" id="great-place-to-work">
+      <div class="jcs-container">
+        <div class="jcs-gptw-card">
+          
+          <div class="jcs-gptw-content">
+            <h2 class="jcs-gptw-title">Great Place To Work</h2>
+            <div class="jcs-gptw-sub">
+              <strong>Certified</strong>
+              <span class="jcs-gptw-date"><i class="bi bi-calendar-check text-info"></i> APR 2026 - APR 2027 INDIA</span>
+            </div>
+
+          </div>
+
+          <div class="jcs-gptw-badge-wrap">
+            <img 
+              src="https://static.wixstatic.com/media/87fe73_3bddfe93f61f4c13b7246114ef191451~mv2.png/v1/fill/w_243,h_190,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/87fe73_3bddfe93f61f4c13b7246114ef191451~mv2.png" 
+              srcset="https://static.wixstatic.com/media/87fe73_3bddfe93f61f4c13b7246114ef191451~mv2.png/v1/fill/w_243,h_190,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/87fe73_3bddfe93f61f4c13b7246114ef191451~mv2.png 1x, https://static.wixstatic.com/media/87fe73_3bddfe93f61f4c13b7246114ef191451~mv2.png/v1/fill/w_486,h_380,al_c,lg_1,q_85,enc_avif,quality_auto/87fe73_3bddfe93f61f4c13b7246114ef191451~mv2.png 2x" 
+              onerror="this.src='assets/img/products-assets/great-place.png'"
+              alt="Great Place To Work Certified APR 2026-APR 2027 INDIA" 
+              class="jcs-gptw-badge-img" 
+              loading="lazy" />
+          </div>
+
+        </div>
       </div>
     </section>
 
@@ -190,6 +348,267 @@
     </section>
 
     <!-- ====================================================================
+         ACCREDITATIONS (IMAGE 1)
+         ==================================================================== -->
+    <section class="jcs-section jcs-accreditations-section" id="accreditations">
+      <div class="jcs-container">
+        
+        <div class="jcs-section-header-center">
+          <div class="jcs-kicker">
+            <span>04C</span>
+            <i></i>
+            GLOBAL HONORS &amp; MILESTONES
+          </div>
+          <h2>Accreditations</h2>
+          <p>Recognized globally for pioneering visual artificial intelligence and building world-class transformative technologies.</p>
+        </div>
+
+        <div class="jcs-accreditations-grid">
+          
+          <!-- Award 1: Hasso Plattner Award -->
+          <article class="jcs-accreditation-card">
+            <div class="jcs-wreath-wrap">
+              <svg viewBox="0 0 160 120" fill="currentColor" class="jcs-wreath-svg" aria-hidden="true">
+                <path d="M70 110 C50 108 30 95 20 75 C10 55 12 35 22 18 C23 16 26 18 25 21 C18 36 18 53 26 68 C34 83 48 94 65 98 Z" opacity="0.9"/>
+                <path d="M22 28 C18 20 22 14 26 12 C30 16 28 24 22 28 Z"/>
+                <path d="M16 42 C10 36 12 28 17 25 C22 29 21 38 16 42 Z"/>
+                <path d="M14 58 C8 54 8 46 13 42 C18 45 19 54 14 58 Z"/>
+                <path d="M16 75 C11 72 9 64 14 60 C19 63 21 71 16 75 Z"/>
+                <path d="M24 90 C18 88 16 80 20 76 C25 78 28 86 24 90 Z"/>
+                <path d="M36 102 C30 101 27 94 32 89 C37 91 40 98 36 102 Z"/>
+                <path d="M52 110 C46 110 42 104 46 99 C51 100 55 106 52 110 Z"/>
+                <path d="M90 110 C110 108 130 95 140 75 C150 55 148 35 138 18 C137 16 134 18 135 21 C142 36 142 53 134 68 C126 83 112 94 95 98 Z" opacity="0.9"/>
+                <path d="M138 28 C142 20 138 14 134 12 C130 16 132 24 138 28 Z"/>
+                <path d="M144 42 C150 36 148 28 143 25 C138 29 139 38 144 42 Z"/>
+                <path d="M146 58 C152 54 152 46 147 42 C142 45 141 54 146 58 Z"/>
+                <path d="M144 75 C149 72 151 64 146 60 C141 63 139 71 144 75 Z"/>
+                <path d="M136 90 C142 88 144 80 140 76 C135 78 132 86 136 90 Z"/>
+                <path d="M124 102 C130 101 133 94 128 89 C123 91 120 98 124 102 Z"/>
+                <path d="M108 110 C114 110 118 104 114 99 C109 100 105 106 108 110 Z"/>
+                <path d="M74 108 Q80 113 86 108 Q80 116 74 108 Z" opacity="0.8"/>
+              </svg>
+              <span class="jcs-wreath-text">Hasso Plattner Award</span>
+            </div>
+            <p class="jcs-accreditation-desc">“Hasso Plattner” award winner in Europe.</p>
+          </article>
+
+          <!-- Award 2: Nominated as Top 10 -->
+          <article class="jcs-accreditation-card">
+            <div class="jcs-wreath-wrap">
+              <svg viewBox="0 0 160 120" fill="currentColor" class="jcs-wreath-svg" aria-hidden="true">
+                <path d="M70 110 C50 108 30 95 20 75 C10 55 12 35 22 18 C23 16 26 18 25 21 C18 36 18 53 26 68 C34 83 48 94 65 98 Z" opacity="0.9"/>
+                <path d="M22 28 C18 20 22 14 26 12 C30 16 28 24 22 28 Z"/>
+                <path d="M16 42 C10 36 12 28 17 25 C22 29 21 38 16 42 Z"/>
+                <path d="M14 58 C8 54 8 46 13 42 C18 45 19 54 14 58 Z"/>
+                <path d="M16 75 C11 72 9 64 14 60 C19 63 21 71 16 75 Z"/>
+                <path d="M24 90 C18 88 16 80 20 76 C25 78 28 86 24 90 Z"/>
+                <path d="M36 102 C30 101 27 94 32 89 C37 91 40 98 36 102 Z"/>
+                <path d="M52 110 C46 110 42 104 46 99 C51 100 55 106 52 110 Z"/>
+                <path d="M90 110 C110 108 130 95 140 75 C150 55 148 35 138 18 C137 16 134 18 135 21 C142 36 142 53 134 68 C126 83 112 94 95 98 Z" opacity="0.9"/>
+                <path d="M138 28 C142 20 138 14 134 12 C130 16 132 24 138 28 Z"/>
+                <path d="M144 42 C150 36 148 28 143 25 C138 29 139 38 144 42 Z"/>
+                <path d="M146 58 C152 54 152 46 147 42 C142 45 141 54 146 58 Z"/>
+                <path d="M144 75 C149 72 151 64 146 60 C141 63 139 71 144 75 Z"/>
+                <path d="M136 90 C142 88 144 80 140 76 C135 78 132 86 136 90 Z"/>
+                <path d="M124 102 C130 101 133 94 128 89 C123 91 120 98 124 102 Z"/>
+                <path d="M108 110 C114 110 118 104 114 99 C109 100 105 106 108 110 Z"/>
+                <path d="M74 108 Q80 113 86 108 Q80 116 74 108 Z" opacity="0.8"/>
+              </svg>
+              <span class="jcs-wreath-text">Nominated as Top 10</span>
+            </div>
+            <p class="jcs-accreditation-desc">Nominated as one of the top 10 best companies in the world for future technology and startups.</p>
+          </article>
+
+          <!-- Award 3: CNBC Awaaz -->
+          <article class="jcs-accreditation-card">
+            <div class="jcs-wreath-wrap">
+              <svg viewBox="0 0 160 120" fill="currentColor" class="jcs-wreath-svg" aria-hidden="true">
+                <path d="M70 110 C50 108 30 95 20 75 C10 55 12 35 22 18 C23 16 26 18 25 21 C18 36 18 53 26 68 C34 83 48 94 65 98 Z" opacity="0.9"/>
+                <path d="M22 28 C18 20 22 14 26 12 C30 16 28 24 22 28 Z"/>
+                <path d="M16 42 C10 36 12 28 17 25 C22 29 21 38 16 42 Z"/>
+                <path d="M14 58 C8 54 8 46 13 42 C18 45 19 54 14 58 Z"/>
+                <path d="M16 75 C11 72 9 64 14 60 C19 63 21 71 16 75 Z"/>
+                <path d="M24 90 C18 88 16 80 20 76 C25 78 28 86 24 90 Z"/>
+                <path d="M36 102 C30 101 27 94 32 89 C37 91 40 98 36 102 Z"/>
+                <path d="M52 110 C46 110 42 104 46 99 C51 100 55 106 52 110 Z"/>
+                <path d="M90 110 C110 108 130 95 140 75 C150 55 148 35 138 18 C137 16 134 18 135 21 C142 36 142 53 134 68 C126 83 112 94 95 98 Z" opacity="0.9"/>
+                <path d="M138 28 C142 20 138 14 134 12 C130 16 132 24 138 28 Z"/>
+                <path d="M144 42 C150 36 148 28 143 25 C138 29 139 38 144 42 Z"/>
+                <path d="M146 58 C152 54 152 46 147 42 C142 45 141 54 146 58 Z"/>
+                <path d="M144 75 C149 72 151 64 146 60 C141 63 139 71 144 75 Z"/>
+                <path d="M136 90 C142 88 144 80 140 76 C135 78 132 86 136 90 Z"/>
+                <path d="M124 102 C130 101 133 94 128 89 C123 91 120 98 124 102 Z"/>
+                <path d="M108 110 C114 110 118 104 114 99 C109 100 105 106 108 110 Z"/>
+                <path d="M74 108 Q80 113 86 108 Q80 116 74 108 Z" opacity="0.8"/>
+              </svg>
+              <span class="jcs-wreath-text">CNBC Awaaz</span>
+            </div>
+            <p class="jcs-accreditation-desc">Featured in CNBC Young Turks, CNBC Awaaz.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TECHNOLOGY WE USE (IMAGE 3)
+         ==================================================================== -->
+    <section class="jcs-section jcs-tech-section" id="technology-we-use">
+      <div class="jcs-container">
+        
+        <div class="jcs-tech-card-container">
+          <div class="jcs-section-header-center" style="margin-bottom: 20px;">
+            <div class="jcs-kicker">
+              <span>04D</span>
+              <i></i>
+              STACK &amp; INFRASTRUCTURE
+            </div>
+            <h2>Technology we use</h2>
+            <p>Our engineering ecosystem combines robust cloud platforms, high-concurrency languages, and computer vision libraries.</p>
+          </div>
+
+          <div class="jcs-tech-grid">
+            
+            <!-- Tech 1: AWS -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <span class="jcs-tech-badge-txt" style="color: #ff9900; font-size: 17px; font-weight: 800;">aws</span>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">Amazon Web Services</h4>
+                <span class="jcs-tech-category">Services</span>
+              </div>
+            </div>
+
+            <!-- Tech 2: Dotnet -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <span class="jcs-tech-badge-txt" style="color: #512bd4; font-size: 15px; font-weight: 800;">.NET</span>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">Dotnet</h4>
+                <span class="jcs-tech-category">Framework</span>
+              </div>
+            </div>
+
+            <!-- Tech 3: Python -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <i class="bi bi-filetype-py" style="font-size: 26px; color: #3776ab;"></i>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">Python</h4>
+                <span class="jcs-tech-category">Language</span>
+              </div>
+            </div>
+
+            <!-- Tech 4: JQuery -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <span class="jcs-tech-badge-txt" style="color: #0769ad; font-size: 13px; font-weight: 700;">jQuery</span>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">JQuery</h4>
+                <span class="jcs-tech-category">Library</span>
+              </div>
+            </div>
+
+            <!-- Tech 5: C# -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <span class="jcs-tech-badge-txt" style="color: #9b4993; font-size: 17px; font-weight: 800;">C#</span>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">c#</h4>
+                <span class="jcs-tech-category">Language</span>
+              </div>
+            </div>
+
+            <!-- Tech 6: Unity -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <i class="bi bi-unity" style="font-size: 24px; color: var(--jcs-text-primary);"></i>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">Unity</h4>
+                <span class="jcs-tech-category">Technology</span>
+              </div>
+            </div>
+
+            <!-- Tech 7: Javascript -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <span class="jcs-tech-badge-txt" style="background: #f7df1e; color: #000; padding: 1px 5px; border-radius: 4px; font-size: 13px; font-weight: 800;">JS</span>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">Javascript</h4>
+                <span class="jcs-tech-category">Language</span>
+              </div>
+            </div>
+
+            <!-- Tech 8: SQL -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <i class="bi bi-database-fill-gear" style="font-size: 24px; color: #f29111;"></i>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">SQL</h4>
+                <span class="jcs-tech-category">Language</span>
+              </div>
+            </div>
+
+            <!-- Tech 9: C++ -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <span class="jcs-tech-badge-txt" style="color: #00599c; font-size: 16px; font-weight: 800;">C++</span>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">C++</h4>
+                <span class="jcs-tech-category">Language</span>
+              </div>
+            </div>
+
+            <!-- Tech 10: Swift -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <i class="bi bi-apple" style="font-size: 24px; color: #fa7343;"></i>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">Swift</h4>
+                <span class="jcs-tech-category">Language</span>
+              </div>
+            </div>
+
+            <!-- Tech 11: Kotlin -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <span class="jcs-tech-badge-txt" style="background: linear-gradient(135deg, #7f52ff, #c711e1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 16px; font-weight: 800;">Kt</span>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">Kotlin</h4>
+                <span class="jcs-tech-category">Language</span>
+              </div>
+            </div>
+
+            <!-- Tech 12: OpenCV -->
+            <div class="jcs-tech-item">
+              <div class="jcs-tech-icon-box">
+                <i class="bi bi-bounding-box-circles" style="font-size: 24px; color: #00b0ff;"></i>
+              </div>
+              <div class="jcs-tech-info">
+                <h4 class="jcs-tech-name">OpenCV</h4>
+                <span class="jcs-tech-category">Library</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
          05 · OPEN POSITIONS (Complete Active Roles from Prisma.ai)
          ==================================================================== -->
     <section class="jobs-openings" id="open-positions">
@@ -203,51 +622,51 @@
       <div class="jobs-list">
         <article>
           <span class="jobs-list-index">01</span>
-          <div><span>OPEN ROLE</span><h3>Technology Architect</h3></div>
+          <div><span>OPEN ROLE</span><h3><a href="job-detail.html?role=technology-architect" style="color: inherit; text-decoration: none;">Technology Architect</a></h3></div>
           <p>Mumbai, Maharashtra, India</p>
-          <a href="mailto:hr@prisma.ai?subject=Application%20-%20Technology%20Architect">Apply Now <span>→</span></a>
+          <a href="job-detail.html?role=technology-architect">View Job <span>→</span></a>
         </article>
 
         <article>
           <span class="jobs-list-index">02</span>
-          <div><span>OPEN ROLE</span><h3>Sr. DevOps Engineer</h3></div>
+          <div><span>OPEN ROLE</span><h3><a href="job-detail.html?role=sr-devops-engineer" style="color: inherit; text-decoration: none;">Sr. DevOps Engineer</a></h3></div>
           <p>Andheri East, Mumbai, Maharashtra, India</p>
-          <a href="mailto:hr@prisma.ai?subject=Application%20-%20Sr.%20DevOps%20Engineer">Apply Now <span>→</span></a>
+          <a href="job-detail.html?role=sr-devops-engineer">View Job <span>→</span></a>
         </article>
 
         <article>
           <span class="jobs-list-index">03</span>
-          <div><span>OPEN ROLE</span><h3>Dot Net Developer</h3></div>
+          <div><span>OPEN ROLE</span><h3><a href="job-detail.html?role=dot-net-developer" style="color: inherit; text-decoration: none;">Dot Net Developer</a></h3></div>
           <p>Mumbai, Maharashtra, India</p>
-          <a href="mailto:hr@prisma.ai?subject=Application%20-%20Dot%20Net%20Developer">Apply Now <span>→</span></a>
+          <a href="job-detail.html?role=dot-net-developer">View Job <span>→</span></a>
         </article>
 
         <article>
           <span class="jobs-list-index">04</span>
-          <div><span>OPEN ROLE</span><h3>Machine Learning Developer</h3></div>
+          <div><span>OPEN ROLE</span><h3><a href="job-detail.html?role=machine-learning-developer" style="color: inherit; text-decoration: none;">Machine Learning Developer</a></h3></div>
           <p>Mumbai, Maharashtra, India</p>
-          <a href="mailto:hr@prisma.ai?subject=Application%20-%20Machine%20Learning%20Developer">Apply Now <span>→</span></a>
+          <a href="job-detail.html?role=machine-learning-developer">View Job <span>→</span></a>
         </article>
 
         <article>
           <span class="jobs-list-index">05</span>
-          <div><span>OPEN ROLE</span><h3>Senior IT Support</h3></div>
+          <div><span>OPEN ROLE</span><h3><a href="job-detail.html?role=senior-it-support" style="color: inherit; text-decoration: none;">Senior IT Support</a></h3></div>
           <p>Mumbai, Maharashtra, India</p>
-          <a href="mailto:hr@prisma.ai?subject=Application%20-%20Senior%20IT%20Support">Apply Now <span>→</span></a>
+          <a href="job-detail.html?role=senior-it-support">View Job <span>→</span></a>
         </article>
 
         <article>
           <span class="jobs-list-index">06</span>
-          <div><span>OPEN ROLE</span><h3>Executive Assistant (EA)</h3></div>
+          <div><span>OPEN ROLE</span><h3><a href="job-detail.html?role=executive-assistant" style="color: inherit; text-decoration: none;">Executive Assistant (EA)</a></h3></div>
           <p>Mumbai, Maharashtra, India</p>
-          <a href="mailto:hr@prisma.ai?subject=Application%20-%20Executive%20Assistant%20(EA)">Apply Now <span>→</span></a>
+          <a href="job-detail.html?role=executive-assistant">View Job <span>→</span></a>
         </article>
 
         <article>
           <span class="jobs-list-index">07</span>
-          <div><span>OPEN ROLE</span><h3>Video Editor</h3></div>
+          <div><span>OPEN ROLE</span><h3><a href="job-detail.html?role=video-editor" style="color: inherit; text-decoration: none;">Video Editor</a></h3></div>
           <p>Mumbai, Maharashtra, India</p>
-          <a href="mailto:hr@prisma.ai?subject=Application%20-%20Video%20Editor">Apply Now <span>→</span></a>
+          <a href="job-detail.html?role=video-editor">View Job <span>→</span></a>
         </article>
       </div>
     </section>
@@ -275,5 +694,7 @@
   <script src="assets/js/components.js"></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/animations.js"></script>
+  <!-- Dedicated Custom Sections Controller -->
+  <script src="assets/js/jobs-custom-sections.js"></script>
 </body>
 </html>
