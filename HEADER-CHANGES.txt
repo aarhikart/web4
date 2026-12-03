@@ -1,0 +1,137 @@
+================================================================================
+PRISMA AI - COLLAPSIBLE HEADER & CASE STUDIES CHANGE LOG (NOTEPAD SUMMARY)
+================================================================================
+
+Overview:
+- Preserved existing Prisma AI dark/light glass theme, fonts, colors, footer,
+  Request a Demo modal, and all existing page layouts/functionality.
+- Did NOT modify assets/css/main.css or assets/css/animations.css.
+- Implemented click-only animated collapsible dropdowns for:
+  1) Case Studies
+  2) Products
+  3) More
+- Hovering over dropdown icons or nav items does NOT open any dropdown.
+- Created a dedicated Case Studies page (case-studies.html) with all 19 Case
+  Studies sections (#case-study-1 through #case-study-19) and automatic smooth
+  scroll from header dropdown links.
+
+--------------------------------------------------------------------------------
+1. NEW FILES CREATED
+--------------------------------------------------------------------------------
+
+[1] assets/css/header.css  (Total lines: 540)
+    - Lines 1-38    : Header shell vertical flex layout & .header-top-bar (76px
+                      desktop height), single-row spacing for 8 nav items.
+    - Lines 40-96   : Strict click-only override (disables :hover & :focus-within
+                      dropdown opening from main.css) + chevron icon rotation.
+    - Lines 98-367  : Desktop integrated collapsible mega-drawer animation
+                      (.header-collapse-drawer using grid-template-rows 0fr->1fr),
+                      2-column link grids, and right-side spotlight card in
+                      existing dark & light theme colors.
+    - Lines 369-540 : Responsive tablet/mobile rules (<=1180px and <=760px) with
+                      animated inline mobile accordions (.mobile-collapse-panel):
+                      - Lines 386-391: flex-shrink: 0 on nav items & CTA button
+                        so expanded lists never collide with Request a Demo button.
+                      - Lines 421-440: Dedicated scroller (overflow-y: auto,
+                        max-height, touch scroll & thin scrollbar) on opened
+                        mobile accordion panels.
+                      - Lines 508-540: Capped scroller heights for Case Studies
+                        (280px) and More (210px on tablet, 185px on phone <=760px)
+                        so the "More" list scrolls cleanly above the button.
+
+[2] case-studies.html  (Total lines: 595)
+    - Lines 1-19    : Head section including main.css, animations.css,
+                      header.css, and case-studies.css.
+    - Lines 23-66   : Case Studies Hero & sector filter buttons.
+    - Lines 76-550  : All 19 Case Study sections clearly commented:
+                        Line 76  : CASE STUDY 01 (id="case-study-1")
+                        Line 101 : CASE STUDY 02 (id="case-study-2")
+                        Line 126 : CASE STUDY 03 (id="case-study-3")
+                        Line 151 : CASE STUDY 04 (id="case-study-4")
+                        Line 176 : CASE STUDY 05 (id="case-study-5")
+                        Line 201 : CASE STUDY 06 (id="case-study-6")
+                        Line 226 : CASE STUDY 07 (id="case-study-7")
+                        Line 251 : CASE STUDY 08 (id="case-study-8")
+                        Line 276 : CASE STUDY 09 (id="case-study-9")
+                        Line 301 : CASE STUDY 10 (id="case-study-10")
+                        Line 326 : CASE STUDY 11 (id="case-study-11")
+                        Line 351 : CASE STUDY 12 (id="case-study-12")
+                        Line 376 : CASE STUDY 13 (id="case-study-13")
+                        Line 401 : CASE STUDY 14 (id="case-study-14")
+                        Line 426 : CASE STUDY 15 (id="case-study-15")
+                        Line 451 : CASE STUDY 16 (id="case-study-16")
+                        Line 476 : CASE STUDY 17 (id="case-study-17")
+                        Line 501 : CASE STUDY 18 (id="case-study-18")
+                        Line 526 : CASE STUDY 19 (id="case-study-19")
+    - Lines 555-595 : Bottom Enterprise CTA, global footer mount, and scripts
+                      (including assets/js/case-studies.js).
+
+[3] assets/css/case-studies.css  (Total lines: 406)
+    - Dedicated dark & light theme styling for case-studies.html, including
+      scroll-margin-top: 112px (line 191) and .is-target-highlight (line 214).
+
+[4] assets/js/case-studies.js  (Total lines: 67)
+    - Lines 14-30   : Sector filter button handler.
+    - Lines 32-60   : Smooth scroll & highlight handler for #case-study-* URL
+                      hashes on initial load and hashchange events.
+
+[5] HEADER-CHANGES.md
+    - Full Markdown integration guide.
+
+[6] HEADER-CHANGES.txt
+    - This Notepad change-log file.
+
+--------------------------------------------------------------------------------
+2. EXISTING FILES MODIFIED
+--------------------------------------------------------------------------------
+
+[1] assets/js/components.js  (Total lines: 782)
+    - Lines 40-115  : Added CASE_STUDIES_ITEMS (lines 43-63),
+                      PRODUCT_MENU_ITEMS (lines 65-71), MORE_MENU_ITEMS
+                      (lines 73-80), renderDesktopCollapseLinks() (lines 82-97),
+                      and renderMobileCollapseLinks() (lines 99-115).
+    - Lines 117-300 : Updated buildHeaderHTML(activePage):
+                      - Lines 134-199: Added .header-top-bar wrapper, added
+                        Case Studies dropdown + chevron icon, and added
+                        .mobile-collapse-panel accordions for Case Studies,
+                        Products, and More.
+                      - Lines 201-297: Added #headerCollapseDrawer with the 3
+                        desktop collapsible panels (case-studies, products, more).
+    - Lines 355-494 : Updated initHeaderBehavior():
+                      - Lines 381-399: Added closeDesktopCollapse() and
+                        openDesktopCollapse(targetKey).
+                      - Lines 402-414: Updated closeAll() to close both mobile
+                        and desktop panels.
+                      - Lines 432-461: Added click-only chevron toggle handler
+                        (toggles on click, closes previous panel when opening
+                        another, never opens on hover).
+                      - Lines 463-486: Closes dropdowns on link click, outside
+                        click, and Escape key.
+    - Lines 496-782 : Preserved Request a Demo popup modal & DOMContentLoaded
+                      mount logic completely unchanged.
+
+[2] All 38 Existing HTML Files (Only 2 lines added right after animations.css)
+    Added:
+      <!-- New Collapsible Header CSS -->
+      <link rel="stylesheet" href="assets/css/header.css" />
+
+    Exact line numbers of <link rel="stylesheet" href="assets/css/header.css" />:
+    - Line 14 in:
+      about.html, articles.html, blogs.html, contact.html, core-algorithm.html,
+      gryfas.html, gryscan.html, grysec.html, index.html, industries.html,
+      jobs.html, legal.html, press-releases.html, products.html, veri5.html,
+      and all 16 blog-*.html files.
+    - Line 17 in:
+      consent-notice.html, disclaimer.html, important-notice.html,
+      privacy-policy.html, terms-and-conditions.html.
+    - Line 18 in:
+      job-detail.html, job-detail-sr-devops-engineer.html.
+
+--------------------------------------------------------------------------------
+3. UNMODIFIED EXISTING CSS FILES
+--------------------------------------------------------------------------------
+- assets/css/main.css          -> Untouched
+- assets/css/animations.css    -> Untouched
+- All other custom CSS files   -> Untouched
+
+================================================================================

@@ -1,0 +1,540 @@
+/* ==========================================================================
+   Prisma AI — Collapsible Header Stylesheet (Standalone & Isolated)
+   Preserves existing Prisma AI dark/light glass theme, colors, and typography.
+   Implements click-only collapsible mega-drawer layout & smooth animations.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Header Shell & Integrated Top Bar Row
+   -------------------------------------------------------------------------- */
+.global-header {
+  flex-direction: column;
+  align-items: stretch;
+  height: auto;
+  min-height: 76px;
+  padding: 0;
+  overflow: visible;
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    top 0.35s ease;
+}
+
+.global-header .header-top-bar {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 76px;
+  padding: 0 18px 0 24px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Keep all 8 navigation items cleanly spaced across laptop & desktop widths */
+.global-header .nav-links {
+  gap: clamp(12px, 1.25vw, 24px);
+}
+
+.global-header .nav-dropdown {
+  gap: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   2. Strict Click-Only Rule: Disable Hover / Focus-Within Dropdown Opening
+   -------------------------------------------------------------------------- */
+.global-header .nav-dropdown:hover .products-menu,
+.global-header .nav-dropdown:focus-within .products-menu {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transform: translateY(8px) !important;
+}
+
+/* Chevron Icon Button Styling (Only clicking this icon toggles dropdowns) */
+.global-header .nav-dropdown > button.dropdown-toggle-btn {
+  width: 24px;
+  height: 28px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  color: #8a9bb0;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.global-header .nav-dropdown > button.dropdown-toggle-btn:hover {
+  color: var(--cyan-soft, #67e8f9);
+  background: rgba(103, 232, 249, 0.1);
+}
+
+.global-header .nav-dropdown.dropdown-open > a {
+  color: var(--cyan-soft, #67e8f9);
+}
+
+.global-header .nav-dropdown.dropdown-open > button.dropdown-toggle-btn {
+  color: var(--cyan-soft, #67e8f9);
+  background: rgba(103, 232, 249, 0.14);
+}
+
+.global-header .nav-dropdown > button.dropdown-toggle-btn svg {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.global-header .nav-dropdown.dropdown-open > button.dropdown-toggle-btn svg {
+  transform: rotate(180deg);
+}
+
+:root[data-theme='light'] .global-header .nav-dropdown > button.dropdown-toggle-btn {
+  color: #64748b;
+}
+
+:root[data-theme='light'] .global-header .nav-dropdown > button.dropdown-toggle-btn:hover,
+:root[data-theme='light'] .global-header .nav-dropdown.dropdown-open > button.dropdown-toggle-btn {
+  color: #0891b2;
+  background: rgba(8, 145, 178, 0.1);
+}
+
+:root[data-theme='light'] .global-header .nav-dropdown.dropdown-open > a {
+  color: #0891b2;
+}
+
+/* --------------------------------------------------------------------------
+   3. Desktop Integrated Collapsible Mega-Drawer (Reference Layout & Animation)
+   -------------------------------------------------------------------------- */
+.global-header .header-collapse-drawer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  position: relative;
+  z-index: 1;
+  transition:
+    grid-template-rows 0.36s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.24s ease,
+    visibility 0.36s ease;
+}
+
+.global-header.is-collapse-open .header-collapse-drawer {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.global-header .header-collapse-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.global-header .header-collapse-content {
+  border-top: 1px solid rgba(103, 232, 249, 0.16);
+  padding: 24px 26px 26px;
+  max-height: calc(100vh - 130px);
+  overflow-y: auto;
+}
+
+:root[data-theme='light'] .global-header .header-collapse-content {
+  border-top-color: rgba(8, 145, 178, 0.18);
+}
+
+/* Custom sleek scrollbar inside expanded drawer when needed */
+.global-header .header-collapse-content::-webkit-scrollbar {
+  width: 5px;
+}
+
+.global-header .header-collapse-content::-webkit-scrollbar-thumb {
+  background: rgba(103, 232, 249, 0.25);
+  border-radius: 999px;
+}
+
+:root[data-theme='light'] .global-header .header-collapse-content::-webkit-scrollbar-thumb {
+  background: rgba(8, 145, 178, 0.28);
+}
+
+/* Panel visibility & reveal animation */
+.global-header .header-collapse-panel {
+  display: none;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.global-header .header-collapse-panel.is-active {
+  display: grid;
+  animation: headerPanelReveal 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes headerPanelReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Columns container inside expanded panel */
+.global-header .collapse-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-content: start;
+}
+
+.global-header .collapse-col-heading {
+  font-family: var(--mono, monospace);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cyan, #06b6d4);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+:root[data-theme='light'] .global-header .collapse-col-heading {
+  color: #0891b2;
+  border-bottom-color: rgba(15, 23, 42, 0.1);
+}
+
+.global-header .collapse-links-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.global-header .collapse-item-link {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  color: #b8c4d2;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.global-header .collapse-item-link:hover {
+  background: rgba(29, 78, 216, 0.2);
+  color: #f4f8fb;
+  transform: translateX(3px);
+}
+
+.global-header .collapse-item-idx {
+  font-family: var(--mono, monospace);
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--cyan, #06b6d4);
+  padding-top: 3px;
+  flex-shrink: 0;
+}
+
+.global-header .collapse-item-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.global-header .collapse-item-copy strong {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: inherit;
+}
+
+.global-header .collapse-item-copy small {
+  font-family: var(--body, 'Inter', sans-serif);
+  font-size: 11px;
+  color: #7c8ea4;
+  line-height: 1.35;
+}
+
+:root[data-theme='light'] .global-header .collapse-item-link {
+  color: #334155;
+}
+
+:root[data-theme='light'] .global-header .collapse-item-link:hover {
+  background: rgba(6, 182, 212, 0.1);
+  color: #0891b2;
+}
+
+:root[data-theme='light'] .global-header .collapse-item-copy small {
+  color: #64748b;
+}
+
+/* Right Featured Spotlight Card (Matches Reference Image Card Placement in Prisma AI Theme) */
+.global-header .collapse-spotlight {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(8, 17, 31, 0.92), rgba(15, 29, 47, 0.72));
+  border: 1px solid rgba(103, 232, 249, 0.24);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.08), 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.global-header .collapse-spotlight-kicker {
+  font-family: var(--mono, monospace);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cyan-soft, #67e8f9);
+}
+
+.global-header .collapse-spotlight h4 {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: #f4f8fb;
+  margin: 8px 0 6px;
+}
+
+.global-header .collapse-spotlight p {
+  font-family: var(--body, 'Inter', sans-serif);
+  font-size: 12px;
+  line-height: 1.55;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.global-header .collapse-spotlight-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(29, 78, 216, 0.28);
+  border: 1px solid rgba(103, 232, 249, 0.36);
+  color: #f4f8fb;
+  font-family: var(--body, 'Inter', sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.22s ease, border-color 0.22s ease, transform 0.22s ease;
+}
+
+.global-header .collapse-spotlight-btn:hover {
+  background: rgba(6, 182, 212, 0.25);
+  border-color: rgba(103, 232, 249, 0.7);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+:root[data-theme='light'] .global-header .collapse-spotlight {
+  background: linear-gradient(145deg, #f1f5f9, #e2e8f0);
+  border-color: rgba(8, 145, 178, 0.26);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+}
+
+:root[data-theme='light'] .global-header .collapse-spotlight-kicker {
+  color: #0891b2;
+}
+
+:root[data-theme='light'] .global-header .collapse-spotlight h4 {
+  color: #0b1525;
+}
+
+:root[data-theme='light'] .global-header .collapse-spotlight p {
+  color: #475569;
+}
+
+:root[data-theme='light'] .global-header .collapse-spotlight-btn {
+  background: rgba(6, 182, 212, 0.14);
+  border-color: rgba(8, 145, 178, 0.38);
+  color: #0b1525;
+}
+
+:root[data-theme='light'] .global-header .collapse-spotlight-btn:hover {
+  background: rgba(6, 182, 212, 0.25);
+  color: #0284c7;
+}
+
+/* Mobile-only accordion sub-panel inside .nav-dropdown (hidden on desktop) */
+.global-header .mobile-collapse-panel {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   4. Responsive Tablet & Mobile Behavior (<= 1180px & <= 760px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1180px) {
+  .global-header .header-top-bar {
+    padding: 0 14px 0 18px;
+  }
+
+  /* Hide desktop mega-drawer on mobile/tablet; mobile uses inline accordions */
+  .global-header .header-collapse-drawer {
+    display: none !important;
+  }
+
+  .global-header .nav-links {
+    gap: 0;
+  }
+
+  /* Prevent flex items or mobile CTA button from overlapping when accordions expand */
+  .global-header .nav-links > a,
+  .global-header .nav-dropdown,
+  .global-header .mobile-demo-link {
+    flex-shrink: 0;
+  }
+
+  /* Animated collapsible accordion inside mobile drawer */
+  .global-header .nav-dropdown .mobile-collapse-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    flex: 1 0 100%;
+    width: 100%;
+    transition:
+      grid-template-rows 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 0.22s ease,
+      margin 0.28s ease;
+    margin: 0;
+  }
+
+  .global-header .nav-dropdown.dropdown-open .mobile-collapse-panel {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    margin: 4px 0 12px;
+  }
+
+  .global-header .mobile-collapse-inner {
+    overflow: hidden;
+    min-height: 0;
+    border-radius: 11px;
+    background: rgba(8, 17, 31, 0.65);
+    border: 0 solid rgba(103, 232, 249, 0.16);
+  }
+
+  .global-header .nav-dropdown.dropdown-open .mobile-collapse-inner {
+    border-width: 1px;
+    max-height: 240px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+
+  .global-header .mobile-collapse-inner::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  .global-header .mobile-collapse-inner::-webkit-scrollbar-thumb {
+    background: rgba(103, 232, 249, 0.35);
+    border-radius: 999px;
+  }
+
+  :root[data-theme='light'] .global-header .mobile-collapse-inner::-webkit-scrollbar-thumb {
+    background: rgba(8, 145, 178, 0.35);
+  }
+
+  :root[data-theme='light'] .global-header .mobile-collapse-inner {
+    background: #f8fafc;
+    border-color: rgba(8, 145, 178, 0.2);
+  }
+
+  .global-header .mobile-collapse-inner a {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 14px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    color: #cbd5e1;
+    font-size: 12.5px;
+    text-decoration: none;
+    transition: background 0.18s ease, color 0.18s ease;
+  }
+
+  .global-header .mobile-collapse-inner a:last-child {
+    border-bottom: 0;
+  }
+
+  .global-header .mobile-collapse-inner a:hover {
+    background: rgba(6, 182, 212, 0.12);
+    color: #67e8f9;
+  }
+
+  .global-header .mobile-collapse-inner .menu-idx {
+    font-family: var(--mono, monospace);
+    font-size: 9px;
+    color: var(--cyan, #06b6d4);
+    padding-top: 3px;
+    flex-shrink: 0;
+  }
+
+  .global-header .mobile-collapse-inner .menu-item-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .global-header .mobile-collapse-inner .menu-item-text strong {
+    font-family: var(--display, 'Space Grotesk', sans-serif);
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+
+  .global-header .mobile-collapse-inner .menu-item-text small {
+    font-size: 10.5px;
+    color: #7c8ea4;
+  }
+
+  :root[data-theme='light'] .global-header .mobile-collapse-inner a {
+    color: #334155;
+    border-bottom-color: rgba(15, 23, 42, 0.08);
+  }
+
+  :root[data-theme='light'] .global-header .mobile-collapse-inner a:hover {
+    background: rgba(6, 182, 212, 0.08);
+    color: #0891b2;
+  }
+
+  :root[data-theme='light'] .global-header .mobile-collapse-inner .menu-item-text small {
+    color: #64748b;
+  }
+
+  /* Cap mobile accordion list heights so items scroll cleanly without colliding with the CTA button */
+  .global-header .nav-dropdown[data-dropdown="case-studies"].dropdown-open .mobile-collapse-inner {
+    max-height: 280px;
+    overflow-y: auto;
+  }
+
+  .global-header .nav-dropdown[data-dropdown="more"].dropdown-open .mobile-collapse-inner {
+    max-height: 210px;
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 760px) {
+  .global-header {
+    min-height: 68px;
+  }
+
+  .global-header .header-top-bar {
+    height: 68px;
+    padding: 0 12px 0 16px;
+  }
+
+  /* Phone screen scroller height for dropdown lists above Request a Demo button */
+  .global-header .nav-dropdown.dropdown-open .mobile-collapse-inner {
+    max-height: 195px;
+    overflow-y: auto;
+  }
+
+  .global-header .nav-dropdown[data-dropdown="more"].dropdown-open .mobile-collapse-inner {
+    max-height: 185px;
+    overflow-y: auto;
+  }
+}
