@@ -1,256 +1,261 @@
 /* ==========================================================================
    Prisma AI — Job Detail & Application Modal Controller
    Standalone Vanilla JS (ES6+) — Dedicated to Job Detail & Careers Workflow
+   Real Role Data synced with https://www.prisma.ai/career
    Supports Dynamic Role Switching, Modal Interaction, File Validation & Share
    ========================================================================== */
 
 (function () {
   'use strict';
 
-  // --- COMPREHENSIVE JOB OPENINGS DATABASE ---
+  // --- REAL PRISMA AI JOB OPENINGS DATABASE (https://www.prisma.ai/career) ---
   const PRISMA_JOBS = {
     'sr-devops-engineer': {
       id: 'sr-devops-engineer',
-      code: 'PRISMA-ENG-DEVOPS-02',
+      code: 'PRISMA-CAREER-01',
       title: 'Sr. DevOps Engineer',
-      department: 'Core Platform & AI Infrastructure',
-      badge: 'Engineering & Infrastructure',
+      department: 'Engineering & MLOps Infrastructure',
+      badge: 'Engineering & DevOps',
       location: 'Andheri East, Mumbai, Maharashtra, India',
+      shortLocation: 'Andheri East, Mumbai',
       type: 'Full-Time, Permanent',
-      experience: '6 - 9 Years',
-      posted: 'Active Opening (Nov 2026)',
-      salary: 'Competitive & Performance Bonuses',
-      heroSubtitle: 'Architect, automate and scale resilient cloud and on-premises infrastructure powering enterprise-grade visual AI and high-throughput computer vision deployments across 6 continents.',
+      workMode: 'On-site (Work from Office)',
+      experience: '4 - 9 Years',
+      expOption: '4-9',
+      sourceUrl: 'https://www.prisma.ai/career/sr-devops-engineer',
+      heroSubtitle: 'Steer scalability and stability in the machine learning development life cycle, orchestrate Kubernetes clusters, and automate CI/CD pipelines for Prisma AI.',
       overview: [
-        'Prisma AI is seeking an exceptional <strong>Senior DevOps Engineer</strong> to own and scale the foundational infrastructure powering our world-class visual AI and cognitive neural platforms.',
-        'In this pivotal role, you will collaborate with our Deep Learning, Computer Vision, and Enterprise Software Engineering teams to design, deploy, and optimize scalable, highly available systems for mission-critical applications including airport biometrics, smart highway surveillance, banking authentication, and secure access vaults.',
-        'You will lead container orchestration across Kubernetes clusters, establish automated zero-downtime CI/CD workflows, manage high-throughput MLOps pipelines (GPU model serving and inference acceleration), and enforce strict DevSecOps standards.'
+        'Prisma AI is seeking a <strong>Sr. DevOps Engineer</strong> at our Andheri East, Mumbai office to provide deep expertise in steering scalability and stability improvements early in the machine learning development life cycle.',
+        'You will architect solutions for ML-specific needs including deployment, systems architecture, and automation to ensure reliability and simplify workflows for Deep Learning Engineers.',
+        'In addition, you will build, test, and maintain container orchestration infrastructure using Docker and Kubernetes, manage CI/CD pipelines across multiple applications, and host RESTful/Flask APIs in Linux, Ubuntu, and Windows environments.'
       ],
       responsibilities: [
-        '<strong>CI/CD & Pipeline Automation:</strong> Design, build, and optimize end-to-end CI/CD pipelines (GitLab CI, GitHub Actions, Jenkins) for multiple microservices, ensuring automated testing, linting, packaging, and zero-downtime production releases.',
-        '<strong>Container Orchestration:</strong> Orchestrate, deploy, and scale production container workloads using Docker and Kubernetes (EKS / on-premises clusters), managing Helm charts, ingress controllers, and autoscaling policies.',
-        '<strong>MLOps & Model Serving Infrastructure:</strong> Partner with deep learning engineers to architect high-throughput model serving infrastructure (NVIDIA Triton, TensorRT, TorchServe) with dynamic GPU resource allocation and experiment tracking.',
-        '<strong>Web & API Server Administration:</strong> Deploy, tune, and manage reverse proxies and WSGI/ASGI gateways (Nginx, Apache, Gunicorn, Uvicorn) for low-latency RESTful APIs and gRPC microservices.',
-        '<strong>Linux Systems & Performance Profiling:</strong> Deep troubleshooting of server, networking, and storage bottlenecks across production Linux environments (Ubuntu, CentOS, Debian).',
-        '<strong>Infrastructure as Code (IaC):</strong> Maintain automated cloud and edge provisioning using Terraform and Ansible across AWS and hybrid on-premises server environments.',
-        '<strong>Observability & Site Reliability (SRE):</strong> Implement unified telemetry, monitoring, and proactive alerting using Prometheus, Grafana, and the ELK/EFK stack to guarantee 99.99% system availability.',
-        '<strong>Database & Cache Reliability:</strong> Maintain database replication, backups, security patching, and query optimization across PostgreSQL, MySQL, and Redis caches.',
-        '<strong>Security & DevSecOps:</strong> Implement secrets management (HashiCorp Vault), SSL/TLS lifecycle automation, vulnerability scanning, and IAM least-privilege policies.',
-        '<strong>Technical Leadership:</strong> Evangelize DevOps best practices across engineering squads and mentor junior team members.'
+        '<strong>Machine Learning &amp; MLOps Scalability:</strong> Provide deep expertise to steer scalability and stability improvements early in the machine learning development life cycle and architect solutions for ML deployment, systems architecture, and automation.',
+        '<strong>Infrastructure &amp; Container Orchestration:</strong> Build, test, and maintain infrastructure and tools using Docker and Kubernetes to orchestrate systems and support speedy software development and releases.',
+        '<strong>CI/CD Pipelines:</strong> Set up and manage continuous integration and continuous deployment (CI/CD) pipelines for multiple applications.',
+        '<strong>Data &amp; Model Management:</strong> Manage complex datasets, track model experimentation, enable model automation, and build scalable machine learning pipelines.',
+        '<strong>API &amp; Service Hosting:</strong> Host RESTful and Python Flask APIs using Nginx, Apache with Gunicorn services, or IIS servers in Linux, Ubuntu, and Windows environments.',
+        '<strong>Collaboration &amp; Mentorship:</strong> Evangelize DevOps best practices across data science and engineering teams, troubleshoot server and systems-level issues alongside deep learning engineers, and mentor ML engineers on basic DevOps functions.'
       ],
       qualifications: [
-        'Bachelor\'s or Master\'s degree in Computer Science, Information Technology, Engineering, or equivalent practical experience.',
-        '6 to 9 years of hands-on experience in DevOps, Cloud Engineering, Site Reliability Engineering (SRE), or Systems Administration.',
-        'Deep command of Linux operating systems, shell/Bash scripting, and system internals.',
-        'Advanced hands-on expertise with Docker containerization and Kubernetes cluster administration.',
-        'Strong proficiency with Amazon Web Services (AWS) ecosystem: EC2, EKS, VPC, S3, IAM, CloudFront, Route 53, and CloudWatch.',
-        'Solid background managing web servers and WSGI services (Nginx, Gunicorn, Apache) for Python/Flask/FastAPI applications.',
-        'Proven expertise administering relational databases (MySQL, PostgreSQL) and basic query optimization.',
-        'Proficiency in Git version control and modern branching strategies (Gitflow, trunk-based development).'
+        '4 to 9 years of relevant experience in DevOps, cloud/server infrastructure, or ML deployment workflows.',
+        'Strong hands-on experience with Docker and Kubernetes (K8s).',
+        'Proficiency in hosting Python Flask / RESTful APIs with Nginx, Apache with Gunicorn, or IIS.',
+        'Database programming skills using SQL flavors such as MySQL or PostgreSQL.',
+        'Sound knowledge of Git for source code management.',
+        'Strong familiarity with Linux, Ubuntu, and Windows operating system environments.'
       ],
       niceToHave: [
-        'Hands-on exposure to MLOps frameworks (Kubeflow, MLflow, or Triton Inference Server) and GPU cluster scheduling.',
-        'Industry certifications such as CKA (Certified Kubernetes Administrator) or AWS Certified DevOps Engineer - Professional.',
-        'Experience with Infrastructure as Code using Terraform or Ansible.'
+        'Basic knowledge of MLOps, machine learning workflows, and data science libraries such as Pandas, scikit-learn, PyTorch, OpenCV, and ONNX Runtime.'
       ],
-      skills: ['Docker', 'Kubernetes', 'AWS', 'Linux / Bash', 'CI/CD Pipelines', 'Python', 'Nginx', 'Gunicorn', 'PostgreSQL', 'Prometheus & Grafana', 'Terraform', 'MLOps Basics']
-    },
-
-    'technology-architect': {
-      id: 'technology-architect',
-      code: 'PRISMA-ENG-ARCH-01',
-      title: 'Technology Architect',
-      department: 'Engineering & Software Architecture',
-      badge: 'Core Architecture',
-      location: 'Mumbai, Maharashtra, India',
-      type: 'Full-Time, Permanent',
-      experience: '8 - 12 Years',
-      posted: 'Active Opening',
-      salary: 'Top Tier & Leadership Incentives',
-      heroSubtitle: 'Lead the overarching technical vision, system design, and high-concurrency architecture for Prisma AI\'s proprietary visual intelligence algorithms and global enterprise platforms.',
-      overview: [
-        'Prisma AI is looking for a visionary <strong>Technology Architect</strong> to lead the architectural blueprints for next-generation visual artificial intelligence platforms.',
-        'You will bridge core AI research algorithms with robust, fault-tolerant enterprise software, ensuring seamless scalability for real-time video processing across thousands of concurrent enterprise streams.',
-        'You will guide technical leads, define cross-platform API standards, and ensure high availability, data security, and unmatched processing speeds.'
-      ],
-      responsibilities: [
-        '<strong>System Architecture:</strong> Define multi-tier, distributed software architecture capable of processing real-time video feeds with sub-second latency.',
-        '<strong>Technology Roadmap:</strong> Select modern frameworks, databases, and message brokers (Kafka, RabbitMQ, Redis) for high-scale enterprise deployments.',
-        '<strong>API & Protocol Standards:</strong> Architect secure RESTful, gRPC, and WebSocket interfaces connecting edge AI cameras to central computing clusters.',
-        '<strong>Architecture Governance:</strong> Perform architectural reviews, guide database design, and enforce enterprise security standards.'
-      ],
-      qualifications: [
-        '8+ years of experience in distributed systems design, cloud-native architecture, and high-load backend engineering.',
-        'Deep expertise in Python, C++, Go, or .NET Core in distributed environments.',
-        'Expertise with message brokers (Apache Kafka, RabbitMQ) and distributed caching (Redis).',
-        'Proven history of designing high-availability systems deployed across cloud and on-premises environments.'
-      ],
-      niceToHave: [
-        'Experience with real-time video streaming protocols (RTSP, WebRTC, HLS).',
-        'Enterprise architecture certifications (TOGAF, AWS Solutions Architect Professional).'
-      ],
-      skills: ['Distributed Systems', 'Cloud Architecture', 'Python / C++', 'Microservices', 'Kafka', 'Kubernetes', 'High Concurrency', 'Redis', 'Security Architecture']
-    },
-
-    'machine-learning-developer': {
-      id: 'machine-learning-developer',
-      code: 'PRISMA-AI-ML-04',
-      title: 'Machine Learning Developer',
-      department: 'AI Research & Computer Vision',
-      badge: 'AI & Data Science',
-      location: 'Mumbai, Maharashtra, India',
-      type: 'Full-Time, Permanent',
-      experience: '2 - 5 Years',
-      posted: 'Active Opening',
-      salary: 'Competitive & Research Grants',
-      heroSubtitle: 'Design, train, and optimize state-of-the-art computer vision models for face biometric verification, object classification, behavior analysis, and spatial tracking.',
-      overview: [
-        'Join Prisma AI\'s world-renowned AI lab to advance proprietary computer vision models that power smart airports, safe highways, and biometric banking.',
-        'You will train neural networks, perform hyperparameter optimization, quantize models for edge devices, and deploy models into production inference pipelines.'
-      ],
-      responsibilities: [
-        '<strong>Model Training & Experimentation:</strong> Train, evaluate, and fine-tune convolutional neural networks (CNNs) and transformer models for visual recognition.',
-        '<strong>Computer Vision Algorithms:</strong> Implement advanced OpenCV routines, image pre-processing, data augmentation, and segmentation pipelines.',
-        '<strong>Edge Optimization:</strong> Quantize and optimize models using TensorRT, ONNX, and OpenVINO for real-time edge inference on GPUs and NPUs.'
-      ],
-      qualifications: [
-        '2 to 5 years of practical experience with computer vision and deep learning.',
-        'Proficiency in Python and deep learning frameworks (PyTorch, TensorFlow, OpenCV).',
-        'Solid foundation in linear algebra, statistics, and neural network architectures (YOLO, ResNet, ViT).'
-      ],
-      niceToHave: [
-        'Publications or patents in computer vision conferences (CVPR, ICCV, ECCV).',
-        'Experience optimizing deep learning models for NVIDIA Jetson and edge hardware.'
-      ],
-      skills: ['Computer Vision', 'PyTorch', 'TensorFlow', 'OpenCV', 'Deep Learning', 'TensorRT', 'Python', 'Object Detection', 'Face Recognition']
+      skills: ['Docker', 'Kubernetes', 'CI/CD', 'Python', 'Flask APIs', 'Nginx', 'Gunicorn', 'Apache', 'Linux / Ubuntu', 'MySQL', 'PostgreSQL', 'Git', 'MLOps']
     },
 
     'dot-net-developer': {
       id: 'dot-net-developer',
-      code: 'PRISMA-ENG-DOTNET-03',
+      code: 'PRISMA-CAREER-02',
       title: 'Dot Net Developer',
-      department: 'Enterprise Application Engineering',
+      department: 'Enterprise Software Engineering',
       badge: 'Software Engineering',
       location: 'Mumbai, Maharashtra, India',
+      shortLocation: 'Mumbai, India',
       type: 'Full-Time, Permanent',
-      experience: '2 - 5 Years',
-      posted: 'Active Opening',
-      salary: 'Competitive Salary + Yearly Bonus',
-      heroSubtitle: 'Develop robust, high-performance enterprise applications, RESTful microservices, and management dashboards integrating with visual AI inference engines.',
+      workMode: 'On-site (Work from Office)',
+      experience: '2 - 4 Years',
+      expOption: '2-5',
+      sourceUrl: 'https://www.prisma.ai/career/dot-net-developer',
+      heroSubtitle: 'Write clean, scalable .NET code and build Windows, Web, and API applications using .NET Core, ASP.NET MVC, C#, and SQL Server in Mumbai.',
       overview: [
-        'We are looking for a skilled <strong>Dot Net Developer</strong> to build and maintain high-performance enterprise backend applications and portal dashboards.',
-        'You will build secure REST APIs, integrate AI microservices with client ERP and biometric systems, and ensure seamless performance across enterprise deployments.'
+        'Prisma AI is looking for a <strong>Dot Net Developer</strong> in Mumbai to design, build, and maintain enterprise Windows and Web applications.',
+        'You will write clean, scalable code using .NET languages, create software prototypes, develop client displays and user interfaces, and collaborate closely with software engineering teams on technical specifications and architecture.'
       ],
       responsibilities: [
-        '<strong>Application Development:</strong> Build scalable backend applications and microservices using C# and .NET Core / ASP.NET Web API.',
-        '<strong>Database Design:</strong> Write efficient SQL queries, stored procedures, and optimize database schemas using Entity Framework and SQL Server/PostgreSQL.',
-        '<strong>System Integration:</strong> Connect external client databases, access hardware, and webhooks with Prisma AI\'s core biometric verification engines.'
+        'Write clean, scalable code using .NET programming languages.',
+        'Develop technical interfaces, specifications, and application architecture.',
+        'Use and adapt existing web applications to support evolving product requirements.',
+        'Create and test software prototypes.',
+        'Develop client displays and user interfaces.',
+        'Assist software personnel in handling project-related work and other technical requirements.',
+        'Coordinate and collaborate with other software professionals and developers.'
       ],
       qualifications: [
-        '2 to 5 years of professional software engineering experience using C# and .NET Core.',
-        'Hands-on experience with ASP.NET Core Web API, MVC, and Entity Framework.',
-        'Strong knowledge of SQL Server, PostgreSQL, and RESTful API architecture.'
+        'Bachelor\'s degree in Computer Science, Information Technology, or a related field (or equivalent work experience).',
+        '2 to 4 years of hands-on software development experience in .NET.',
+        'Strong expertise in Windows &amp; Web Applications, ASP.NET MVC, .NET Core, and C#.',
+        'Proficiency in HTML5, CSS3, JavaScript, jQuery, Bootstrap, Web API, Web Services, WPF, and WCF.',
+        'Strong database skills in SQL Server (2014 and above), MySQL, and PostgreSQL.'
       ],
       niceToHave: [
-        'Experience with Docker containerization and AWS cloud deployments.',
-        'Knowledge of frontend frameworks (Angular, React, or modern JavaScript).'
+        'Experience with Docker containerization and cloud development.'
       ],
-      skills: ['C#', '.NET Core', 'ASP.NET Web API', 'Entity Framework', 'SQL Server', 'REST APIs', 'PostgreSQL', 'Microservices', 'Git']
+      skills: ['C#', '.NET Core', 'ASP.NET MVC', 'Web API', 'WCF / WPF', 'HTML5 / CSS3', 'JavaScript', 'jQuery', 'Bootstrap', 'SQL Server', 'MySQL', 'PostgreSQL', 'Docker']
     },
 
-    'senior-it-support': {
-      id: 'senior-it-support',
-      code: 'PRISMA-OPS-IT-05',
-      title: 'Senior IT Support',
-      department: 'IT Operations & Infrastructure Support',
-      badge: 'Operations & IT',
+    'machine-learning-developer': {
+      id: 'machine-learning-developer',
+      code: 'PRISMA-CAREER-03',
+      title: 'Machine Learning Developer',
+      department: 'AI Research & Computer Vision',
+      badge: 'AI & Computer Vision',
       location: 'Mumbai, Maharashtra, India',
+      shortLocation: 'Mumbai, India',
       type: 'Full-Time, Permanent',
-      experience: '4 - 7 Years',
-      posted: 'Active Opening',
-      salary: 'Competitive & Shift Allowances',
-      heroSubtitle: 'Manage enterprise hardware, network infrastructure, Active Directory, server rooms, and technical support across Prisma AI\'s global offices and client sites.',
+      workMode: 'On-site (Work from Office)',
+      experience: '2 - 4 Years',
+      expOption: '2-5',
+      sourceUrl: 'https://www.prisma.ai/career/machine-learning-developer',
+      heroSubtitle: 'Transform data science prototypes into scalable production machine learning and computer vision systems powering Prisma AI’s Gryphos platform.',
       overview: [
-        'Prisma AI is hiring a <strong>Senior IT Support Specialist</strong> to maintain internal infrastructure, secure endpoints, manage firewalls, and support 100+ high-performing team members.'
+        'Join Prisma AI in Mumbai as a <strong>Machine Learning Developer</strong> to design and deploy machine learning and deep learning models for real-world computer vision and visual intelligence applications.',
+        'You will study and transform data science prototypes into scalable production architecture, research and implement ML/DL algorithms, and collaborate with engineering and DevOps teams for production integration.'
       ],
       responsibilities: [
-        'Manage and troubleshoot office networking (switches, routers, enterprise Wi-Fi, VPNs, Fortinet/Cisco firewalls).',
-        'Administer Active Directory, Microsoft 365, Google Workspace, and endpoint management software.',
-        'Provide Level 2/3 desktop and server support for Windows, Linux, and macOS workstations.'
+        '<strong>Study &amp; Transform Prototypes:</strong> Take data science prototypes and transform them into scalable architecture.',
+        '<strong>System Design:</strong> Design end-to-end machine learning systems and applications according to business and technical requirements.',
+        '<strong>Algorithm Implementation:</strong> Research and implement appropriate machine learning and deep learning algorithms, tools, and frameworks.',
+        '<strong>Data Management:</strong> Select appropriate datasets and data representation methods for model training.',
+        '<strong>Experimentation &amp; Testing:</strong> Run machine learning tests, execute experiments, and perform statistical analysis to fine-tune model performance based on test results.',
+        '<strong>Model Maintenance &amp; Integration:</strong> Train, retrain, and optimize systems when necessary, extend existing ML libraries and frameworks, and collaborate with engineering and DevOps teams to deploy solutions into production.'
       ],
       qualifications: [
-        '4 to 7 years in corporate IT support or systems administration.',
-        'Strong knowledge of LAN/WAN, DNS, DHCP, VPNs, and firewall administration.',
-        'Certifications such as CCNA, MCSA, or CompTIA Security+ are strongly preferred.'
+        '2 to 4 years of industry experience in Machine Learning, Deep Learning, and Computer Vision.',
+        'Strong proficiency in Python along with a solid foundation in Data Structures &amp; Algorithms.',
+        'Hands-on experience with deep learning frameworks including PyTorch and TensorFlow.',
+        'Experience with Computer Vision and OpenCV (strongly preferred).'
       ],
       niceToHave: [
-        'Experience managing Linux server configurations and hardware virtualization.'
+        'Familiarity with containerization using Docker and cloud platforms such as AWS or Microsoft Azure.'
       ],
-      skills: ['Network Administration', 'Active Directory', 'Firewalls / VPN', 'Windows / Linux', 'L2/L3 Support', 'Office 365', 'Endpoint Security']
+      skills: ['Python', 'Machine Learning', 'Deep Learning', 'Computer Vision', 'OpenCV', 'PyTorch', 'TensorFlow', 'Docker', 'AWS / Azure']
     },
 
-    'executive-assistant': {
-      id: 'executive-assistant',
-      code: 'PRISMA-EXEC-EA-06',
+    'executive-assistant-(ea)': {
+      id: 'executive-assistant-(ea)',
+      code: 'PRISMA-CAREER-04',
       title: 'Executive Assistant (EA)',
-      department: 'Executive Leadership Operations',
-      badge: 'Executive & Admin',
+      department: 'Executive Office & Administration',
+      badge: 'Executive Support',
       location: 'Mumbai, Maharashtra, India',
+      shortLocation: 'Mumbai, India',
       type: 'Full-Time, Permanent',
-      experience: '3 - 6 Years',
-      posted: 'Active Opening',
-      salary: 'Competitive Compensation',
-      heroSubtitle: 'Provide comprehensive executive, strategic, and administrative leadership support directly to the Founder & Executive Board at Prisma AI.',
+      workMode: 'On-site (Work from Office)',
+      experience: '2 - 6 Years',
+      expOption: '2-5',
+      sourceUrl: 'https://www.prisma.ai/career/executive-assistant-(ea)',
+      heroSubtitle: 'Support the CMD/CEO with calendar management, executive communications, travel logistics, corporate reporting, and office operations in Mumbai.',
       overview: [
-        'Provide seamless operational and administrative partnership to executive leaders. You will coordinate high-level stakeholder meetings, international travel logistics, and strategic follow-ups.'
+        'Prisma AI is seeking an organized, proactive <strong>Executive Assistant (EA)</strong> to support the CMD/CEO in Mumbai.',
+        'You will act as a key coordination point between executive leadership, internal teams, clients, and external stakeholders while managing engagement schedules, travel logistics, executive documentation, and office operations.'
       ],
       responsibilities: [
-        'Manage executive calendars, prioritize critical appointments, and organize international logistics.',
-        'Prepare board decks, executive briefs, meeting minutes, and follow-ups with department heads.',
-        'Maintain strict confidentiality regarding proprietary strategic initiatives.'
+        '<strong>Calendar &amp; Schedule Management:</strong> Manage the CMD/CEO\'s engagement calendar, schedule meetings, set up appointments, and ensure timely reminders for priority tasks.',
+        '<strong>Communication &amp; Coordination:</strong> Act as the primary point of contact between executives, internal employees, clients, and external stakeholders/partners, managing information flow accurately and professionally.',
+        '<strong>Travel &amp; Logistics:</strong> Coordinate and make comprehensive travel and accommodation arrangements in conjunction with internal travel desks or providers.',
+        '<strong>Reporting &amp; Documentation:</strong> Track daily/periodic expenses, take meeting minutes, and prepare structured weekly, monthly, or quarterly reports.',
+        '<strong>Correspondence &amp; Formatting:</strong> Format information for internal and external communication, including drafting memos, emails, presentations, and reports.',
+        '<strong>Office &amp; Administrative Operations:</strong> Screen and direct phone calls, organize and maintain office filing systems, oversee clerical staff performance, and monitor office supply inventory.'
       ],
       qualifications: [
-        '3 to 6 years of experience as an Executive Assistant supporting C-suite leadership.',
-        'Impeccable verbal and written English communication skills.',
-        'Advanced proficiency with Microsoft Office Suite, Google Workspace, and project tools.'
+        'Graduate degree (MBA or relevant advanced coursework preferred).',
+        '2 to 6 years of professional experience working as an Executive Assistant or in a secretarial/administrative support role.',
+        'Exceptional time management and multi-tasking capabilities, with analytical thinking and meticulous attention to detail.',
+        'Strong verbal and written communication skills along with stakeholder management skills.',
+        'Proficiency in office automation tools, calendar software, and corporate reporting.'
       ],
       niceToHave: [
-        'Previous experience within a high-growth tech or artificial intelligence enterprise.'
+        'Prior experience supporting executive leadership in a fast-paced technology organization.'
       ],
-      skills: ['Executive Coordination', 'Calendar Management', 'Board Relations', 'Travel Planning', 'Confidentiality', 'Written Communication']
+      skills: ['Calendar Management', 'Stakeholder Coordination', 'Executive Correspondence', 'Travel & Logistics', 'Expense & MIS Reporting', 'Meeting Minutes', 'Office Operations']
     },
 
     'video-editor': {
       id: 'video-editor',
-      code: 'PRISMA-MKT-VE-07',
-      title: 'Video Editor & Motion Designer',
-      department: 'Brand, Marketing & Media',
-      badge: 'Creative & Media',
+      code: 'PRISMA-CAREER-05',
+      title: 'Video Editor',
+      department: 'Brand, Media & Creative',
+      badge: 'Creative & Video Production',
       location: 'Mumbai, Maharashtra, India',
+      shortLocation: 'Mumbai, India',
       type: 'Full-Time, Permanent',
-      experience: '2 - 5 Years',
-      posted: 'Active Opening',
-      salary: 'Competitive & Creative Tools Allowance',
-      heroSubtitle: 'Create compelling product visual stories, motion graphics, keynote presentations, and marketing films showcasing Prisma AI\'s futuristic visual intelligence.',
+      workMode: 'On-site (Work from Office)',
+      experience: '2 - 4 Years',
+      expOption: '2-5',
+      sourceUrl: 'https://www.prisma.ai/career/video-editor',
+      heroSubtitle: 'Edit HD videos using Adobe Premiere Pro and AI-based video editing tools, crafting visual stories optimized for web and social media platforms.',
       overview: [
-        'Bring visual artificial intelligence to life! You will craft high-impact motion graphics, product demo reels, customer case study videos, and social content explaining complex AI innovations.'
+        'Prisma AI is looking for a <strong>Video Editor</strong> in Mumbai to edit high-definition videos using Adobe Premiere Pro alongside AI-based video editing applications.',
+        'You will handle post-production enhancements, leverage AI-driven editing tools, optimize video assets for web and social media, and maintain organized project libraries.'
       ],
       responsibilities: [
-        'Edit and assemble video footage for product walkthroughs, corporate films, and event showcases.',
-        'Design 2D/3D motion graphics, kinetic typography, and visual effects demonstrating computer vision in action.',
-        'Manage audio mixing, sound effects, color grading, and multi-format exports for social and web.'
+        '<strong>Video Editing &amp; Production:</strong> Edit high-definition (HD) videos using professional software such as Adobe Premiere Pro alongside AI-based video editing applications.',
+        '<strong>Post-Production Enhancement:</strong> Implement color correction, sound design, visual transitions, and special effects.',
+        '<strong>AI Tool Integration:</strong> Leverage AI-driven video editing features (e.g., auto-color correction, scene recognition) to streamline and optimize the production process.',
+        '<strong>Collaboration &amp; Delivery:</strong> Work closely with team members to meet target project goals, brand guidelines, and tight deadlines.',
+        '<strong>Platform Optimization:</strong> Format and optimize video assets specifically for web and social media platforms.',
+        '<strong>Asset Management:</strong> Maintain clean, structured, and well-organized video files and project libraries.'
       ],
       qualifications: [
-        '2 to 5 years of professional video editing and motion graphics experience with an outstanding portfolio.',
-        'Mastery of Adobe Premiere Pro, After Effects, Photoshop, and Illustrator.',
-        'Strong visual storytelling skills and acute attention to pacing and audio.'
+        '2 to 4 years of professional video editing experience.',
+        'Strong, demonstrable experience using Adobe Premiere Pro and the Adobe Creative Cloud ecosystem.',
+        'Hands-on experience or familiarity with modern AI-based video editing tools and automation features.',
+        'Solid understanding of digital video formats, codecs, and standard HD/multimedia specifications.',
+        'Strong creative thinking, storytelling capabilities, and clear communication skills.'
       ],
       niceToHave: [
-        '3D motion design experience with Blender or Cinema 4D.'
+        'Prior experience with motion graphics and Adobe After Effects.'
       ],
-      skills: ['Adobe Premiere Pro', 'After Effects', 'Motion Graphics', 'Sound Design', 'Color Grading', 'Visual Storytelling', 'Product Demos']
+      skills: ['Adobe Premiere Pro', 'Adobe Creative Cloud', 'AI Video Editing Tools', 'Color Correction', 'Sound Design', 'Adobe After Effects', 'HD Video Formats & Codecs']
+    },
+
+    'senior-it-support': {
+      id: 'senior-it-support',
+      code: 'PRISMA-CAREER-06',
+      title: 'Senior IT Support',
+      department: 'IT Infrastructure & Support',
+      badge: 'IT Operations & Support',
+      location: 'Andheri East, Mumbai, Maharashtra, India',
+      shortLocation: 'Andheri East, Mumbai',
+      type: 'Full-Time, Permanent',
+      workMode: 'On-site (Mon–Fri, 09:30 AM – 06:30 PM)',
+      experience: '5+ Years',
+      expOption: '4-9',
+      sourceUrl: 'https://www.prisma.ai/career/senior-it-support',
+      heroSubtitle: 'Deliver L1/L2 IT support, administer Active Directory and Group Policies, maintain LAN/WAN/VPN networks, and oversee Windows/Linux servers in Andheri East, Mumbai.',
+      overview: [
+        'Prisma AI is hiring a <strong>Senior IT Support</strong> engineer at our Andheri East, Mumbai office (Monday to Friday, 09:30 AM to 06:30 PM with flexible start times up to 10:30 AM).',
+        'You will own end-user IT support within defined SLAs, manage Active Directory user accounts and GPOs, troubleshoot LAN/WAN/Wi-Fi/VPN infrastructure, and administer Windows and Linux servers.'
+      ],
+      responsibilities: [
+        '<strong>End-User IT Support:</strong> Provide L1/L2 technical support for desktops, laptops, printers, scanners, and peripherals; troubleshoot Windows OS, Microsoft Office, corporate email, VPN, and connectivity issues within defined SLAs; escalate complex issues to secondary teams.',
+        '<strong>Active Directory &amp; User Management:</strong> Create, modify, disable, and manage user accounts in Active Directory (AD); handle password resets, account lockouts, group memberships, access permissions, GPOs, DNS, DHCP, LDAP, domain-joining, and secure onboarding/offboarding.',
+        '<strong>Network &amp; Infrastructure Support:</strong> Troubleshoot LAN, WAN, Wi-Fi, VPN, and internet connectivity; support switches, routers, firewalls, access points, and cabling; configure IPs, DNS, VLANs, and network shares; monitor outages and coordinate with ISPs/vendors.',
+        '<strong>Server &amp; System Administration:</strong> Provide administration and troubleshooting for Windows and Linux servers; monitor performance, disk space, event logs, and availability; manage centralized storage, file shares, folder permissions, patching, deployments, and asset lifecycle.'
+      ],
+      qualifications: [
+        '5+ years of relevant experience in corporate IT support, Active Directory administration, and infrastructure operations.',
+        'Strong hands-on experience troubleshooting Windows operating systems, Microsoft Office, corporate email, and VPN connectivity.',
+        'Deep knowledge of Active Directory (AD), Group Policy Objects (GPO), DNS, DHCP, and LDAP.',
+        'Proven experience supporting LAN/WAN networking, switches, routers, firewalls, access points, and VLAN configurations.',
+        'Experience administering and maintaining Windows and Linux servers, centralized storage, and routine patching.'
+      ],
+      niceToHave: [
+        'IT networking or security certifications and experience managing enterprise IT asset lifecycles.'
+      ],
+      skills: ['Active Directory', 'GPO / DNS / DHCP / LDAP', 'Windows & Linux Servers', 'LAN / WAN / Wi-Fi / VPN', 'Firewalls & Switches', 'Microsoft Office & Email', 'L1/L2 SLA Support']
     }
   };
+
+  // Support backward-compatible slug alias without duplicating entries in dropdowns
+  const ROLE_ALIASES = {
+    'executive-assistant': 'executive-assistant-(ea)'
+  };
+
+  function resolveRoleKey(rawKey) {
+    if (!rawKey) return 'sr-devops-engineer';
+    const normalized = rawKey.toLowerCase();
+    const mapped = ROLE_ALIASES[normalized] || normalized;
+    return PRISMA_JOBS[mapped] ? mapped : 'sr-devops-engineer';
+  }
 
   // --- STATE ---
   let currentRoleId = 'sr-devops-engineer';
@@ -260,10 +265,9 @@
   function getRoleFromURL() {
     const params = new URLSearchParams(window.location.search);
     const roleParam = params.get('role');
-    if (roleParam && PRISMA_JOBS[roleParam]) {
-      return roleParam;
+    if (roleParam) {
+      return resolveRoleKey(roleParam);
     }
-    // Check if filename indicates a role
     const pathname = window.location.pathname.toLowerCase();
     for (const key of Object.keys(PRISMA_JOBS)) {
       if (pathname.includes(key)) {
@@ -275,14 +279,15 @@
 
   // --- RENDER JOB DETAIL CONTENT ---
   function renderJobDetails(roleId) {
-    const job = PRISMA_JOBS[roleId] || PRISMA_JOBS['sr-devops-engineer'];
+    const resolvedId = resolveRoleKey(roleId);
+    const job = PRISMA_JOBS[resolvedId];
     currentRoleId = job.id;
 
     // Update document title & metadata
     document.title = `${job.title} | Careers at Prisma AI`;
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', `Join Prisma AI as a ${job.title} in ${job.location}. ${job.heroSubtitle}`);
+      metaDesc.setAttribute('content', `${job.title} at Prisma AI (${job.location}). ${job.heroSubtitle}`);
     }
 
     // Breadcrumb
@@ -355,7 +360,7 @@
       }
     }
 
-    // Tech Stack Chips
+    // Tech Stack / Skills Chips
     const techGrid = document.getElementById('jdTechGrid');
     if (techGrid && job.skills) {
       techGrid.innerHTML = job.skills.map(skill => `
@@ -371,41 +376,42 @@
     if (sideDept) sideDept.textContent = job.department;
 
     const sideLoc = document.getElementById('jdSideLoc');
-    if (sideLoc) sideLoc.textContent = job.location.split(',')[0] + ', India';
+    if (sideLoc) sideLoc.textContent = job.shortLocation || job.location;
 
     const sideType = document.getElementById('jdSideType');
-    if (sideType) sideType.textContent = job.type.split(',')[0];
+    if (sideType) sideType.textContent = job.type;
 
     const sideExp = document.getElementById('jdSideExp');
     if (sideExp) sideExp.textContent = job.experience;
 
-    const sideSalary = document.getElementById('jdSideSalary');
-    if (sideSalary) sideSalary.textContent = job.salary;
+    const sideWorkMode = document.getElementById('jdSideWorkMode');
+    if (sideWorkMode) sideWorkMode.textContent = job.workMode;
 
     // Sidebar HR mailto link
     const sideHrLink = document.getElementById('jdSideHrEmail');
     if (sideHrLink) {
-      const subject = encodeURIComponent(`Application - ${job.title} [${job.code}]`);
+      const subject = encodeURIComponent(`Application - ${job.title}`);
       sideHrLink.href = `mailto:hr@prisma.ai?subject=${subject}`;
     }
 
     // Related Jobs list in sidebar (filter out current job)
     const relatedContainer = document.getElementById('jdRelatedJobsList');
     if (relatedContainer) {
-      const otherKeys = Object.keys(PRISMA_JOBS).filter(key => key !== currentRoleId).slice(0, 4);
+      const otherKeys = Object.keys(PRISMA_JOBS).filter(key => key !== currentRoleId);
       relatedContainer.innerHTML = otherKeys.map(key => {
         const item = PRISMA_JOBS[key];
         return `
-          <a class="jd-related-item" href="job-detail.html?role=${item.id}">
+          <a class="jd-related-item" href="job-detail.html?role=${encodeURIComponent(item.id)}">
             <h5>${item.title}</h5>
-            <span>${item.department} &bull; ${item.experience}</span>
+            <span>${item.shortLocation} &bull; ${item.experience}</span>
           </a>
         `;
       }).join('');
     }
 
-    // Update Role select dropdown options in Apply Modal
+    // Update Role select dropdown & experience dropdown in Apply Modal
     populateRoleDropdown(currentRoleId);
+    syncModalForRole(currentRoleId);
   }
 
   // --- POPULATE ROLE DROPDOWN IN MODAL ---
@@ -416,8 +422,24 @@
     roleSelect.innerHTML = Object.keys(PRISMA_JOBS).map(key => {
       const job = PRISMA_JOBS[key];
       const isSelected = key === selectedId ? 'selected' : '';
-      return `<option value="${job.id}" ${isSelected}>${job.title} (${job.department})</option>`;
+      return `<option value="${job.id}" ${isSelected}>${job.title} (${job.shortLocation})</option>`;
     }).join('');
+  }
+
+  // --- SYNC MODAL SUBTITLE & RECOMMENDED EXPERIENCE ---
+  function syncModalForRole(roleId) {
+    const job = PRISMA_JOBS[resolveRoleKey(roleId)];
+    if (!job) return;
+
+    const roleSubtitle = document.getElementById('jdModalRoleSubtitle');
+    if (roleSubtitle) {
+      roleSubtitle.textContent = `Applying for: ${job.title} — ${job.location}`;
+    }
+
+    const expSelect = document.getElementById('applyExp');
+    if (expSelect && job.expOption) {
+      expSelect.value = job.expOption;
+    }
   }
 
   // --- MODAL CONTROLLER ---
@@ -425,10 +447,10 @@
     const modal = document.getElementById('jobApplyModal');
     if (!modal) return;
 
-    if (roleId && PRISMA_JOBS[roleId]) {
-      const roleSelect = document.getElementById('applyJobRole');
-      if (roleSelect) roleSelect.value = roleId;
-    }
+    const targetRole = resolveRoleKey(roleId || currentRoleId);
+    const roleSelect = document.getElementById('applyJobRole');
+    if (roleSelect) roleSelect.value = targetRole;
+    syncModalForRole(targetRole);
 
     // Reset views
     const formView = document.getElementById('jdModalFormView');
@@ -442,7 +464,6 @@
     modal.classList.add('active');
     document.body.style.overflow = 'hidden';
 
-    // Focus on first name input
     setTimeout(() => {
       const firstNameInput = document.getElementById('applyFirstName');
       if (firstNameInput) firstNameInput.focus();
@@ -470,7 +491,6 @@
     function handleFile(file) {
       if (!file) return;
 
-      // Validate format
       const validExtensions = ['.pdf', '.doc', '.docx'];
       const fileExt = '.' + file.name.split('.').pop().toLowerCase();
       if (!validExtensions.includes(fileExt)) {
@@ -479,7 +499,6 @@
         return;
       }
 
-      // Validate size (max 10MB)
       const maxSize = 10 * 1024 * 1024;
       if (file.size > maxSize) {
         showToast('File size exceeds 10MB limit. Please upload a smaller file.', 'error');
@@ -489,7 +508,6 @@
 
       uploadedFile = file;
 
-      // Show selected file pill
       if (fileNameEl) fileNameEl.textContent = file.name;
       if (fileSizeEl) {
         const sizeKb = (file.size / 1024).toFixed(1);
@@ -507,7 +525,6 @@
       }
     });
 
-    // Drag & Drop
     ['dragenter', 'dragover'].forEach(eventName => {
       dropzone.addEventListener(eventName, (e) => {
         e.preventDefault();
@@ -531,7 +548,6 @@
       }
     });
 
-    // Remove file
     if (fileRemoveBtn) {
       fileRemoveBtn.addEventListener('click', (e) => {
         e.preventDefault();
@@ -558,10 +574,9 @@
       const email = document.getElementById('applyEmail')?.value.trim();
       const phone = document.getElementById('applyPhone')?.value.trim();
       const roleSelect = document.getElementById('applyJobRole');
-      const selectedRoleKey = roleSelect ? roleSelect.value : currentRoleId;
-      const job = PRISMA_JOBS[selectedRoleKey] || PRISMA_JOBS[currentRoleId];
+      const selectedRoleKey = resolveRoleKey(roleSelect ? roleSelect.value : currentRoleId);
+      const job = PRISMA_JOBS[selectedRoleKey];
 
-      // Validation
       if (!firstName) {
         showToast('Please enter your first name.', 'error');
         document.getElementById('applyFirstName')?.focus();
@@ -587,19 +602,15 @@
         return;
       }
 
-      // Enter loading state
       submitBtn.classList.add('loading');
       submitBtn.disabled = true;
 
-      // Simulate network request
       setTimeout(() => {
         submitBtn.classList.remove('loading');
         submitBtn.disabled = false;
 
-        // Generate Application ID
         const appId = 'PRISMA-' + Math.floor(100000 + Math.random() * 900000);
 
-        // Populate Success Screen
         const successCandidate = document.getElementById('jdSuccessCandidate');
         if (successCandidate) successCandidate.textContent = `${firstName} ${lastName}`;
 
@@ -612,13 +623,12 @@
         const successAppId = document.getElementById('jdSuccessAppId');
         if (successAppId) successAppId.textContent = appId;
 
-        // Setup fallback mailto link
         const fallbackMail = document.getElementById('jdFallbackMailLink');
         if (fallbackMail) {
           const subject = encodeURIComponent(`Application: ${job.title} - ${firstName} ${lastName} [${appId}]`);
           const body = encodeURIComponent(
             `Dear Prisma AI Talent Team,\n\n` +
-            `I have submitted my application for the position of ${job.title} (Application ID: ${appId}).\n\n` +
+            `I have submitted my application for the position of ${job.title} (Reference: ${appId}).\n\n` +
             `Candidate Details:\n` +
             `- Name: ${firstName} ${lastName}\n` +
             `- Email: ${email}\n` +
@@ -630,7 +640,6 @@
           fallbackMail.href = `mailto:hr@prisma.ai?subject=${subject}&body=${body}`;
         }
 
-        // Switch to Success View
         const formView = document.getElementById('jdModalFormView');
         const successView = document.getElementById('jdModalSuccessView');
         if (formView) formView.style.display = 'none';
@@ -640,7 +649,7 @@
         }
 
         showToast('Application submitted successfully!', 'success');
-      }, 1200);
+      }, 900);
     });
   }
 
@@ -656,7 +665,7 @@
 
     const toast = document.createElement('div');
     toast.className = 'jd-toast';
-    
+
     let icon = '<i class="bi bi-info-circle-fill"></i>';
     if (type === 'success') icon = '<i class="bi bi-check-circle-fill" style="color: #10b981;"></i>';
     if (type === 'error') icon = '<i class="bi bi-exclamation-triangle-fill" style="color: #ef4444;"></i>';
@@ -700,7 +709,6 @@
       linkedInBtn.addEventListener('click', (e) => {
         e.preventDefault();
         const url = encodeURIComponent(window.location.href);
-        const title = encodeURIComponent(document.title);
         window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${url}`, '_blank', 'width=600,height=500');
       });
     }
@@ -710,7 +718,7 @@
       twitterBtn.addEventListener('click', (e) => {
         e.preventDefault();
         const url = encodeURIComponent(window.location.href);
-        const text = encodeURIComponent(`Exciting career opportunity at @prisma_ai: ${document.title}`);
+        const text = encodeURIComponent(`Career opening at @prisma_ai: ${document.title}`);
         window.open(`https://twitter.com/intent/tweet?url=${url}&text=${text}`, '_blank', 'width=600,height=500');
       });
     }
@@ -745,12 +753,10 @@
     const roleId = getRoleFromURL();
     renderJobDetails(roleId);
 
-    // Setup global listeners
     setupFileUploader();
     setupApplicationForm();
     setupShareActions();
 
-    // Modal Trigger Buttons
     document.querySelectorAll('[data-action="open-apply-modal"]').forEach(btn => {
       btn.addEventListener('click', function (e) {
         e.preventDefault();
@@ -759,7 +765,6 @@
       });
     });
 
-    // Close Modal Buttons
     document.querySelectorAll('[data-action="close-apply-modal"]').forEach(btn => {
       btn.addEventListener('click', (e) => {
         e.preventDefault();
@@ -767,7 +772,6 @@
       });
     });
 
-    // Click outside modal container to close
     const modalOverlay = document.getElementById('jobApplyModal');
     if (modalOverlay) {
       modalOverlay.addEventListener('click', (e) => {
@@ -777,35 +781,26 @@
       });
     }
 
-    // ESC key closes modal
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         closeApplyModal();
       }
     });
 
-    // Listen to role changes in the dropdown to sync preview if user changes role in modal
     const roleSelect = document.getElementById('applyJobRole');
     if (roleSelect) {
       roleSelect.addEventListener('change', function () {
-        const newRole = this.value;
-        const job = PRISMA_JOBS[newRole];
-        if (job) {
-          const roleSubtitle = document.getElementById('jdModalRoleSubtitle');
-          if (roleSubtitle) roleSubtitle.textContent = `Applying for: ${job.title} — ${job.department}`;
-        }
+        syncModalForRole(this.value);
       });
     }
   }
 
-  // Run on DOM ready
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
   } else {
     init();
   }
 
-  // Export for external hooks if necessary
   window.PrismaJobDetail = {
     openModal: openApplyModal,
     closeModal: closeApplyModal,

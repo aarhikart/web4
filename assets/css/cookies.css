@@ -1,0 +1,673 @@
+/* ==========================================================================
+   Prisma AI — Cookie Consent Management Stylesheet (Standalone & Isolated)
+   Inspired by Usercentrics CMP layout (Categories / Services / About)
+   Styled in Prisma AI Dark & Light Theme (Space Grotesk, Inter, JetBrains Mono)
+   ========================================================================== */
+
+/* --- THEME TOKENS --- */
+:root {
+  --ck-bg: #08111f;
+  --ck-bg-elevated: #0d192f;
+  --ck-bg-card: #0b1628;
+  --ck-text: #f4f8fb;
+  --ck-text-muted: #94a3b8;
+  --ck-text-dim: #64748b;
+  --ck-cyan: #06b6d4;
+  --ck-cyan-soft: #67e8f9;
+  --ck-blue: #1d4ed8;
+  --ck-blue-hover: #2563eb;
+  --ck-border: rgba(103, 232, 249, 0.22);
+  --ck-border-subtle: rgba(148, 163, 184, 0.16);
+  --ck-overlay: rgba(3, 7, 18, 0.78);
+  --ck-toggle-off: #1e293b;
+  --ck-shadow: 0 24px 64px rgba(0, 0, 0, 0.7), 0 0 0 1px var(--ck-border);
+}
+
+:root[data-theme='light'] {
+  --ck-bg: #ffffff;
+  --ck-bg-elevated: #f8fafc;
+  --ck-bg-card: #f1f5f9;
+  --ck-text: #0b1525;
+  --ck-text-muted: #475569;
+  --ck-text-dim: #64748b;
+  --ck-cyan: #0284c7;
+  --ck-cyan-soft: #0891b2;
+  --ck-blue: #1d4ed8;
+  --ck-blue-hover: #1e40af;
+  --ck-border: rgba(8, 145, 178, 0.28);
+  --ck-border-subtle: rgba(15, 23, 42, 0.12);
+  --ck-overlay: rgba(15, 23, 42, 0.45);
+  --ck-toggle-off: #cbd5e1;
+  --ck-shadow: 0 24px 60px rgba(15, 23, 42, 0.18), 0 0 0 1px var(--ck-border);
+}
+
+/* ==========================================================================
+   1. BOTTOM FIRST-VISIT COOKIE BANNER
+   ========================================================================== */
+.prisma-cookie-banner {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(24px);
+  width: min(100% - 32px, 1140px);
+  background: var(--ck-bg);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid var(--ck-border);
+  border-radius: 16px;
+  padding: 20px 24px;
+  box-shadow: var(--ck-shadow);
+  z-index: 9990;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  font-family: var(--body, 'Inter', sans-serif);
+  color: var(--ck-text);
+  transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.3s;
+}
+
+.prisma-cookie-banner.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.prisma-cookie-banner-copy {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+  flex: 1;
+}
+
+.prisma-cookie-banner-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(6, 182, 212, 0.12);
+  border: 1px solid var(--ck-border);
+  color: var(--ck-cyan-soft);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.prisma-cookie-banner-title {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 4px;
+  color: var(--ck-text);
+}
+
+.prisma-cookie-banner-text {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ck-text-muted);
+  margin: 0;
+}
+
+.prisma-cookie-banner-text a {
+  color: var(--ck-cyan-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prisma-cookie-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   2. SHARED BUTTONS (Save Settings / Deny / Accept All / Cookie Settings)
+   ========================================================================== */
+.ck-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 20px;
+  border-radius: 10px;
+  font-family: var(--body, 'Inter', sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.22s ease;
+  white-space: nowrap;
+}
+
+.ck-btn-primary {
+  background: var(--ck-blue);
+  border-color: rgba(103, 232, 249, 0.35);
+  color: #ffffff;
+  box-shadow: 0 8px 22px rgba(29, 78, 216, 0.32);
+}
+
+.ck-btn-primary:hover {
+  background: var(--ck-blue-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(29, 78, 216, 0.45);
+}
+
+.ck-btn-secondary {
+  background: var(--ck-bg-card);
+  border-color: var(--ck-border);
+  color: var(--ck-text);
+}
+
+.ck-btn-secondary:hover {
+  border-color: var(--ck-cyan);
+  color: var(--ck-cyan-soft);
+  background: var(--ck-bg-elevated);
+}
+
+/* ==========================================================================
+   3. FLOATING COOKIE SETTINGS RE-OPEN BADGE (Bottom-Left)
+   ========================================================================== */
+.prisma-cookie-fab {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ck-bg);
+  border: 1px solid var(--ck-border);
+  color: var(--ck-cyan-soft);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 9985;
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(0.85);
+  transition: all 0.25s ease;
+}
+
+.prisma-cookie-fab.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+}
+
+.prisma-cookie-fab:hover {
+  border-color: var(--ck-cyan-soft);
+  transform: scale(1.08);
+  box-shadow: 0 12px 32px rgba(6, 182, 212, 0.32);
+}
+
+/* ==========================================================================
+   4. PREFERENCES MODAL (Categories | Services | About)
+   ========================================================================== */
+.prisma-cookie-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: var(--ck-overlay);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.28s ease, visibility 0.28s ease;
+}
+
+.prisma-cookie-modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.prisma-cookie-modal {
+  width: min(100%, 760px);
+  max-height: calc(100vh - 40px);
+  background: var(--ck-bg);
+  border: 1px solid var(--ck-border);
+  border-radius: 18px;
+  box-shadow: var(--ck-shadow);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: var(--body, 'Inter', sans-serif);
+  color: var(--ck-text);
+  transform: scale(0.95) translateY(14px);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.prisma-cookie-modal-backdrop.is-open .prisma-cookie-modal {
+  transform: scale(1) translateY(0);
+}
+
+/* Modal Top Header */
+.ck-modal-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 26px 14px;
+}
+
+.ck-modal-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ck-modal-kicker {
+  font-family: var(--mono, monospace);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ck-cyan-soft);
+  display: block;
+}
+
+.ck-modal-title {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ck-text);
+  margin: 2px 0 0;
+}
+
+.ck-modal-cmp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mono, monospace);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--ck-text-muted);
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: var(--ck-bg-card);
+  border: 1px solid var(--ck-border-subtle);
+}
+
+.ck-modal-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--ck-border-subtle);
+  background: var(--ck-bg-card);
+  color: var(--ck-text-muted);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.ck-modal-close:hover {
+  border-color: var(--ck-cyan);
+  color: var(--ck-cyan-soft);
+  transform: rotate(90deg);
+}
+
+/* Modal Tabs (Categories | Services | About) */
+.ck-tabs-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid var(--ck-border-subtle);
+  padding: 0 26px;
+}
+
+.ck-tab-btn {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 13px 10px;
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ck-text-muted);
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+  text-align: center;
+}
+
+.ck-tab-btn:hover {
+  color: var(--ck-text);
+}
+
+.ck-tab-btn.is-active {
+  color: var(--ck-cyan-soft);
+  border-bottom-color: var(--ck-cyan);
+}
+
+/* Modal Scrollable Body */
+.ck-modal-body {
+  padding: 12px 26px 20px;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 240px;
+}
+
+.ck-modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ck-modal-body::-webkit-scrollbar-thumb {
+  background: rgba(103, 232, 249, 0.28);
+  border-radius: 999px;
+}
+
+.ck-tab-panel {
+  display: none;
+}
+
+.ck-tab-panel.is-active {
+  display: block;
+}
+
+/* Category / Service Accordion Rows */
+.ck-row-item {
+  border-bottom: 1px solid var(--ck-border-subtle);
+  padding: 18px 0;
+}
+
+.ck-row-item:last-child {
+  border-bottom: 0;
+}
+
+.ck-row-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ck-row-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
+.ck-expand-btn {
+  background: transparent;
+  border: 0;
+  color: var(--ck-text-muted);
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, color 0.2s ease;
+}
+
+.ck-expand-btn:hover {
+  color: var(--ck-cyan-soft);
+}
+
+.ck-row-item.is-expanded .ck-expand-btn {
+  transform: rotate(180deg);
+  color: var(--ck-cyan-soft);
+}
+
+.ck-row-title-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ck-row-title {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ck-text);
+  margin: 0;
+}
+
+.ck-count-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: var(--ck-bg-card);
+  border: 1px solid var(--ck-border-subtle);
+  font-family: var(--mono, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ck-text-muted);
+}
+
+.ck-row-desc {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ck-text-muted);
+  margin: 6px 0 0;
+}
+
+/* Expandable Sub-Details inside Category / Service */
+.ck-row-details {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ck-row-item.is-expanded .ck-row-details {
+  grid-template-rows: 1fr;
+}
+
+.ck-row-details-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.ck-subservice-list {
+  margin: 14px 0 2px 36px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--ck-bg-card);
+  border: 1px solid var(--ck-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ck-subservice-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12.5px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--ck-border-subtle);
+}
+
+.ck-subservice-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.ck-subservice-item strong {
+  color: var(--ck-text);
+  display: block;
+}
+
+.ck-subservice-item small {
+  color: var(--ck-text-dim);
+  display: block;
+  margin-top: 2px;
+}
+
+.ck-subservice-tag {
+  font-family: var(--mono, monospace);
+  font-size: 10px;
+  color: var(--ck-cyan-soft);
+  white-space: nowrap;
+  align-self: flex-start;
+}
+
+/* Toggle Switch (Matches Screenshot Switch Style in Prisma Theme) */
+.ck-switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 26px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.ck-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.ck-slider {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  background-color: var(--ck-toggle-off);
+  border-radius: 999px;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ck-slider::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  top: 3px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.28);
+}
+
+.ck-switch input:checked + .ck-slider {
+  background-color: var(--ck-blue);
+  box-shadow: 0 0 12px rgba(29, 78, 216, 0.45);
+}
+
+.ck-switch input:checked + .ck-slider::before {
+  transform: translateX(20px);
+}
+
+.ck-switch input:disabled + .ck-slider {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* About Tab Prose */
+.ck-about-prose {
+  padding: 12px 0;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ck-text-muted);
+}
+
+.ck-about-prose h4 {
+  font-family: var(--display, 'Space Grotesk', sans-serif);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ck-text);
+  margin: 16px 0 6px;
+}
+
+.ck-about-prose h4:first-child {
+  margin-top: 0;
+}
+
+.ck-about-prose a {
+  color: var(--ck-cyan-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Modal Footer Action Bar (Save Settings | Deny | Accept All) */
+.ck-modal-footer {
+  padding: 16px 26px 20px;
+  border-top: 1px solid var(--ck-border-subtle);
+  background: var(--ck-bg-elevated);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.ck-modal-footer .ck-btn {
+  width: 100%;
+}
+
+/* ==========================================================================
+   5. RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 768px) {
+  .prisma-cookie-banner {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 18px;
+    gap: 16px;
+    bottom: 14px;
+    width: calc(100% - 24px);
+  }
+
+  .prisma-cookie-banner-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .prisma-cookie-banner-actions .ck-btn-settings {
+    grid-column: 1 / -1;
+  }
+
+  .ck-modal-top {
+    padding: 16px 18px 12px;
+  }
+
+  .ck-modal-cmp-badge {
+    display: none;
+  }
+
+  .ck-tabs-bar {
+    padding: 0 18px;
+  }
+
+  .ck-modal-body {
+    padding: 10px 18px 16px;
+  }
+
+  .ck-subservice-list {
+    margin-left: 0;
+  }
+
+  .ck-modal-footer {
+    grid-template-columns: 1fr;
+    padding: 14px 18px 18px;
+    gap: 8px;
+  }
+
+  .prisma-cookie-fab {
+    bottom: 14px;
+    left: 14px;
+    width: 40px;
+    height: 40px;
+  }
+}

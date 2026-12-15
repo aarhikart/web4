@@ -1,0 +1,1661 @@
+/* ==========================================================================
+   PRISMA AI — Architectural Spatial Gallery Design System (prisma.ai-2)
+   Faithful to Reference Video: True Gallery Light & Obsidian Dark Themes,
+   Hairline Structural Rules, Rectilinear Media, Right Scrub Rail, Index Overlay
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root,
+:root[data-theme="dark"] {
+  --bg: #050507;
+  --bg-elevated: #0c0d10;
+  --bg-card: #0e1015;
+  --bg-subtle: #151821;
+  --bg-glass: rgba(8, 9, 13, 0.78);
+  --bg-backdrop: rgba(5, 5, 7, 0.80);
+  --bg-overlay: rgba(5, 5, 7, 0.94);
+
+  --text: #f7f8fa;
+  --text-soft: #cfd4dd;
+  --text-muted: #7f8694;
+
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.28);
+  --grid-line: rgba(255, 255, 255, 0.055);
+
+  --accent: #38bdf8;
+  --accent-dot: #38bdf8;
+  --btn-bg: #ffffff;
+  --btn-text: #060709;
+  --btn-hover: #e5e8ef;
+  --pill-bg: rgba(255, 255, 255, 0.06);
+  --pill-hover: rgba(255, 255, 255, 0.13);
+
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.03), 0 18px 44px -12px rgba(0, 0, 0, 0.65);
+  --shadow-modal: 0 36px 96px rgba(0, 0, 0, 0.82);
+
+  --display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+  color-scheme: dark;
+}
+
+/* Museum-Grade Gallery Light Mode (NOT an inverted dark palette) */
+:root[data-theme="light"] {
+  --bg: #f3f4f6;
+  --bg-elevated: #ffffff;
+  --bg-card: #ffffff;
+  --bg-subtle: #e7e9ee;
+  --bg-glass: rgba(255, 255, 255, 0.82);
+  --bg-backdrop: rgba(243, 244, 246, 0.84);
+  --bg-overlay: rgba(243, 244, 246, 0.96);
+
+  --text: #111318;
+  --text-soft: #313641;
+  --text-muted: #5d6473;
+
+  --line: rgba(17, 19, 24, 0.095);
+  --line-strong: rgba(17, 19, 24, 0.22);
+  --grid-line: rgba(17, 19, 24, 0.055);
+
+  --accent: #0369a1;
+  --accent-dot: #111318;
+  --btn-bg: #111318;
+  --btn-text: #ffffff;
+  --btn-hover: #272b36;
+  --pill-bg: rgba(17, 19, 24, 0.04);
+  --pill-hover: rgba(17, 19, 24, 0.085);
+
+  --shadow-card: 0 1px 2px rgba(17, 19, 24, 0.04), 0 14px 36px -12px rgba(17, 19, 24, 0.08);
+  --shadow-modal: 0 28px 72px rgba(17, 19, 24, 0.14);
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Subtle Architectural Wireframe Grid + Animated Inner Canvas Backdrop */
+body.ns-inner-page {
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 80px 80px;
+  background-attachment: fixed;
+}
+
+#nsInnerWireframeCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body.ns-inner-page .ns-main,
+body.ns-inner-page .ns-footer {
+  position: relative;
+  z-index: 2;
+}
+
+/* Spatial Page Transition Curtain (Matched across Corridor & Inner Pages) */
+.ns-page-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 1250;
+  background: var(--bg);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ns-page-veil.is-entering {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   1. TOP NAVIGATION BAR (Matches Reference Video Frames 00:00–00:17)
+   ========================================================================== */
+.ns-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1040;
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  pointer-events: none;
+  transition: background-color 0.28s ease, border-color 0.28s ease, padding 0.28s ease;
+}
+
+.ns-header.is-scrolled {
+  background: var(--bg-glass);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid var(--line);
+  padding: 13px 28px;
+}
+
+/* Subtle header rail background on inner pages even before scroll in light & dark */
+body.ns-inner-page .ns-header:not(.is-scrolled) {
+  background: linear-gradient(to bottom, var(--bg-glass) 0%, transparent 100%);
+}
+
+.ns-header > * {
+  pointer-events: auto;
+}
+
+.ns-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.ns-brand-title {
+  font-family: var(--display);
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--text);
+}
+
+.ns-brand-sub {
+  font-family: var(--mono);
+  font-size: 8.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Center navigation bar shown consistently across homepage and all inner pages */
+.ns-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--bg-glass);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-card);
+}
+
+.ns-nav a,
+.ns-nav-dd-trigger {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.ns-nav a:hover,
+.ns-nav a.is-active,
+.ns-nav-dd-trigger:hover,
+.ns-nav-dd.is-open .ns-nav-dd-trigger {
+  color: var(--text);
+  background: var(--pill-hover);
+}
+
+/* Click-Only Dropdown */
+.ns-nav-dd {
+  position: relative;
+}
+
+.ns-nav-dd-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%) translateY(8px);
+  min-width: 268px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  padding: 6px;
+  box-shadow: var(--shadow-modal);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.22s;
+  z-index: 1050;
+}
+
+.ns-nav-dd.is-open .ns-nav-dd-menu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.ns-nav-dd-menu a {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: var(--body);
+  white-space: normal;
+  border-bottom: 1px solid var(--line);
+}
+
+.ns-nav-dd-menu a:last-child {
+  border-bottom: 0;
+}
+
+.ns-dd-idx {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--accent);
+  padding-top: 3px;
+}
+
+.ns-dd-copy strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.ns-dd-copy small {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+/* Right Action Cluster (Theme Icon + Index + Contact Pill — Exact Video Top-Right) */
+.ns-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.ns-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-glass);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.ns-icon-btn:hover {
+  border-color: var(--text);
+  background: var(--pill-hover);
+  transform: translateY(-1px);
+}
+
+.ns-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 15px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-glass);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.ns-pill-btn:hover {
+  border-color: var(--text);
+  background: var(--pill-hover);
+}
+
+.ns-pill-btn sup {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--text-muted);
+  top: -0.45em;
+}
+
+.ns-pill-btn-solid {
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border-color: var(--btn-bg);
+  font-weight: 600;
+}
+
+.ns-pill-btn-solid:hover {
+  background: var(--btn-hover);
+  border-color: var(--btn-hover);
+  color: var(--btn-text);
+}
+
+.ns-mobile-toggle {
+  display: none;
+}
+
+/* ==========================================================================
+   2. FULL-SCREEN ARCHITECTURAL INDEX OVERLAY
+   ========================================================================== */
+.ns-index-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1080;
+  background: var(--bg-overlay);
+  -webkit-backdrop-filter: blur(26px) saturate(140%);
+  backdrop-filter: blur(26px) saturate(140%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  overflow-y: auto;
+  padding: 96px max(5vw, 24px) 60px;
+}
+
+.ns-index-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.ns-index-shell {
+  width: min(100%, 1320px);
+  margin: 0 auto;
+}
+
+.ns-index-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+
+.ns-index-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-elevated);
+  min-width: min(100%, 340px);
+}
+
+.ns-index-search input {
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 12px;
+  width: 100%;
+}
+
+.ns-index-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.ns-index-col h3 {
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ns-index-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.ns-index-link {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-soft);
+  transition: color 0.18s ease, padding-left 0.18s ease;
+}
+
+.ns-index-link span.mono {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.ns-index-link:hover {
+  color: var(--text);
+  padding-left: 6px;
+}
+
+/* ==========================================================================
+   3. 3D CURVED WIREFRAME TUNNEL HOMEPAGE (Matches Video Pixels & Layout)
+   ========================================================================== */
+body.ns-tunnel-page {
+  overflow: hidden;
+  height: 100vh;
+  height: 100dvh;
+  user-select: none;
+}
+
+.ns-tunnel-stage {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+#tunnelCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Floating Interactive Hit-Targets & Centered "● OPEN" Hover Pill Over Canvas Walls */
+.ns-tunnel-open-overlay {
+  position: fixed;
+  z-index: 8;
+  transform: translate(-50%, -50%) scale(0.92);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(12, 13, 18, 0.88);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  color: #ffffff;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.ns-tunnel-open-overlay.is-visible {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.ns-tunnel-open-overlay i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: inline-block;
+}
+
+/* Bottom-Left Slide Counter + Editorial Title + Colored Square Dot (Exact Video HUD) */
+.ns-tunnel-hud-bottom {
+  position: fixed;
+  left: 28px;
+  right: 84px;
+  bottom: 24px;
+  z-index: 12;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  pointer-events: none;
+}
+
+.ns-tunnel-title-block {
+  pointer-events: auto;
+  max-width: 760px;
+}
+
+.ns-tunnel-counter {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.ns-tunnel-heading-wrap {
+  position: relative;
+}
+
+.ns-tunnel-heading-ghost {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  font-family: var(--display);
+  font-size: clamp(36px, 5.4vw, 72px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 0.96;
+  color: var(--text);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-10px);
+  transition: opacity 0.38s ease, transform 0.38s ease;
+}
+
+.ns-tunnel-heading {
+  font-family: var(--display);
+  font-size: clamp(36px, 5.4vw, 72px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 0.96;
+  margin: 0 0 10px;
+  color: var(--text);
+  cursor: pointer;
+  transition: opacity 0.24s ease, transform 0.24s ease;
+}
+
+.ns-tunnel-meta-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ns-tunnel-meta-line i {
+  width: 6px;
+  height: 6px;
+  background: var(--accent-dot);
+  display: inline-block;
+}
+
+/* Understated bottom-right micro links (never clashing with the clean tunnel composition) */
+.ns-tunnel-micro-links {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ns-tunnel-micro-links button {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  transition: color 0.18s ease;
+}
+
+.ns-tunnel-micro-links button:hover {
+  color: var(--text);
+}
+
+/* Right-Side Vertical Scrub Rail (Exact Video Tick Marks) */
+.ns-scrub-rail {
+  position: fixed;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.ns-scrub-tick {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.ns-scrub-label {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateX(6px);
+  transition: opacity 0.2s ease, transform 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.ns-scrub-bar {
+  width: 11px;
+  height: 1px;
+  background: var(--line-strong);
+  transition: width 0.25s ease, background-color 0.25s ease, height 0.2s ease;
+}
+
+.ns-scrub-tick:hover .ns-scrub-label,
+.ns-scrub-tick.is-active .ns-scrub-label {
+  opacity: 1;
+  transform: translateX(0);
+  color: var(--text);
+}
+
+.ns-scrub-tick.is-active .ns-scrub-bar {
+  width: 26px;
+  height: 1.5px;
+  background: var(--text);
+}
+
+/* ==========================================================================
+   4. TRANSLUCENT SPLIT DETAIL SHOWCASE OVERLAY (00:04, 00:07, 00:12, 00:17)
+   ========================================================================== */
+.ns-detail-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1060;
+  background: var(--bg-backdrop);
+  -webkit-backdrop-filter: blur(10px) saturate(120%);
+  backdrop-filter: blur(10px) saturate(120%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.34s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.34s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 76px max(5vw, 28px) 44px;
+  overflow-y: auto;
+}
+
+.ns-detail-modal.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.ns-detail-close {
+  position: fixed;
+  top: 78px;
+  right: 28px;
+  z-index: 1070;
+}
+
+.ns-detail-grid {
+  width: min(100%, 1320px);
+  display: grid;
+  grid-template-columns: minmax(320px, 1.32fr) minmax(300px, 0.88fr);
+  gap: 64px;
+  align-items: center;
+  transform: scale(0.96) translateY(16px);
+  transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ns-detail-modal.is-open .ns-detail-grid {
+  transform: scale(1) translateY(0);
+}
+
+/* Sharp Rectilinear Edge-to-Edge Image Frame (Matches Video 00:04, 00:07, 00:12) */
+.ns-detail-media {
+  border-radius: 0;
+  overflow: hidden;
+  background: transparent;
+  aspect-ratio: 4 / 3;
+  box-shadow: var(--shadow-modal);
+}
+
+.ns-detail-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ns-detail-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.ns-detail-kicker i {
+  width: 6px;
+  height: 6px;
+  background: var(--accent-dot);
+}
+
+.ns-detail-title {
+  font-family: var(--display);
+  font-size: clamp(34px, 4.2vw, 56px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.ns-detail-sub {
+  font-family: var(--display);
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--text-soft);
+  margin: 0 0 18px;
+}
+
+.ns-detail-desc {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  max-width: 44ch;
+}
+
+/* Hairline Metadata Table */
+.ns-spec-table {
+  border-top: 1px solid var(--line);
+  margin-bottom: 30px;
+}
+
+.ns-spec-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ns-spec-key {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.ns-spec-val {
+  font-family: var(--display);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text);
+  text-align: right;
+}
+
+.ns-detail-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.ns-next-link {
+  text-align: right;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: var(--text);
+}
+
+.ns-next-link small {
+  display: block;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ns-next-link strong {
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   5. INNER PAGES ARCHITECTURAL EDITORIAL SYSTEM (Natural, Restraint-First UI)
+   ========================================================================== */
+.ns-main {
+  padding-top: 96px;
+}
+
+.ns-container {
+  width: min(100% - 48px, 1320px);
+  margin: 0 auto;
+}
+
+.ns-hero {
+  padding: 68px 0 60px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ns-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.ns-eyebrow i {
+  width: 6px;
+  height: 6px;
+  background: var(--accent-dot);
+  display: inline-block;
+}
+
+.ns-display-title {
+  font-family: var(--display);
+  font-size: clamp(34px, 4.8vw, 62px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.03;
+  margin: 0 0 18px;
+}
+
+.ns-lead {
+  font-size: clamp(15px, 1.25vw, 17px);
+  line-height: 1.72;
+  color: var(--text-muted);
+  max-width: 680px;
+}
+
+.ns-section {
+  padding: 76px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ns-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.ns-section-title {
+  font-family: var(--display);
+  font-size: clamp(26px, 2.8vw, 38px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin: 0;
+}
+
+/* Clean Rectilinear Surfaces with Calibrated Shadow in Light Mode */
+.ns-card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.24s ease, transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.ns-card:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-2px);
+}
+
+.ns-media-frame {
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg-subtle);
+  position: relative;
+}
+
+.ns-media-frame img,
+.ns-media-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: scale(var(--ns-scale, 1.02)) translate3d(0, var(--ns-py, 0px), 0);
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.ns-card:hover .ns-media-frame img,
+a.ns-media-frame:hover img {
+  transform: scale(1.06) translate3d(0, var(--ns-py, 0px), 0);
+}
+
+/* Homepage-Matched "● OPEN" Hover Pill on Interactive Media Frames */
+a.ns-media-frame::after,
+[data-open-label]::after {
+  content: '● ' attr(data-open-label);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(12, 13, 18, 0.86);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+a.ns-media-frame:not([data-open-label])::after {
+  content: '● OPEN';
+}
+
+a.ns-media-frame:hover::after,
+[data-open-label]:hover::after,
+.ns-card:hover [data-open-label]::after {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.ns-stat-cell {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+.ns-stat-num {
+  font-family: var(--display);
+  font-size: clamp(24px, 2.8vw, 36px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.ns-stat-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Filter Pill Bar */
+.ns-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.ns-filter-pill {
+  padding: 7px 15px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ns-filter-pill:hover,
+.ns-filter-pill.is-active {
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border-color: var(--btn-bg);
+}
+
+/* Primary & Secondary Action Pills */
+.ns-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 42px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-family: var(--body);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--btn-bg);
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  transition: all 0.22s ease;
+  white-space: nowrap;
+}
+
+.ns-btn:hover {
+  background: var(--btn-hover);
+  border-color: var(--btn-hover);
+  color: var(--btn-text);
+  transform: translateY(-1px);
+}
+
+.ns-btn-outline {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--line-strong);
+}
+
+.ns-btn-outline:hover {
+  background: var(--pill-hover);
+  border-color: var(--text);
+  color: var(--text);
+}
+
+/* Interactive Engine Console Buttons */
+.ns-console-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ns-console-btn:hover {
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+
+.ns-console-btn.is-active {
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border-color: var(--btn-bg);
+}
+
+.ns-glyph-stage {
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--bg-subtle);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+}
+
+.ns-glyph-svg {
+  width: 108px;
+  height: 108px;
+  stroke: var(--text);
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Forms */
+.ns-form-control,
+.ns-form-select,
+.ns-form-textarea {
+  width: 100%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  padding: 11px 14px;
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ns-form-control:focus,
+.ns-form-select:focus,
+.ns-form-textarea:focus {
+  border-color: var(--text);
+}
+
+.ns-form-label {
+  display: block;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+/* Global Map Markers */
+.ns-map-stage {
+  position: relative;
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg-subtle);
+}
+
+.ns-map-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--text);
+  border: 3px solid var(--bg-elevated);
+  box-shadow: 0 0 0 1px var(--line-strong);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.ns-map-pin:hover,
+.ns-map-pin.is-active {
+  transform: translate(-50%, -50%) scale(1.4);
+}
+
+.ns-map-pin span {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-strong);
+  color: var(--text);
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: var(--shadow-card);
+}
+
+/* Prose for Blog & Legal Pages */
+.ns-article-prose h2,
+.ns-article-prose h3 {
+  font-family: var(--display);
+  letter-spacing: -0.025em;
+  margin-top: 2rem;
+  margin-bottom: 0.9rem;
+  color: var(--text);
+}
+
+.ns-article-prose p,
+.ns-article-prose li {
+  color: var(--text-muted);
+  line-height: 1.82;
+  font-size: 15.5px;
+}
+
+.ns-article-prose strong {
+  color: var(--text);
+}
+
+/* Reveal & Spatial Choreography (Matched to Reference Video Easing) */
+@keyframes nsHeroRise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nsHeroMediaSettle {
+  from {
+    opacity: 0;
+    transform: scale(1.04) translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+body.ns-inner-page .ns-hero .ns-eyebrow {
+  animation: nsHeroRise 0.52s cubic-bezier(0.16, 1, 0.3, 1) 0.04s both;
+}
+
+body.ns-inner-page .ns-hero .ns-display-title {
+  animation: nsHeroRise 0.62s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+body.ns-inner-page .ns-hero .ns-lead {
+  animation: nsHeroRise 0.62s cubic-bezier(0.16, 1, 0.3, 1) 0.17s both;
+}
+
+body.ns-inner-page .ns-hero .ns-btn,
+body.ns-inner-page .ns-hero .ns-filter-bar,
+body.ns-inner-page .ns-hero .ns-stat-cell {
+  animation: nsHeroRise 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both;
+}
+
+body.ns-inner-page .ns-hero .ns-media-frame {
+  animation: nsHeroMediaSettle 0.72s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
+}
+
+.ns-reveal,
+[data-ns-anim] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.56s cubic-bezier(0.16, 1, 0.3, 1) var(--ns-delay, 0ms),
+    transform 0.56s cubic-bezier(0.16, 1, 0.3, 1) var(--ns-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+[data-ns-anim="media"] {
+  transform: scale(0.975) translateY(16px);
+}
+
+.ns-reveal.is-visible,
+[data-ns-anim].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Inner-Page Right-Edge Section Scrub Rail */
+@media (max-width: 1120px) {
+  .ns-inner-rail {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ns-reveal,
+  [data-ns-anim],
+  body.ns-inner-page .ns-hero * {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ==========================================================================
+   6. GLOBAL FOOTER
+   ========================================================================== */
+.ns-footer {
+  padding: 64px 0 36px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.ns-footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, minmax(0, 1fr));
+  gap: 36px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ns-footer-col strong {
+  display: block;
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.ns-footer-col a,
+.ns-footer-col p {
+  display: block;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin: 0 0 4px;
+  transition: color 0.2s ease;
+}
+
+.ns-footer-col a:hover {
+  color: var(--text);
+}
+
+.ns-footer-bottom {
+  padding-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   7. GLOBAL REQUEST DEMO MODAL & COOKIE CONSENT (Dual Theme Harmonized)
+   ========================================================================== */
+.ns-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: var(--bg-overlay);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.ns-modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.ns-modal-card {
+  width: min(100%, 600px);
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  padding: 32px;
+  box-shadow: var(--shadow-modal);
+}
+
+.ns-cookie-banner {
+  position: fixed;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1090;
+  max-width: 960px;
+  margin: 0 auto;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  padding: 18px 22px;
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  box-shadow: var(--shadow-modal);
+}
+
+.ns-cookie-banner.is-visible {
+  display: flex;
+}
+
+.ns-cookie-fab {
+  position: fixed;
+  left: 22px;
+  bottom: 22px;
+  z-index: 1050;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-glass);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: var(--text);
+  display: none;
+  place-items: center;
+  cursor: pointer;
+}
+
+.ns-cookie-fab.is-visible {
+  display: grid;
+}
+
+body.ns-tunnel-page .ns-cookie-fab {
+  bottom: 84px;
+  left: 28px;
+}
+
+/* Bootstrap Modal Harmonization */
+.modal-content {
+  background: var(--bg-elevated);
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  box-shadow: var(--shadow-modal);
+}
+
+.modal-header,
+.modal-footer {
+  border-color: var(--line);
+}
+
+[data-theme="dark"] .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+[data-theme="light"] .btn-close {
+  filter: none;
+}
+
+.text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* ==========================================================================
+   8. RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1120px) {
+  .ns-nav {
+    display: none;
+  }
+
+  .ns-nav.is-open {
+    display: flex;
+    position: fixed;
+    top: 72px;
+    left: 16px;
+    right: 16px;
+    flex-direction: column;
+    align-items: stretch;
+    border-radius: 8px;
+    padding: 12px;
+    max-height: calc(100vh - 96px);
+    overflow-y: auto;
+    z-index: 1075;
+  }
+
+  .ns-nav.is-open .ns-nav-dd-menu {
+    position: static;
+    transform: none;
+    display: none;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    margin-top: 6px;
+    box-shadow: none;
+  }
+
+  .ns-nav.is-open .ns-nav-dd.is-open .ns-nav-dd-menu {
+    display: block;
+  }
+
+  .ns-mobile-toggle {
+    display: grid;
+  }
+
+  .ns-index-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ns-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ns-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 767px) {
+  .ns-header {
+    padding: 14px 16px;
+  }
+
+  .ns-brand-sub {
+    display: none;
+  }
+
+  .ns-header-actions .ns-contact-top {
+    display: none;
+  }
+
+  .ns-tunnel-hud-bottom {
+    left: 16px;
+    right: 48px;
+    bottom: 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .ns-scrub-rail {
+    right: 10px;
+    gap: 8px;
+  }
+
+  .ns-scrub-label {
+    display: none;
+  }
+
+  .ns-index-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ns-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ns-cookie-banner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 999px;
+}

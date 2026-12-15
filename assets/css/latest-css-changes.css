@@ -1,0 +1,91 @@
+/* ==========================================================================
+   PRISMA AI — Latest UI Refinements (Standalone Stylesheet)
+   Date: 2026-12-15
+   Scope:
+     1) Phone/Mobile Header Open: Lock background page scroll while allowing
+        smooth scrolling inside the open mobile navigation drawer & accordions.
+     2) Legal Navigation (.legal-nav / .legal-nav-pills): Enable smooth
+        horizontal scroll on phone screens while visually hiding scrollbars.
+   Note: Desktop & tablet layouts (> 1180px / > 768px) remain completely unchanged.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. PHONE / MOBILE HEADER OPEN — STOP BACKGROUND PAGE SCROLLING (<= 1180px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1180px) {
+  /* Lock both <html> and <body> when header menu is open (JS class + pure CSS :has) */
+  html.mobile-nav-locked,
+  html:has(#siteHeader .nav-links.nav-open) {
+    overflow: hidden !important;
+    overscroll-behavior: none !important;
+    height: 100% !important;
+  }
+
+  body:has(#siteHeader .nav-links.nav-open) {
+    overflow: hidden !important;
+    overscroll-behavior: none !important;
+    height: 100% !important;
+    touch-action: none;
+  }
+
+  body.mobile-nav-locked {
+    overflow: hidden !important;
+    overscroll-behavior: none !important;
+    position: fixed !important;
+    left: 0;
+    right: 0;
+    width: 100% !important;
+    top: calc(-1 * var(--mobile-scroll-y, 0px));
+    touch-action: none;
+  }
+
+  /* Keep open mobile header drawer itself scrollable and isolated from background */
+  .global-header .nav-links.nav-open {
+    overscroll-behavior: contain !important;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y !important;
+  }
+
+  .global-header .nav-dropdown.dropdown-open .mobile-collapse-inner {
+    overscroll-behavior: contain !important;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. LEGAL NAVIGATION BUTTONS — HORIZONTAL SCROLL & HIDDEN SCROLLBAR (<= 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .legal-nav,
+  .legal-nav-pills {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    scroll-behavior: smooth;
+    /* Hide scrollbar across Firefox, IE/Edge Legacy, and WebKit/Chromium */
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  .legal-nav::-webkit-scrollbar,
+  .legal-nav-pills::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    background: transparent !important;
+  }
+
+  .legal-nav a,
+  .legal-nav-pills a {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+  }
+}

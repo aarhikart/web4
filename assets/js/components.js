@@ -336,6 +336,8 @@
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
             <a href="consent-notice.html">Consent Notice</a>
+            <!-- Cookie Consent Settings Trigger -->
+            <a href="#cookie-settings" data-open-cookie-settings>Cookie Settings</a>
           </div>
 
           <div>
@@ -399,8 +401,28 @@
       }
     }
 
+    // Mobile background scroll lock helpers (prevents background UI scrolling while header is open)
+    let lockedScrollY = 0;
+
+    function lockMobileScroll() {
+      if (window.innerWidth > 1180 || document.body.classList.contains('mobile-nav-locked')) return;
+      lockedScrollY = window.scrollY || window.pageYOffset || 0;
+      document.documentElement.style.setProperty('--mobile-scroll-y', `${lockedScrollY}px`);
+      document.documentElement.classList.add('mobile-nav-locked');
+      document.body.classList.add('mobile-nav-locked');
+    }
+
+    function unlockMobileScroll() {
+      if (!document.body.classList.contains('mobile-nav-locked')) return;
+      document.documentElement.classList.remove('mobile-nav-locked');
+      document.body.classList.remove('mobile-nav-locked');
+      document.documentElement.style.removeProperty('--mobile-scroll-y');
+      window.scrollTo(0, lockedScrollY);
+    }
+
     function closeAll() {
       if (nav) nav.classList.remove('nav-open');
+      unlockMobileScroll();
       if (menuBtn) {
         menuBtn.setAttribute('aria-expanded', 'false');
         menuBtn.innerHTML = MENU_SVG;
@@ -417,10 +439,17 @@
     if (menuBtn && nav) {
       menuBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const isOpen = nav.classList.toggle('nav-open');
-        menuBtn.setAttribute('aria-expanded', String(isOpen));
-        menuBtn.innerHTML = isOpen ? CLOSE_SVG : MENU_SVG;
-        if (!isOpen) {
+        const willOpen = !nav.classList.contains('nav-open');
+        if (willOpen) {
+          lockMobileScroll();
+          nav.classList.add('nav-open');
+        } else {
+          nav.classList.remove('nav-open');
+          unlockMobileScroll();
+        }
+        menuBtn.setAttribute('aria-expanded', String(willOpen));
+        menuBtn.innerHTML = willOpen ? CLOSE_SVG : MENU_SVG;
+        if (!willOpen) {
           dropdowns.forEach((dd) => {
             dd.classList.remove('dropdown-open');
             const btn = dd.querySelector('.dropdown-toggle-btn');
@@ -429,6 +458,11 @@
         }
       });
     }
+
+    // Unlock scroll automatically if viewport resizes above mobile breakpoint
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 1180) closeAll();
+    });
 
     // Click-only dropdown toggle on chevron icon (Never opens on hover)
     dropdowns.forEach((dd) => {

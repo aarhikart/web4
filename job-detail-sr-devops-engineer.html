@@ -16,9 +16,13 @@
   <link rel="stylesheet" href="assets/css/animations.css" />
   <!-- New Collapsible Header CSS -->
   <link rel="stylesheet" href="assets/css/header.css" />
+  <!-- Cookie Consent CSS -->
+  <link rel="stylesheet" href="assets/css/cookies.css" />
   
   <!-- Dedicated Standalone Job Detail Styles (No edits to old CSS) -->
   <link rel="stylesheet" href="assets/css/job-detail.css" />
+  <!-- Latest Mobile Scroll Lock & Legal Nav Refinements (2026-12-15) -->
+  <link rel="stylesheet" href="assets/css/latest-css-changes.css" />
 </head>
 <body data-page="jobs">
   <div id="global-header"></div>
@@ -55,11 +59,11 @@
           </div>
           <div class="jd-meta-item">
             <i class="bi bi-clock-history"></i>
-            <span>Experience: <strong id="jdMetaExperience">6 - 9 Years</strong></span>
+            <span>Experience: <strong id="jdMetaExperience">4 - 9 Years</strong></span>
           </div>
           <div class="jd-meta-item">
             <i class="bi bi-diagram-3-fill"></i>
-            <span>Department: <strong id="jdMetaDepartment">Core Platform &amp; AI Infrastructure</strong></span>
+            <span>Department: <strong id="jdMetaDepartment">Engineering &amp; MLOps Infrastructure</strong></span>
           </div>
         </div>
 
@@ -95,13 +99,13 @@
             </div>
             <div class="jd-prose" id="jdOverviewContent">
               <p>
-                Prisma AI is seeking an exceptional <strong>Senior DevOps Engineer</strong> to own and scale the foundational infrastructure powering our world-class visual AI and cognitive neural platforms.
+                Prisma AI is seeking a <strong>Sr. DevOps Engineer</strong> at our Andheri East, Mumbai office to provide deep expertise in steering scalability and stability improvements early in the machine learning development life cycle.
               </p>
               <p>
-                In this pivotal role, you will collaborate with our Deep Learning, Computer Vision, and Enterprise Software Engineering teams to design, deploy, and optimize scalable, highly available systems for mission-critical applications including airport biometrics, smart highway surveillance, banking authentication, and secure access vaults.
+                You will architect solutions for ML-specific needs including deployment, systems architecture, and automation to ensure reliability and simplify workflows for Deep Learning Engineers.
               </p>
               <p>
-                You will lead container orchestration across Kubernetes clusters, establish automated zero-downtime CI/CD workflows, manage high-throughput MLOps pipelines (GPU model serving and inference acceleration), and enforce strict DevSecOps standards.
+                In addition, you will build, test, and maintain container orchestration infrastructure using Docker and Kubernetes, manage CI/CD pipelines across multiple applications, and host RESTful/Flask APIs in Linux, Ubuntu, and Windows environments.
               </p>
             </div>
           </article>
@@ -208,23 +212,23 @@
               </div>
               <div class="jd-spec-row">
                 <span class="jd-spec-label"><i class="bi bi-diagram-3"></i> Department</span>
-                <span class="jd-spec-value" id="jdSideDept">Core Platform</span>
+                <span class="jd-spec-value" id="jdSideDept">Engineering &amp; MLOps Infrastructure</span>
               </div>
               <div class="jd-spec-row">
                 <span class="jd-spec-label"><i class="bi bi-geo-alt"></i> Location</span>
-                <span class="jd-spec-value" id="jdSideLoc">Mumbai, India</span>
+                <span class="jd-spec-value" id="jdSideLoc">Andheri East, Mumbai</span>
               </div>
               <div class="jd-spec-row">
                 <span class="jd-spec-label"><i class="bi bi-clock"></i> Employment</span>
-                <span class="jd-spec-value" id="jdSideType">Full-Time</span>
+                <span class="jd-spec-value" id="jdSideType">Full-Time, Permanent</span>
               </div>
               <div class="jd-spec-row">
                 <span class="jd-spec-label"><i class="bi bi-award"></i> Experience</span>
-                <span class="jd-spec-value" id="jdSideExp">6 - 9 Years</span>
+                <span class="jd-spec-value" id="jdSideExp">4 - 9 Years</span>
               </div>
               <div class="jd-spec-row">
-                <span class="jd-spec-label"><i class="bi bi-cash-stack"></i> Compensation</span>
-                <span class="jd-spec-value" id="jdSideSalary">Competitive</span>
+                <span class="jd-spec-label"><i class="bi bi-building"></i> Work Mode</span>
+                <span class="jd-spec-value" id="jdSideWorkMode">On-site (Work from Office)</span>
               </div>
             </div>
 
@@ -348,8 +352,8 @@
                 </label>
                 <select id="applyExp" name="experience" class="jd-select">
                   <option value="0-2">0 - 2 Years</option>
-                  <option value="2-5">2 - 5 Years</option>
-                  <option value="6-9" selected>6 - 9 Years (Recommended for Sr. DevOps)</option>
+                  <option value="2-5">2 - 4 Years</option>
+                  <option value="4-9" selected>4 - 9 Years</option>
                   <option value="10+">10+ Years</option>
                 </select>
               </div>
@@ -439,19 +443,19 @@
           <div class="jd-success-details">
             <div>
               <span>Candidate:</span>
-              <strong id="jdSuccessCandidate">John Doe</strong>
+              <strong id="jdSuccessCandidate">—</strong>
             </div>
             <div>
               <span>Position:</span>
-              <strong id="jdSuccessRole">Sr. DevOps Engineer</strong>
+              <strong id="jdSuccessRole">—</strong>
             </div>
             <div>
               <span>Email:</span>
-              <strong id="jdSuccessEmail">name@domain.com</strong>
+              <strong id="jdSuccessEmail">—</strong>
             </div>
             <div>
               <span>Application ID:</span>
-              <strong id="jdSuccessAppId">PRISMA-APP-83921</strong>
+              <strong id="jdSuccessAppId">—</strong>
             </div>
           </div>
 
@@ -478,6 +482,8 @@
   <!-- Global Dependencies -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/components.js"></script>
+  <!-- Cookie Consent JS -->
+  <script src="assets/js/cookies.js"></script>
   
   <!-- Dedicated Standalone Job Detail Controller (No edits to old JS) -->
   <script src="assets/js/job-detail.js"></script>

@@ -1,0 +1,107 @@
+================================================================================
+PRISMA AI - COOKIE CONSENT SYSTEM CHANGE LOG (NOTEPAD SUMMARY)
+================================================================================
+
+Overview:
+- Implemented a standalone Cookie Consent Management System matching the
+  Categories / Services / About workflow used by the Wix Usercentrics plugin
+  on https://www.prisma.ai/, styled in Prisma AI's Dark & Light theme.
+- Kept all cookie styles and logic in separate dedicated files without modifying
+  main.css, animations.css, header.css, or any other existing CSS files.
+
+--------------------------------------------------------------------------------
+1. NEW FILES CREATED
+--------------------------------------------------------------------------------
+
+[1] assets/css/cookies.css  (Total lines: 673)
+    - Lines 1-42    : Theme tokens (--ck-*) supporting both Dark and Light modes.
+    - Lines 44-126  : First-visit bottom cookie banner (.prisma-cookie-banner).
+    - Lines 128-171 : Shared action buttons (.ck-btn, .ck-btn-primary,
+                      .ck-btn-secondary).
+    - Lines 173-209 : Floating bottom-left Cookie Settings re-open badge
+                      (.prisma-cookie-fab).
+    - Lines 211-598 : 3-tab Preferences Modal (.prisma-cookie-modal-backdrop):
+                      - Lines 251-325 : Modal header + Categories/Services/About
+                        tabs.
+                      - Lines 327-481 : Expandable Category & Service accordion
+                        rows and sub-service details.
+                      - Lines 483-539 : Toggle switches (.ck-switch / .ck-slider).
+                      - Lines 541-598 : About prose + Save Settings / Deny /
+                        Accept All action footer.
+    - Lines 600-673 : Mobile & tablet responsive rules (<=768px).
+
+[2] assets/js/cookies.js  (Total lines: 624)
+    - Lines 10-19   : Configuration (USERCENTRICS_SETTINGS_ID optional bridge,
+                      COOKIE_NAME='prisma_cookie_consent', 180-day expiry).
+    - Lines 44-110  : COOKIE_CATEGORIES definition matching live site:
+                      - Essential (4) [Required / Locked ON]
+                      - Functional (2) [Toggleable]
+                      - Analytical (1) [Toggleable]
+    - Lines 112-177 : First-party cookie + localStorage persistence helpers.
+    - Lines 179-216 : Third-party script gating engine:
+                      Activates <script type="text/plain" data-cookie-category="...">
+                      only after user grants consent for that category.
+    - Lines 218-413 : Dynamic UI builders for Banner, FAB, and 3-tab Modal.
+    - Lines 415-617 : Event wiring, tab switching, toggle synchronization,
+                      [data-open-cookie-settings] click handler, and public
+                      window.PrismaCookieConsent API.
+
+[3] COOKIE-CHANGES.txt / COOKIE-CHANGES.md
+    - Integration guide and line-by-line Notepad change log.
+
+--------------------------------------------------------------------------------
+2. EXISTING FILES MODIFIED
+--------------------------------------------------------------------------------
+
+[1] assets/js/components.js  (Total lines: 784)
+    - Lines 339-340 : Added "Cookie Settings" trigger link inside footer
+                      OTHER LINKS column:
+                      <!-- Cookie Consent Settings Trigger -->
+                      <a href="#cookie-settings" data-open-cookie-settings>Cookie Settings</a>
+
+[2] All 39 Existing HTML Files
+    Added in <head> right after header.css:
+      <!-- Cookie Consent CSS -->
+      <link rel="stylesheet" href="assets/css/cookies.css" />
+    Added before </body> right after components.js:
+      <!-- Cookie Consent JS -->
+      <script src="assets/js/cookies.js"></script>
+
+    Line numbers for cookies.css / cookies.js:
+    - Line 16 / Line 799 : about.html
+    - Line 16 / Line 757 : articles.html
+    - Line 16 / Line 505 : blogs.html
+    - Line 16 / Line 593 : case-studies.html
+    - Line 16 / Line 230 : contact.html
+    - Line 16 / Line 579 : core-algorithm.html
+    - Line 16 / Line 215 : gryfas.html
+    - Line 16 / Line 190 : gryscan.html
+    - Line 16 / Line 227 : grysec.html
+    - Line 16 / Line 672 : index.html
+    - Line 16 / Line 589 : industries.html
+    - Line 16 / Line 700 : jobs.html
+    - Line 16 / Line 111 : legal.html
+    - Line 16 / Line 379 : press-releases.html
+    - Line 16 / Line 272 : products.html
+    - Line 16 / Line 239 : veri5.html
+    - Line 16 / Line 260-373 : all 16 blog-*.html pages
+    - Line 19 / Line 51-127 : consent-notice.html, disclaimer.html,
+      important-notice.html, privacy-policy.html, terms-and-conditions.html
+    - Line 20 / Line 484 & 574 : job-detail-sr-devops-engineer.html, job-detail.html
+
+--------------------------------------------------------------------------------
+3. HOW TO GATE ANALYTICS / TRACKING SCRIPTS
+--------------------------------------------------------------------------------
+Whenever you add Google Analytics or any tracking script to an HTML page, change
+type="text/javascript" to type="text/plain" and add data-cookie-category="analytical":
+
+  <script type="text/plain" data-cookie-category="analytical" async
+          src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+
+It will stay blocked until the visitor clicks "Accept All" or enables Analytical
+in "Save Settings".
+
+Optional: If you want to connect your paid Usercentrics CMP account directly,
+set USERCENTRICS_SETTINGS_ID = 'YOUR_SETTINGS_ID' on line 15 of assets/js/cookies.js.
+
+================================================================================

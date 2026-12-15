@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Details | Careers at Prisma AI</title>
+  <meta name="description" content="Explore detailed job description, responsibilities, qualifications, and apply directly for open roles at Prisma AI." />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem('prisma_theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', saved);
+    })();
+  </script>
+  <style>
+    .jd-tech-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--text);
+      margin: 0 6px 6px 0;
+    }
+    .jd-dropzone {
+      border: 1.5px dashed var(--line-strong);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+      cursor: pointer;
+      background: var(--bg);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .jd-dropzone.dragover,
+    .jd-dropzone:hover {
+      border-color: var(--text);
+      background: var(--pill-hover);
+    }
+    .jd-file-preview {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+    }
+    .jd-file-preview.active { display: flex; }
+    .jd-tech-card, .jd-related-item {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+    }
+    .jd-related-item h5 { font-size: 14px; margin: 0; font-weight: 600; color: var(--text); }
+    .jd-related-item span { font-family: var(--mono); font-size: 11px; color: var(--text-muted); }
+    .jd-related-item:hover { border-color: var(--line-strong); }
+    .jd-toast {
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      font-family: var(--mono);
+      font-size: 11px;
+      margin-top: 8px;
+      box-shadow: var(--shadow-modal);
+    }
+    .jd-toast-container {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 1200;
+    }
+  </style>
+</head>
+<body class="ns-inner-page" data-page="jobs">
+
+  <div id="global-header"></div>
+
+  <main class="ns-main">
+    <!-- 01 · ROLE HERO -->
+    <section class="ns-hero">
+      <div class="ns-container">
+        <div class="font-mono small text-muted mb-3">
+          <a href="jobs.html" class="text-decoration-underline">Careers</a> / <span id="jdBreadcrumbCurrent">Sr. DevOps Engineer</span>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-4">
+          <div style="max-width: 780px;">
+            <span id="jdHeroBadge" class="ns-eyebrow"><i></i> FULL-TIME · ON-SITE</span>
+            <h1 id="jdHeroTitle" class="ns-display-title mb-3">Sr. DevOps Engineer</h1>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="ns-pill-btn"><i class="bi bi-geo-alt me-1"></i><span id="jdMetaLocation">Andheri East, Mumbai</span></span>
+              <span class="ns-pill-btn"><i class="bi bi-briefcase me-1"></i><span id="jdMetaType">Full-Time</span></span>
+              <span class="ns-pill-btn"><i class="bi bi-clock-history me-1"></i><span id="jdMetaExperience">5+ Years</span></span>
+              <span class="ns-pill-btn"><i class="bi bi-diagram-3 me-1"></i><span id="jdMetaDepartment">Cloud &amp; Infrastructure</span></span>
+            </div>
+          </div>
+
+          <div class="d-flex gap-2">
+            <button type="button" class="ns-btn" data-bs-toggle="modal" data-bs-target="#jobApplyModal">
+              Apply Job <i class="bi bi-arrow-right"></i>
+            </button>
+            <a href="jobs.html#open-positions" class="ns-btn ns-btn-outline">All Roles</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · DETAILS & SIDEBAR -->
+    <section class="ns-section border-bottom-0">
+      <div class="ns-container">
+        <div class="row g-5">
+          <!-- Main Body -->
+          <div class="col-lg-8">
+            <div class="ns-card p-4 mb-4">
+              <span class="ns-eyebrow mb-2"><i></i> 01 // ROLE OVERVIEW</span>
+              <div id="jdOverviewContent" class="small" style="color: var(--text-muted); line-height: 1.8;"></div>
+            </div>
+
+            <div class="ns-card p-4 mb-4">
+              <span class="ns-eyebrow mb-2"><i></i> 02 // KEY RESPONSIBILITIES</span>
+              <ul id="jdResponsibilitiesList" class="ps-3 mb-0 small" style="color: var(--text-muted); line-height: 1.85;"></ul>
+            </div>
+
+            <div class="ns-card p-4 mb-4">
+              <span class="ns-eyebrow mb-2"><i></i> 03 // QUALIFICATIONS &amp; SKILLS</span>
+              <ul id="jdQualificationsList" class="ps-3 mb-0 small" style="color: var(--text-muted); line-height: 1.85;"></ul>
+            </div>
+
+            <div class="ns-card p-4 mb-4" id="jdNiceToHaveCard">
+              <span class="ns-eyebrow mb-2"><i></i> 04 // GOOD TO HAVE</span>
+              <ul id="jdNiceToHaveList" class="ps-3 mb-0 small" style="color: var(--text-muted); line-height: 1.85;"></ul>
+            </div>
+
+            <div class="ns-card p-4">
+              <span class="ns-eyebrow mb-2"><i></i> 05 // TOOLS &amp; ECOSYSTEM</span>
+              <div id="jdTechGrid"></div>
+            </div>
+          </div>
+
+          <!-- Sidebar -->
+          <div class="col-lg-4">
+            <div class="ns-card p-4 mb-4">
+              <span class="ns-eyebrow mb-2"><i></i> ROLE SUMMARY</span>
+              <div class="ns-spec-table mb-4">
+                <div class="ns-spec-row"><span class="ns-spec-key">ROLE</span><span id="jdSideRole" class="ns-spec-val"></span></div>
+                <div class="ns-spec-row"><span class="ns-spec-key">DEPARTMENT</span><span id="jdSideDept" class="ns-spec-val"></span></div>
+                <div class="ns-spec-row"><span class="ns-spec-key">LOCATION</span><span id="jdSideLoc" class="ns-spec-val"></span></div>
+                <div class="ns-spec-row"><span class="ns-spec-key">TYPE</span><span id="jdSideType" class="ns-spec-val"></span></div>
+                <div class="ns-spec-row"><span class="ns-spec-key">EXPERIENCE</span><span id="jdSideExp" class="ns-spec-val"></span></div>
+                <div class="ns-spec-row"><span class="ns-spec-key">WORK MODE</span><span id="jdSideWorkMode" class="ns-spec-val"></span></div>
+                <div class="ns-spec-row border-bottom-0 pb-0"><span class="ns-spec-key">HR DESK</span><span class="ns-spec-val"><a id="jdSideHrEmail" href="mailto:hr@prisma.ai">hr@prisma.ai</a></span></div>
+              </div>
+
+              <button type="button" class="ns-btn w-100 mb-3" data-bs-toggle="modal" data-bs-target="#jobApplyModal">
+                Apply For This Role <i class="bi bi-arrow-right"></i>
+              </button>
+
+              <div class="d-flex gap-2 justify-content-center">
+                <button type="button" id="jdShareCopyBtn" class="ns-pill-btn" title="Copy role link"><i class="bi bi-link-45deg"></i></button>
+                <a id="jdShareLinkedInBtn" href="#" target="_blank" rel="noopener noreferrer" class="ns-pill-btn" title="Share on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a id="jdShareTwitterBtn" href="#" target="_blank" rel="noopener noreferrer" class="ns-pill-btn" title="Share on X"><i class="bi bi-twitter-x"></i></a>
+                <a id="jdShareWhatsAppBtn" href="#" target="_blank" rel="noopener noreferrer" class="ns-pill-btn" title="Share on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+              </div>
+            </div>
+
+            <div class="ns-card p-4">
+              <span class="ns-eyebrow mb-2"><i></i> OTHER OPEN ROLES</span>
+              <div id="jdRelatedJobsList" class="d-flex flex-column gap-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- APPLY MODAL -->
+  <div class="modal fade" id="jobApplyModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span class="ns-eyebrow mb-1"><i></i> PRISMA AI CAREERS</span>
+            <h5 class="modal-title mb-0">Apply Now</h5>
+            <div id="jdModalRoleSubtitle" class="font-mono small text-muted"></div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body p-4">
+          <div id="jdModalFormView">
+            <form id="jobApplyForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="ns-form-label" for="applyFirstName">First Name *</label>
+                  <input type="text" id="applyFirstName" class="ns-form-control" required placeholder="First name" />
+                </div>
+                <div class="col-md-6">
+                  <label class="ns-form-label" for="applyLastName">Last Name *</label>
+                  <input type="text" id="applyLastName" class="ns-form-control" required placeholder="Last name" />
+                </div>
+                <div class="col-md-6">
+                  <label class="ns-form-label" for="applyEmail">Email Address *</label>
+                  <input type="email" id="applyEmail" class="ns-form-control" required placeholder="you@email.com" />
+                </div>
+                <div class="col-md-6">
+                  <label class="ns-form-label" for="applyPhone">Phone Number *</label>
+                  <input type="tel" id="applyPhone" class="ns-form-control" required placeholder="+91 98..." />
+                </div>
+                <div class="col-md-6">
+                  <label class="ns-form-label" for="applyJobRole">Applying Role</label>
+                  <select id="applyJobRole" class="ns-form-select"></select>
+                </div>
+                <div class="col-md-6">
+                  <label class="ns-form-label" for="applyExp">Experience (Years)</label>
+                  <input type="text" id="applyExp" class="ns-form-control" placeholder="e.g. 5 Years" />
+                </div>
+                <div class="col-12">
+                  <label class="ns-form-label">Upload Resume * (PDF, DOC, DOCX · Max 5MB)</label>
+                  <label for="applyResume" id="jdDropzone" class="jd-dropzone d-block">
+                    <i class="bi bi-cloud-upload fs-3 d-block mb-1"></i>
+                    <strong class="d-block small">Drag &amp; drop resume or click to browse</strong>
+                    <span class="font-mono small text-muted">PDF, DOC, DOCX up to 10MB</span>
+                    <input type="file" id="applyResume" class="d-none" accept=".pdf,.doc,.docx" />
+                  </label>
+                  <div id="jdFileSelected" class="jd-file-preview mt-2">
+                    <div>
+                      <strong id="jdFileName" class="small d-block"></strong>
+                      <span id="jdFileSize" class="font-mono small text-muted"></span>
+                    </div>
+                    <button type="button" id="jdFileRemove" class="ns-pill-btn"><i class="bi bi-trash"></i></button>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="applyConsent" required />
+                    <label class="form-check-label small text-muted" for="applyConsent">
+                      I consent to Prisma AI processing my application data. <a href="consent-notice.html" class="text-decoration-underline">Read Consent Notice</a>
+                    </label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" id="applySubmitBtn" class="ns-btn w-100">Submit Application <i class="bi bi-arrow-right"></i></button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div id="jdModalSuccessView" class="text-center py-4" style="display: none;">
+            <i class="bi bi-check-circle fs-1 d-block mb-2"></i>
+            <h4 class="mb-2">Application Submitted!</h4>
+            <p class="small text-muted mb-3">
+              Thank you <strong id="jdSuccessCandidate"></strong>! Your application for <strong id="jdSuccessRole"></strong> has been logged. Confirmation sent to <strong id="jdSuccessEmail"></strong>.
+            </p>
+            <div class="font-mono small mb-4">REFERENCE: <strong id="jdSuccessAppId"></strong></div>
+            <div class="d-flex justify-content-center gap-2">
+              <a id="jdFallbackMailLink" href="mailto:hr@prisma.ai" class="ns-btn">Open Email Client</a>
+              <button type="button" class="ns-btn ns-btn-outline" data-bs-dismiss="modal">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="jdToastContainer" class="jd-toast-container"></div>
+  <div id="global-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/job-detail.js"></script>
+</body>
+</html>

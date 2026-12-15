@@ -1,0 +1,107 @@
+================================================================================
+PRISMA AI (OLD PROJECT) - LATEST UI & CSS CHANGES LOG
+Date: December 15, 2026 (2026-12-15)
+================================================================================
+
+Summary of Changes:
+1) Stopped background page scrolling on phone/mobile screens (<= 1180px) while
+   the header mobile menu drawer (.nav-links.nav-open) is open, while keeping
+   scrolling smooth inside the mobile drawer and dropdown accordions.
+2) Enabled horizontal touch scrolling on phone screens (<= 768px) for legal
+   navigation buttons (.legal-nav and .legal-nav-pills) while hiding the
+   scrollbar completely across browsers.
+3) Isolated all new CSS into a separate file:
+     assets/css/latest-css-changes.css
+   Existing CSS files (main.css, header.css, legal-pages.css, animations.css,
+   cookies.css, etc.) and desktop/tablet screens were NOT altered.
+   New project folder prisma.ai-2/ was NOT modified.
+
+--------------------------------------------------------------------------------
+1. NEW FILES CREATED
+--------------------------------------------------------------------------------
+
+[1] assets/css/latest-css-changes.css  (Total lines: 91)
+    - Lines 1-10   : Header comments and scope documentation (Date: 2026-12-15).
+    - Lines 15-54  : Mobile Header Open Background Scroll Lock (@media max-width: 1180px):
+                     * Lines 17-22 : Locks <html> overflow and overscroll-behavior
+                                     via html.mobile-nav-locked & html:has(#siteHeader .nav-links.nav-open).
+                     * Lines 24-40 : Locks <body> scroll (overflow: hidden,
+                                     overscroll-behavior: none, touch-action: none, and
+                                     iOS-safe position: fixed preserving --mobile-scroll-y).
+                     * Lines 43-53 : Keeps .global-header .nav-links.nav-open and
+                                     .mobile-collapse-inner scrollable internally with
+                                     touch-action: pan-y and overscroll-behavior: contain.
+    - Lines 59-91  : Mobile Legal Navigation Horizontal Scroll (@media max-width: 768px):
+                     * Lines 60-76 : Sets .legal-nav and .legal-nav-pills to
+                                     flex-wrap: nowrap, overflow-x: auto,
+                                     -webkit-overflow-scrolling: touch,
+                                     scrollbar-width: none, -ms-overflow-style: none.
+                     * Lines 78-84 : Hides WebKit scrollbar (::-webkit-scrollbar display: none).
+                     * Lines 86-90 : Prevents wrapping/shrinking on .legal-nav a and
+                                     .legal-nav-pills a (flex: 0 0 auto; white-space: nowrap).
+
+[2] LATEST-CSS-CHANGES.txt
+    - This dated Notepad changelog & integration reference.
+
+--------------------------------------------------------------------------------
+2. EXISTING JAVASCRIPT MODIFIED
+--------------------------------------------------------------------------------
+
+[1] assets/js/components.js  (Total lines: 816)
+    - Lines 404-421 : Added lockMobileScroll() and unlockMobileScroll() inside
+                      initHeaderBehavior() to capture window.scrollY into CSS
+                      variable --mobile-scroll-y, add/remove .mobile-nav-locked on
+                      <html> and <body> (for <= 1180px screens), and restore exact
+                      scroll position when the mobile drawer closes.
+    - Lines 423-425 : Updated closeAll() to call unlockMobileScroll().
+    - Lines 439-460 : Updated menuBtn click handler to call lockMobileScroll()
+                      before opening .nav-open and unlockMobileScroll() on close.
+    - Lines 462-465 : Added resize listener to call closeAll() and unlock scroll if
+                      the viewport widens above 1180px.
+
+--------------------------------------------------------------------------------
+3. EXISTING HTML FILES MODIFIED (40 Root HTML Files Linked to latest-css-changes.css)
+--------------------------------------------------------------------------------
+
+Added the stylesheet include right before </head> in all 40 old-project HTML
+pages:
+  <!-- Latest Mobile Scroll Lock & Legal Nav Refinements (2026-12-15) -->
+  <link rel="stylesheet" href="assets/css/latest-css-changes.css" />
+
+Exact File & Line Numbers:
+  - contact.html                                          : Lines 17-18
+  - gryfas.html                                           : Lines 17-18
+  - gryscan.html                                          : Lines 17-18
+  - grysec.html                                           : Lines 17-18
+  - index.html                                            : Lines 17-18
+  - veri5.html                                            : Lines 17-18
+  - about.html                                            : Lines 18-19
+  - articles.html                                         : Lines 18-19
+  - blogs.html                                            : Lines 18-19
+  - core-algorithm.html                                   : Lines 18-19
+  - industries.html                                       : Lines 18-19
+  - legal.html                                            : Lines 18-19
+  - press-releases.html                                   : Lines 18-19
+  - products.html                                         : Lines 18-19
+  - All 16 blog-*.html detail pages                       : Lines 18-19
+  - case-studies.html                                     : Lines 19-20
+  - case-studies-images.html                              : Lines 19-20
+  - jobs.html                                             : Lines 19-20
+  - consent-notice.html                                   : Lines 21-22
+  - disclaimer.html                                       : Lines 21-22
+  - important-notice.html                                 : Lines 21-22
+  - privacy-policy.html                                   : Lines 21-22
+  - terms-and-conditions.html                             : Lines 21-22
+  - job-detail.html                                       : Lines 24-25
+  - job-detail-sr-devops-engineer.html                    : Lines 24-25
+
+--------------------------------------------------------------------------------
+4. HOW TO INTEGRATE INTO AN EXISTING BUILD MANUALLY
+--------------------------------------------------------------------------------
+1) Copy assets/css/latest-css-changes.css into your project's assets/css/ folder.
+2) Include <link rel="stylesheet" href="assets/css/latest-css-changes.css" />
+   right before </head> (after main.css, header.css, and legal-pages.css).
+3) Copy lines 404-465 of assets/js/components.js (lockMobileScroll, unlockMobileScroll,
+   updated closeAll, menuBtn handler, and resize unlock) so mobile background
+   scroll position is preserved even on iOS Safari.
+================================================================================

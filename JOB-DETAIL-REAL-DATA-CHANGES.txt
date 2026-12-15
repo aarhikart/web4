@@ -1,0 +1,114 @@
+================================================================================
+PRISMA AI - REAL JOB DETAIL DATA & CLEANUP CHANGE LOG (NOTEPAD SUMMARY)
+================================================================================
+
+Overview:
+- Replaced all dummy/placeholder job descriptions, invented tech tools, and
+  placeholder compensation text with authentic role data from Prisma AI's live
+  career pages (https://www.prisma.ai/career):
+    1) https://www.prisma.ai/career/sr-devops-engineer
+    2) https://www.prisma.ai/career/dot-net-developer
+    3) https://www.prisma.ai/career/machine-learning-developer
+    4) https://www.prisma.ai/career/executive-assistant-(ea)
+    5) https://www.prisma.ai/career/video-editor
+    6) https://www.prisma.ai/career/senior-it-support
+- Removed non-existent "Technology Architect" dummy role from jobs.html and
+  assets/js/job-detail.js.
+- Kept all existing CSS (job-detail.css, main.css, animations.css, header.css,
+  cookies.css) untouched.
+
+--------------------------------------------------------------------------------
+1. MODIFIED FILES & EXACT LINE NUMBERS
+--------------------------------------------------------------------------------
+
+[1] assets/js/job-detail.js  (Total lines: 811)
+    - Lines 12-246  : Replaced PRISMA_JOBS with real data for all 6 active roles:
+                      - Lines 13-52   : 'sr-devops-engineer'
+                        (4 - 9 Years, Andheri East Mumbai, MLOps scalability,
+                        Docker/Kubernetes, CI/CD, Flask/Nginx/Gunicorn/Apache/IIS,
+                        MySQL/PostgreSQL, Git, Linux/Ubuntu/Windows)
+                      - Lines 54-92   : 'dot-net-developer'
+                        (2 - 4 Years, Mumbai, .NET Core, ASP.NET MVC, C#, HTML5,
+                        CSS3, JS/jQuery/Bootstrap, Web API, WPF/WCF, SQL Server,
+                        MySQL, PostgreSQL, Docker)
+                      - Lines 94-130  : 'machine-learning-developer'
+                        (2 - 4 Years, Mumbai, Python, PyTorch, TensorFlow,
+                        OpenCV, Computer Vision, ML prototype-to-production,
+                        Docker, AWS/Azure)
+                      - Lines 132-169 : 'executive-assistant-(ea)'
+                        (2 - 6 Years, Mumbai, CMD/CEO calendar, stakeholder
+                        coordination, travel/logistics, expense & MIS reports,
+                        correspondence, office administration, Graduate/MBA pref.)
+                      - Lines 171-208 : 'video-editor'
+                        (2 - 4 Years, Mumbai, HD editing, Adobe Premiere Pro,
+                        AI-based video editing tools, color correction, sound,
+                        web/social optimization, After Effects nice-to-have)
+                      - Lines 210-245 : 'senior-it-support'
+                        (5+ Years, Andheri East Mumbai, Mon-Fri 09:30-18:30,
+                        L1/L2 SLA support, Active Directory/GPO/DNS/DHCP/LDAP,
+                        LAN/WAN/Wi-Fi/VPN/firewalls, Windows & Linux servers)
+    - Lines 249-259 : Added ROLE_ALIASES ('executive-assistant' ->
+                      'executive-assistant-(ea)') + resolveRoleKey() so both
+                      slug formats resolve cleanly without duplicating roles.
+    - Lines 377-395 : Updated sidebar mapping:
+                      - #jdSideLoc displays job.shortLocation (e.g. "Andheri East,
+                        Mumbai" instead of truncated string).
+                      - #jdSideWorkMode displays real On-site / schedule info
+                        instead of dummy salary/compensation claims.
+                      - #jdRelatedJobsList renders all 5 other real roles.
+    - Lines 430-443 : Added syncModalForRole() so opening or switching roles in
+                      the Apply popup automatically updates the modal subtitle
+                      and selects the matching experience range (#applyExp).
+
+[2] job-detail.html  (Total lines: 579)
+    - Lines 68-75   : Updated fallback Hero Experience ("4 - 9 Years") &
+                      Department ("Engineering & MLOps Infrastructure").
+    - Lines 112-122 : Updated fallback #jdOverviewContent to real Sr. DevOps
+                      Engineer overview.
+    - Lines 299-319 : Updated sidebar Job Summary fallback values and changed
+                      dummy "Compensation / Competitive" row to "Work Mode"
+                      (#jdSideWorkMode: "On-site (Work from Office)").
+    - Lines 441-446 : Removed dummy "(Recommended for Sr. DevOps)" label from
+                      #applyExp options ("0 - 2 Years", "2 - 4 Years",
+                      "4 - 9 Years", "10+ Years").
+    - Lines 531-548 : Replaced dummy success screen placeholders ("John Doe",
+                      "name@domain.com", "PRISMA-APP-83921") with clean "—".
+
+[3] job-detail-sr-devops-engineer.html  (Total lines: 489)
+    - Lines 58-65   : Updated fallback Hero Experience ("4 - 9 Years") &
+                      Department ("Engineering & MLOps Infrastructure").
+    - Lines 98-108  : Updated fallback #jdOverviewContent to real Sr. DevOps
+                      Engineer overview.
+    - Lines 211-231 : Updated sidebar Job Summary fallback values and changed
+                      dummy "Compensation / Competitive" row to "Work Mode"
+                      (#jdSideWorkMode).
+    - Lines 351-356 : Cleaned #applyExp experience select options.
+    - Lines 441-458 : Replaced dummy success screen placeholders with "—".
+
+[4] jobs.html  (Total lines: 699)
+    - Lines 626-662 : Updated Open Positions list to match the exact 6 active
+                      roles from https://www.prisma.ai/career:
+                        01 -> Sr. DevOps Engineer (Andheri East, Mumbai)
+                              -> job-detail.html?role=sr-devops-engineer
+                        02 -> Dot Net Developer (Mumbai)
+                              -> job-detail.html?role=dot-net-developer
+                        03 -> Machine Learning Developer (Mumbai)
+                              -> job-detail.html?role=machine-learning-developer
+                        04 -> Executive Assistant (EA) (Mumbai)
+                              -> job-detail.html?role=executive-assistant-(ea)
+                        05 -> Video Editor (Mumbai)
+                              -> job-detail.html?role=video-editor
+                        06 -> Senior IT Support (Andheri East, Mumbai)
+                              -> job-detail.html?role=senior-it-support
+
+--------------------------------------------------------------------------------
+2. DIRECT URLS FOR ALL 6 REAL ROLES
+--------------------------------------------------------------------------------
+- job-detail.html?role=sr-devops-engineer
+- job-detail.html?role=dot-net-developer
+- job-detail.html?role=machine-learning-developer
+- job-detail.html?role=executive-assistant-(ea)
+- job-detail.html?role=video-editor
+- job-detail.html?role=senior-it-support
+
+================================================================================
