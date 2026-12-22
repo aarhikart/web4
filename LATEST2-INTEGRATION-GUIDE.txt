@@ -1,0 +1,77 @@
+================================================================================
+PRISMA AI - LATEST2 FIXES: FOOTER NAVIGATION & THEME LOGO SWITCHING
+Date: December 22, 2026 (2026-12-22)
+================================================================================
+
+Summary:
+1) Connected your uploaded Dark & Light theme logos cleanly inside the shared
+   header with zero flicker and zero modification to existing CSS or components.js:
+     - Dark-Theme Logo  : assets/img/dark.jpg
+     - Light-Theme Logo : assets/img/light.jpg
+2) Fixed Footer ("DISCOVER PRISMA.AI") navigation links (Company, Executive Team,
+   Users) across ALL 43 root HTML pages (40 project HTML files + 3 *-test.html
+   pages) so clicking them from ANY page reliably redirects to About and scrolls
+   to the exact target section (#company-story, #company-leader, #users), and
+   clicking them on about.html smooth-scrolls directly without reloading.
+3) Isolated all new CSS in assets/css/latest2.css and all new JS in
+   assets/js/latest2-fixes.js. Existing CSS (main.css, header.css, about-page.css)
+   and existing JS (components.js, about-page.js, animations.js, main.js) were
+   NOT modified.
+
+--------------------------------------------------------------------------------
+1. LOGO ASSETS & CONFIGURATION
+--------------------------------------------------------------------------------
+
+- File: assets/js/latest2-fixes.js (Lines 20-27)
+    LOGO_CONFIG.darkLogoPath  = 'assets/img/dark.jpg'
+    LOGO_CONFIG.lightLogoPath = 'assets/img/light.jpg'
+
+- Preloaded in <head> across every HTML page right above assets/css/latest2.css:
+    <link rel="preload" as="image" href="assets/img/dark.jpg" />
+    <link rel="preload" as="image" href="assets/img/light.jpg" />
+
+- Theme CSS Switching: assets/css/latest2.css (Lines 36-76 & 95-99)
+    Shows .brand-logo--dark in Dark Mode (:root[data-theme="dark"]) and
+    .brand-logo--light in Light Mode (:root[data-theme="light"]) synchronously,
+    keeping original 148x58px desktop / 120x50px mobile dimensions.
+
+--------------------------------------------------------------------------------
+2. FOOTER -> ABOUT SECTION NAVIGATION FIX
+--------------------------------------------------------------------------------
+
+- Target Section Anchors Mapped Automatically by latest2-fixes.js (Lines 79-83):
+    * Company        -> about.html#company-story  (about-test.html#company-story in test pages)
+    * Executive Team -> about.html#company-leader (about-test.html#company-leader in test pages)
+    * Users          -> about.html#users          (about-test.html#users in test pages)
+
+- CSS Sticky Header Clearance: assets/css/latest2.css (Lines 13-29 & 81-93)
+    scroll-margin-top: 96px (84px on <=760px mobile)
+
+- Deterministic Scroll Alignment: assets/js/latest2-fixes.js (Lines 113-232)
+    * Promotes lazy images on About to eager loading when landing with a hash.
+    * Waits cleanly for document.fonts.ready + window.load + GSAP ScrollTrigger.refresh(true).
+    * Re-checks offset after layout settles and cancels immediately if user scrolls manually.
+    * Intercepts same-page footer clicks on about.html cleanly without reloading.
+
+--------------------------------------------------------------------------------
+3. FILES LINKED ACROSS ALL 43 HTML PAGES (Before </head> & After components.js)
+--------------------------------------------------------------------------------
+
+All 40 existing project HTML files + about-test.html, index-test.html, and
+products-test.html include:
+  - <link rel="preload" as="image" href="assets/img/dark.jpg" />
+  - <link rel="preload" as="image" href="assets/img/light.jpg" />
+  - <link rel="stylesheet" href="assets/css/latest2.css" />
+  - <script src="assets/js/latest2-fixes.js"></script> (right after components.js)
+
+Example Verified Line Numbers:
+  * index.html         -> Head lines 20-23 | Script line 679
+  * about.html         -> Head lines 21-24 | Script line 806
+  * products.html      -> Head lines 21-24 | Script line 279
+  * industries.html    -> Head lines 21-24 | Script line 596
+  * contact.html       -> Head lines 20-23 | Script line 237
+  * jobs.html          -> Head lines 22-25 | Script line 700
+  * about-test.html    -> Head lines 21-24 | Script line 806
+  * index-test.html    -> Head lines 20-23 | Script line 679
+  * products-test.html -> Head lines 21-24 | Script line 279
+================================================================================

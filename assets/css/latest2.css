@@ -1,0 +1,100 @@
+/* ==========================================================================
+   PRISMA AI — Latest2 Fixes (Standalone CSS Overrides)
+   Date: 2026-12-22
+   Scope:
+     1) Footer Navigation & About Section Scroll Offsets (Zero Header Overlap)
+     2) Instant Zero-Flicker Theme-Based Header Logo Switching (Dark / Light)
+   Note: Does NOT alter existing main.css, header.css, or about-page.css files.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. RELIABLE SECTION SCROLL OFFSET UNDER FIXED HEADER
+   -------------------------------------------------------------------------- */
+html {
+  scroll-padding-top: 96px;
+}
+
+section[id],
+.about-v2 #company,
+.about-v2 #company-story,
+.about-v2 #company-leader,
+.about-v2 #advisors,
+.about-v2 #alliance-partners,
+.about-v2 #history,
+.about-v2 #users,
+.about-v2 #awards {
+  scroll-margin-top: 96px;
+}
+
+/* --------------------------------------------------------------------------
+   2. INSTANT THEME-BASED LOGO SWITCHING (DUAL PRELOADED LOGO LAYERS)
+   Preserves exact dimensions & alignment from main.css (148x58 / 120x50px)
+   -------------------------------------------------------------------------- */
+
+/* Prevent brief white-logo flash in light mode before JS mounts dual logos */
+:root[data-theme="light"] #siteHeader .brand:not([data-theme-logo-ready="true"]) img {
+  opacity: 0;
+}
+
+#siteHeader .brand {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+
+#siteHeader .brand img.brand-logo {
+  object-fit: contain;
+  object-position: left center;
+  width: 148px;
+  height: 58px;
+  flex-shrink: 0;
+}
+
+/* Dark Theme (Default) */
+:root[data-theme="dark"] #siteHeader .brand img.brand-logo--dark,
+:root:not([data-theme="light"]) #siteHeader .brand img.brand-logo--dark {
+  display: block !important;
+}
+
+:root[data-theme="dark"] #siteHeader .brand img.brand-logo--light,
+:root:not([data-theme="light"]) #siteHeader .brand img.brand-logo--light {
+  display: none !important;
+}
+
+/* Light Theme */
+:root[data-theme="light"] #siteHeader .brand img.brand-logo--dark {
+  display: none !important;
+}
+
+:root[data-theme="light"] #siteHeader .brand img.brand-logo--light {
+  display: block !important;
+}
+
+/* Safe contrast fallback ONLY when user's custom light logo file is not yet added */
+:root[data-theme="light"] #siteHeader .brand img.brand-logo--light.is-placeholder-fallback {
+  filter: brightness(0.14) saturate(1.25);
+}
+
+/* Mobile Responsive Alignment Matching Existing main.css Breakpoints */
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 84px;
+  }
+
+  section[id],
+  .about-v2 #company,
+  .about-v2 #company-story,
+  .about-v2 #company-leader,
+  .about-v2 #advisors,
+  .about-v2 #alliance-partners,
+  .about-v2 #history,
+  .about-v2 #users,
+  .about-v2 #awards {
+    scroll-margin-top: 84px;
+  }
+
+  #siteHeader .brand img.brand-logo {
+    width: 120px;
+    height: 50px;
+  }
+}
